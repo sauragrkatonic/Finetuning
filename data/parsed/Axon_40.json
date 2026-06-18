@@ -1,0 +1,384 @@
+{
+  "file_id": "Axon_40",
+  "speakers": {
+    "HP": "Constable Hamish PAIGE",
+    "BH": "Bailey Maia HOLLIS"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "HP",
+      "text": "We are conducting a victim video statement.  Um, the time is 1:26pm on Tuesday, the 3rd of March 2026.  Um, I am Constable Hamish PAIGE with the Porirua Police, and for the record, I'll get you to state your full legal name for me, please.",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "BH",
+      "text": "Um, Bailey Maia HOLLIS.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "HP",
+      "text": "Thank you for that.  Um, there is no one else present in this room, I would just like for you to confirm that?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "BH",
+      "text": "I can confirm.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "HP",
+      "text": "Okay.  Um, earlier you agreed it was okay to record this on video and I need to check that you are still okay with it?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "BH",
+      "text": "I'm okay.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "HP",
+      "text": "You are aware that, um, Flynn MORGAN will be able to see this?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "BH",
+      "text": "I'm aware of that, mm.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "HP",
+      "text": "You are aware that this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "HP",
+      "text": "You agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "BH",
+      "text": "Mmhm.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "HP",
+      "text": "Yes.  What we record today could be used as evidence in Court so it's important you tell the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "BH",
+      "text": "I promise.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "HP",
+      "text": "Okay.  Um, I'll just start it off with, um, tell me what happened today.",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "BH",
+      "text": "Okay.  So I got home from work at about 8:00am this morning.  I parked in the driveway, got out, and I see what's open in my letterbox, to check the email - the mail.  My ex-partner walked up behind me.  I got a fright because I hadn't seen Flynn when I pull up.  He has been wanting to move back in with me ever since we broke up a few weeks ago.  We talk outside by the letterbox.  He was being all nice this morning, saying we should give, give it a-, another go.  I could smell alcohol on him, he was clear-, clearly pissed.  I told him that I had wasted enough of my life on him and that there was no way that I was going back to him.  This made Flynn really angry.  He pushed me backwards using two hands and I stumbled and fell over on the driveway.  He shouted, \"You think that you are too good for me\", as I was laying on the driveway.  He sat on my chest and slapped my face twice; I was really scared. I hear a voice yell, \"Cut it out, I've called the cops, you better get out of there\".  Ah, Flynn look over his shoulder and stood up, he yell, \"Fuck you, mind your own fuckin' business\".  Flynn look at me in the eye and said, \"We are not finish until I say we are finish\".  He then jog off out to the road.  I stood up, I grab his scarf in both hands, I still have it.  Then",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "BH",
+      "text": "I saw my neighbour, Parker, come up the driveway to help me up.  Parker said the Police were coming.  Parker had to go home because the family dog was barking inside the house.  Not long after that, you cops turn up.  This whole thing has really shaken me up.  I'm wondering if it would be safer just to go back to him.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "HP",
+      "text": "Okay.  I really appreciate you, um, confiding in us with that.  Um, I heard you mention a few names, um, just for the record I'll get you to clarify who F-, ah, Flynn is, um, if you could tell me their legal name.",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "BH",
+      "text": "Ah, Flynn's full name is Flynn Max MORGAN.  Ah, Flynn and I were in a relationship for about two years.  We moved in together about a year ago, we broke up two weeks ago.  I kick him out because his temper has been getting worse and he has been increasingly controlling, ringing me while I'm out, being rude to my friends and family.  He has been texting me every day wanting me to take him back.",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "HP",
+      "text": "Okay, thank you for that.  Um, there was just one other name in there, a Parker.",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "BH",
+      "text": "Par- ...",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "HP",
+      "text": "For the record, could you clarify their relationship to you, and their full legal name?",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "BH",
+      "text": "Mmhm. So SCOTT, Parker, he, he's my neighbour.",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "HP",
+      "text": "Okay.  So Parker SCOTT is your, ah, next-door neighbour?",
+      "timestamp": "00:05:15"
+    },
+    {
+      "index": 24,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "HP",
+      "text": "Okay, thank you for clarifying that.  Um, I'm just going to ask you some, some questions, um, sort of explore some of the things you said, or sort of seek clarification.",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "BH",
+      "text": "Mmhm.",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "HP",
+      "text": "Um, we'll s-, and I'll sort of summarise as well: so you and Flynn have been in a romantic relationship for the past two years, and you have recently split two weeks ago?",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "BH",
+      "text": "Yeah, that's correct.",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "HP",
+      "text": "Where does Flynn stay now, would you have any idea?",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "BH",
+      "text": "He should be at some random bar getting on the piss.",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "HP",
+      "text": "Okay.  Um, would you ...",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "BH",
+      "text": "Ah ...",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "HP",
+      "text": "Sorry.",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "BH",
+      "text": "From what I know now, is that he lives with his mother ...",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "HP",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "BH",
+      "text": "... at 16 (inaudible) Street, Tītahi Bay.",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "HP",
+      "text": "Okay, thank you for providing that information.  Um, would you - have you suffered any injuries as a result of what's happened today?",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "BH",
+      "text": "Ah, my face is tender, but I have no injuries.",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "HP",
+      "text": "I'm glad to hear that.  Um, do you think anything, or any property has sort of been damaged as a result?",
+      "timestamp": null
+    },
+    {
+      "index": 40,
+      "speaker": "BH",
+      "text": "Mm, no.",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "HP",
+      "text": "Cool, that's all right.  So besides your neighbour, Parker, and Flynn MORGAN, who was at the scene, um, was there anyone else that witnessed anything?",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "BH",
+      "text": "Mm, no.",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "HP",
+      "text": "Okay, that's okay.  Um, and do you, or does Flynn, have any children at home?",
+      "timestamp": null
+    },
+    {
+      "index": 44,
+      "speaker": "BH",
+      "text": "He doesn't.",
+      "timestamp": null
+    },
+    {
+      "index": 45,
+      "speaker": "HP",
+      "text": "Do you have any children at home?",
+      "timestamp": null
+    },
+    {
+      "index": 46,
+      "speaker": "BH",
+      "text": "I don't.",
+      "timestamp": null
+    },
+    {
+      "index": 47,
+      "speaker": "HP",
+      "text": "Um, and do you have any knowledge of any orders in place for, um, Flynn, whether that be, ah, police safety orders or protection orders, or trespass?",
+      "timestamp": null
+    },
+    {
+      "index": 48,
+      "speaker": "BH",
+      "text": "I couldn't tell, but I believe he hasn't any orders.",
+      "timestamp": null
+    },
+    {
+      "index": 49,
+      "speaker": "HP",
+      "text": "Okay, that's, that's all right.  Um, so you've mentioned previously, um, that Flynn did, ah, push you to the ground; um, just for the record, can you show us how he did that?",
+      "timestamp": null
+    },
+    {
+      "index": 50,
+      "speaker": "BH",
+      "text": "So when he pushed me, he use his two open palms to shove me on both of my shoulders.  I fell on my back with my feet nearest the road.  He kneel-, kneeled over my chest with his legs either side of my body.  He slapped me twice on my left cheek with his open right hand.",
+      "timestamp": null
+    },
+    {
+      "index": 51,
+      "speaker": "HP",
+      "text": "Okay, thank you for providing that.  Um, where do you think Flynn would be right now?",
+      "timestamp": null
+    },
+    {
+      "index": 52,
+      "speaker": "BH",
+      "text": "Ah, he could be, maybe, at the local bar with his friends, or he could be at his mother house.",
+      "timestamp": null
+    },
+    {
+      "index": 53,
+      "speaker": "HP",
+      "text": "Mm, okay.  Um, what was he wearing at the time of the assault?",
+      "timestamp": null
+    },
+    {
+      "index": 54,
+      "speaker": "BH",
+      "text": "He was wearing, ah, all blue jeans, a black tee shirt with \"Gold's Gym\" on the front in gold letters, um, black sunglasses.",
+      "timestamp": null
+    },
+    {
+      "index": 55,
+      "speaker": "HP",
+      "text": "Okay, thank you for providing me with those details.  Um, my final question, um, how has this made you feel?",
+      "timestamp": "00:10:02"
+    },
+    {
+      "index": 56,
+      "speaker": "BH",
+      "text": "Oh, so that made me feel very scared, you know, ah, I wasn't expecting him at all to do something like that.  Um, I feel very vulnerable now, so - and that's how I feel.",
+      "timestamp": null
+    },
+    {
+      "index": 57,
+      "speaker": "HP",
+      "text": "Oh, thank you for agreeing to doing this video statement, I know it can be quite hard sometimes. Um, when we started talking, um, you promised to tell the truth as this statement may be used in Court.  It is an offence to make a statement that is known by you to be false or intended by you to be - ah, mislead.  Um, I need you to confirm that everything you told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 58,
+      "speaker": "BH",
+      "text": "I confirm.",
+      "timestamp": null
+    },
+    {
+      "index": 59,
+      "speaker": "HP",
+      "text": "Okay.  Um, the end of this victim video statement, um, is 1:37pm, still on Tuesday, the 3rd of March 2026.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:15",
+    "00:10:02",
+    "00:11:35"
+  ],
+  "stats": {
+    "total_turns": 60,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "BH",
+      "HP"
+    ],
+    "inline_timestamps": 4
+  }
+}

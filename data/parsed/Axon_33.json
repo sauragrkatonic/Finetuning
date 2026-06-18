@@ -1,0 +1,244 @@
+{
+  "file_id": "Axon_33",
+  "speakers": {
+    "JM": "Constable Jack MORGAN",
+    "BH": "Bailey Maia HOLLIS"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "JM",
+      "text": "The date is the 4th of March 2026, the time is 8:38am.  My name is Constable Jack MORGAN, ah, can you please state your name?",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "BH",
+      "text": "Um, my name is Bailey Maia HOLLIS.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "JM",
+      "text": "Could you please confirm there's no one else present in this room at the time of recording?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "BH",
+      "text": "It's just us.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "JM",
+      "text": "Earlier you agree it was okay to record this on video and I need to check that you are still okay with that?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "JM",
+      "text": "You are aware that Flynn will be able to view the video?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "BH",
+      "text": "(Nods)",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "JM",
+      "text": "You are aware that this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "BH",
+      "text": "(Nods)",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "JM",
+      "text": "You agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "BH",
+      "text": "(Nods)",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "JM",
+      "text": "What we record today could be used as evidence in Court so it is important that you tell the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "JM",
+      "text": "Okay.  Tell me what happened today.",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "BH",
+      "text": "Um, so I got home from work at about 8:00am this morning.  Um, my friend, Harper, arrived shortly after that.  Harper was in the laundry helping me with my washing, and I was in the front hallway putting my bag away.  The front door was wide open, and my ex, Flynn, suddenly appeared and walked inside.  I got a fright because I didn't expect him at all.  He said that he wanted to move back in and that it wasn't right that I just left him, you know, stuff like that.  He was pissed; I could smell alcohol on him.  I told him that I wasted enough of my life on him and that there was no way I was taking him back.  This made Flynn really angry, and he pushed me into the wall behind the front door. I couldn't move and got really scared.  He grabbed my upper arms with both hands and started to shake me - that's when my shirt got ripped - ah, then he shouted, \"Fuck you\", and threw me onto the floor.  That is when Harper came out into the hallway and shouted, \"What the hell are you doing?\"  Flynn turned around and ran out the front door.  Harper said that Police were coming, um, and helped me up.  Harper had to leave to go to an appointment, but is happy to speak with you later.  This whole thing has really shaken me up; I'm wondering if it would just be safer just to go back to him.",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "JM",
+      "text": "Okay.  Explain to me your relationship with the offender and their full name.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "BH",
+      "text": "Um, so his full name is Flynn Juan Rowan MORGAN - no, it's not, sorry, it's just Flynn MORGAN, Flynn Jack MORGAN, um, and I was in a relationship for about two years.  Um, we moved in together about a year ago; we broke up two weeks ago.  I kicked him out because his temper has been getting worse and he's been increasing controlling, he's, like, ringing me while I'm out, he's being rude to my friends and family, and he texts me every day, um, wanting me to take him back.",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "JM",
+      "text": "Explain to me what Flynn was wearing and what he looks like.",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "BH",
+      "text": "Um, so he's a male and Caucasian, um, he's about six one, he's got a solid build.  He has short, black hair.  He's wearing old blue jeans and this black tee shirt with \"Gold's Gym\" on the front in gold letters, and he had black sunglasses on as well.",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "JM",
+      "text": "Okay.  Did you receive any injuries as a result of this episode?",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "BH",
+      "text": "Um, my hips are sore from where I landed on the floor, but, otherwise, I feel okay.",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "JM",
+      "text": "Further explain to me the actions of the offender in terms of pushing and what hands they used, where, where they hit you.",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "BH",
+      "text": "Um, so when he pushed me against the wall he used his open palms, um, on my shoulders; he grabbed both of my arms just above my elbows and kind of, like, shook me violently several times; um, using the same grip on my arms he swung me around and onto the floor.",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "JM",
+      "text": "Okay.  Are there any current orders in place between you and Flynn?",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "BH",
+      "text": "Um, nah, th-, nah, there's not.",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "JM",
+      "text": "Do you have any children with Flynn?",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "BH",
+      "text": "No, no, we don't.",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "JM",
+      "text": "In terms of the scene, was anything damaged or altered?",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "BH",
+      "text": "No, nothing was damaged.",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "JM",
+      "text": "And how has this made you feel, this episode?",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "BH",
+      "text": "Um, honestly, really shaken up.  It was quite scary, um, and I - it's just not nice, you know.",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "JM",
+      "text": "Yeah, of course.  That's the questions I have today; um, we're just gonna go over the closing the interview if that's okay?",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "BH",
+      "text": "(Nods)",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "JM",
+      "text": "When we started talking you promised to tell the truth as this statement may be used in Court.  It is an offence to make a statement that is known by you to be false or intended by you to mislead.  I need you to confirm that everything you've told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "JM",
+      "text": "The end time of this interview is 8:43am.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:39"
+  ],
+  "stats": {
+    "total_turns": 37,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "BH",
+      "JM"
+    ],
+    "inline_timestamps": 2
+  }
+}

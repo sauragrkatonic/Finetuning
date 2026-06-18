@@ -1,0 +1,61 @@
+Validation report
+Total: 44  Good: 40  Bad: 4
+Train: 32  Val: 8
+
+File                           Status    Dur  Segs   Cov Fixes
+--------------------------------------------------------------------------------
+Audio A                        FAIL    238.8     1  0.87  Fixed 93 overlap(s), Removed 93 short segment(s)
+  ERR: Only 1 speaker: ['<NA>']
+  ERR: Only 1 speaker after fixes: ['<NA>']
+Audio B                        FAIL    278.2     1  0.89  Fixed 132 overlap(s), Removed 132 short segment(s)
+  ERR: Only 1 speaker: ['<NA>']
+  ERR: Only 1 speaker after fixes: ['<NA>']
+Audio C                        FAIL    270.7     1  0.99  Fixed 50 overlap(s), Removed 50 short segment(s)
+  ERR: Only 1 speaker: ['<NA>']
+  ERR: Only 1 speaker after fixes: ['<NA>']
+Audio D                        FAIL     61.3     1  0.98  Fixed 4 overlap(s), Removed 4 short segment(s), Trimmed 1 segment(s) past audio end
+  ERR: Only 1 speaker: ['<NA>']
+  ERR: Only 1 speaker after fixes: ['<NA>']
+Axon_1                         OK      336.6    83  0.65  Removed 8 short segment(s)
+Axon_10                        OK      313.7    52  0.74  Removed 10 short segment(s)
+Axon_11                        OK      438.8    48  0.78  Fixed 6 overlap(s), Removed 23 short segment(s)
+Axon_12                        OK      284.3    29  0.74  Fixed 8 overlap(s), Removed 6 short segment(s)
+Axon_13                        OK      398.7    41  0.84  Fixed 4 overlap(s), Removed 7 short segment(s)
+Axon_14                        OK      437.3    62  0.82  Fixed 3 overlap(s), Removed 12 short segment(s)
+Axon_15                        OK      408.7    69  0.65  Fixed 6 overlap(s), Removed 13 short segment(s)
+Axon_16                        OK      466.4   105  0.52  Removed 21 short segment(s)
+Axon_17                        OK      469.2   123  0.51  Removed 32 short segment(s)
+Axon_18                        OK      425.3    37  0.79  Fixed 1 overlap(s), Removed 12 short segment(s)
+Axon_19                        OK      382.6    53   0.8  Fixed 6 overlap(s), Removed 24 short segment(s)
+Axon_2                         OK      621.6   209  0.58  Fixed 3 overlap(s), Removed 9 short segment(s)
+Axon_20                        OK      720.6   140  0.77  Fixed 6 overlap(s), Removed 47 short segment(s)
+Axon_21                        OK      756.4   127  0.72  Removed 12 short segment(s)
+Axon_22                        OK      906.9   116  0.68  Fixed 1 overlap(s), Removed 25 short segment(s)
+Axon_23                        OK      318.7    53  0.74  Fixed 1 overlap(s), Removed 8 short segment(s)
+Axon_24                        OK      629.9    98  0.57  Fixed 2 overlap(s), Removed 31 short segment(s)
+Axon_25                        OK      440.0    65  0.68  Fixed 7 overlap(s), Removed 12 short segment(s)
+Axon_26                        OK      535.3    82   0.7  Fixed 6 overlap(s), Removed 22 short segment(s)
+Axon_27                        OK      515.6    54  0.86  Fixed 4 overlap(s), Removed 7 short segment(s)
+Axon_28                        OK      499.4   110  0.79  Fixed 8 overlap(s), Removed 15 short segment(s)
+Axon_29                        OK      529.1    97  0.68  Fixed 2 overlap(s), Removed 18 short segment(s)
+Axon_3                         OK      328.8    46  0.66  Fixed 4 overlap(s), Removed 35 short segment(s)
+Axon_30                        OK      343.4    59  0.81  Fixed 1 overlap(s), Removed 18 short segment(s)
+Axon_31                        OK      285.8    73  0.75  Removed 15 short segment(s)
+Axon_32                        OK      360.3    64  0.78  Fixed 8 overlap(s), Removed 11 short segment(s)
+Axon_33                        OK      340.0    63  0.73  Removed 4 short segment(s)
+Axon_34                        OK      515.8    65  0.82  Fixed 4 overlap(s), Removed 19 short segment(s)
+Axon_35                        OK      446.1    54  0.72  Fixed 4 overlap(s), Removed 12 short segment(s)
+Axon_36                        OK      401.3    57  0.77  Fixed 3 overlap(s), Removed 13 short segment(s)
+Axon_37                        OK      302.4    42  0.74  Removed 5 short segment(s)
+Axon_38                        OK      442.8    69  0.64  Fixed 5 overlap(s), Removed 11 short segment(s)
+Axon_39                        OK      439.1    83  0.76  Fixed 3 overlap(s), Removed 7 short segment(s)
+Axon_4                         OK      316.8    43  0.84  Removed 6 short segment(s)
+Axon_40                        OK      695.5    74  0.71  Fixed 3 overlap(s), Removed 16 short segment(s)
+Axon_5                         OK      277.4    32  0.76  Fixed 4 overlap(s), Removed 14 short segment(s)
+Axon_6                         OK      325.6    52   0.7  Fixed 2 overlap(s), Removed 11 short segment(s)
+Axon_7                         OK      440.4    86  0.78  Fixed 2 overlap(s), Removed 4 short segment(s)
+Axon_8                         OK      500.2   136  0.74  Fixed 1 overlap(s), Removed 28 short segment(s)
+Axon_9                         OK      364.5   109  0.72  Removed 19 short segment(s)
+
+Train: ['Axon_1', 'Axon_10', 'Axon_11', 'Axon_13', 'Axon_14', 'Axon_15', 'Axon_16', 'Axon_17', 'Axon_20', 'Axon_21', 'Axon_22', 'Axon_23', 'Axon_24', 'Axon_25', 'Axon_26', 'Axon_27', 'Axon_28', 'Axon_29', 'Axon_3', 'Axon_30', 'Axon_33', 'Axon_34', 'Axon_35', 'Axon_36', 'Axon_38', 'Axon_39', 'Axon_4', 'Axon_40', 'Axon_5', 'Axon_7', 'Axon_8', 'Axon_9']
+Val:   ['Axon_12', 'Axon_18', 'Axon_19', 'Axon_2', 'Axon_31', 'Axon_32', 'Axon_37', 'Axon_6']

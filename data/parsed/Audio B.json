@@ -1,0 +1,737 @@
+{
+  "file_id": "Audio B",
+  "speakers": {
+    "A": "Andy",
+    "UKM": "Unknown Male"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "J",
+      "text": "Johnny Audio B",
+      "timestamp": null
+    },
+    {
+      "index": 1,
+      "speaker": "A",
+      "text": "Hey.  Hey, man, how, how, how are you?",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 2,
+      "speaker": "UKM",
+      "text": "Yeah, I'm well.  I'm, I'm nowhere better off than I was last time, mate.  I'm still waiting.",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "A",
+      "text": "Oh, yeah.  Fuck, ah, ah, we're, we're getting there, we're getting there, bro, fuck, we're, we're close, I've, I've got you.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "UKM",
+      "text": "Clock is ticking, man.  W-, me and the boys had a meeting last night and, ah, they've decided to extra - add an extra 10 K to your bill.",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "A",
+      "text": "Fuck.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "UKM",
+      "text": "So you owe, so you owe us 60 now, mate.",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "A",
+      "text": "Oh, come on, bro.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "UKM",
+      "text": "Call it, call it interest.  Call it interest.",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "A",
+      "text": "Come on, bro.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "UKM",
+      "text": "And, ah, you've got 'til Friday, mate.",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "A",
+      "text": "You know I'm good for it.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "UKM",
+      "text": "You've got 'til Friday, four o'clock tomorrow, mate, that's your deadline.",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "A",
+      "text": "Fuck.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "UKM",
+      "text": "And, um, I no longer have your car, mate, they took it.  So …",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "A",
+      "text": "Eh?",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "UKM",
+      "text": "… I've got no control over it now.  Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "A",
+      "text": "Oh, come on.",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "UKM",
+      "text": "Well, I did warn you.",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "A",
+      "text": "I told you my car's my baby.",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "UKM",
+      "text": "I warned you, mate.",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "A",
+      "text": "Fuck.",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "UKM",
+      "text": "You know, ah, you know, it's not just you, we're all under financial pressure since that fuckin' Abbott being caught in Melbourne.",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "A",
+      "text": "Yeah, like, I get that, I'm trying to sort it out, I told you, I'm down here, I'm organising business, everything's going to be squared away, I just, fuck, I just needed some time, man.",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "UKM",
+      "text": "Mm, mm.",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "A",
+      "text": "You're fuckin' with me here.",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "UKM",
+      "text": "Yeah, mate, but like I said …",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "A",
+      "text": "Fuck, my car.",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "UKM",
+      "text": "… it's, it's a bit out of my hands, mate.",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "A",
+      "text": "Shit.",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "UKM",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "A",
+      "text": "How am I supposed to fuckin' do business if I've got no fuckin' car?",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "UKM",
+      "text": "Oh, well, that's not my problem, mate.",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "A",
+      "text": "Look, I'll, I'll fuckin', look …",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "UKM",
+      "text": "You've got 'til four o'clock tomorrow.",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "A",
+      "text": "Yeah, I get it.  Look, I'll, I'll fuckin', I'll be up, I'll be back up fuckin' soon as and we'll, fuck, we'll get the shit squared away, just fuckin' make sure …",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "UKM",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "A",
+      "text": "… they don't do anything to my car, all right?",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "UKM",
+      "text": "Yeah, whatever.  Eh …",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "A",
+      "text": "I, I need her.",
+      "timestamp": null
+    },
+    {
+      "index": 40,
+      "speaker": "UKM",
+      "text": "Oh, yeah, is Johnny with you?",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "A",
+      "text": "Yeah, yeah, yeah, Johnny boy's here.",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "UKM",
+      "text": "Yeah, yeah, put him on, man, I need to talk to him.",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "A",
+      "text": "Oh, fuck.",
+      "timestamp": null
+    },
+    {
+      "index": 44,
+      "speaker": "J",
+      "text": "Okay.  Yeah, John, here.",
+      "timestamp": null
+    },
+    {
+      "index": 45,
+      "speaker": "UKM",
+      "text": "Yeah, mate.  Um, Andy's out of the room, has he gone somewhere?",
+      "timestamp": null
+    },
+    {
+      "index": 46,
+      "speaker": "J",
+      "text": "No, he - um, I'll just go for a walk.",
+      "timestamp": null
+    },
+    {
+      "index": 47,
+      "speaker": "UKM",
+      "text": "Oh, yeah, you go, yeah, you go for a walk.  Right, can you talk?",
+      "timestamp": null
+    },
+    {
+      "index": 48,
+      "speaker": "J",
+      "text": "Yeah.  Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 49,
+      "speaker": "UKM",
+      "text": "Yeah, right.  We had a bit of a get together, mate, a bit of a talk.  Um, our contacts back over in Sydney …",
+      "timestamp": null
+    },
+    {
+      "index": 50,
+      "speaker": "J",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 51,
+      "speaker": "UKM",
+      "text": "… um, the word is the only reason that, ah, our man got nailed was 'cos he's the fuckin' nark, man, he's the nark.",
+      "timestamp": null
+    },
+    {
+      "index": 52,
+      "speaker": "J",
+      "text": "Oh, for fuck sakes.",
+      "timestamp": null
+    },
+    {
+      "index": 53,
+      "speaker": "UKM",
+      "text": "Yeah, yeah, a dirty rat, and, ah …",
+      "timestamp": null
+    },
+    {
+      "index": 54,
+      "speaker": "J",
+      "text": "Fuckin' hell.",
+      "timestamp": null
+    },
+    {
+      "index": 55,
+      "speaker": "UKM",
+      "text": "… the words come down that they want him sorted out.",
+      "timestamp": null
+    },
+    {
+      "index": 56,
+      "speaker": "J",
+      "text": "Oh, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 57,
+      "speaker": "UKM",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 58,
+      "speaker": "J",
+      "text": "Yeah, how are we going to do that then?",
+      "timestamp": null
+    },
+    {
+      "index": 59,
+      "speaker": "UKM",
+      "text": "You know what that means?  Well, you're going to do it, mate.",
+      "timestamp": null
+    },
+    {
+      "index": 60,
+      "speaker": "J",
+      "text": "Fuck, me?",
+      "timestamp": null
+    },
+    {
+      "index": 61,
+      "speaker": "UKM",
+      "text": "I don't care how you do it …",
+      "timestamp": null
+    },
+    {
+      "index": 62,
+      "speaker": "J",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 63,
+      "speaker": "UKM",
+      "text": "… but you're going to do it.  Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 64,
+      "speaker": "J",
+      "text": "Fuck.",
+      "timestamp": null
+    },
+    {
+      "index": 65,
+      "speaker": "UKM",
+      "text": "It's on you.  Um …",
+      "timestamp": null
+    },
+    {
+      "index": 66,
+      "speaker": "J",
+      "text": "Fuck, I s-, I suppose.",
+      "timestamp": null
+    },
+    {
+      "index": 67,
+      "speaker": "UKM",
+      "text": "Yeah.  You wait until they, um, go back to Aussie though before doing it, all right?",
+      "timestamp": null
+    },
+    {
+      "index": 68,
+      "speaker": "J",
+      "text": "Back there, you reckon?",
+      "timestamp": null
+    },
+    {
+      "index": 69,
+      "speaker": "UKM",
+      "text": "Yeah, it's, yeah, it's safer over there, mate.",
+      "timestamp": null
+    },
+    {
+      "index": 70,
+      "speaker": "J",
+      "text": "Oh.",
+      "timestamp": null
+    },
+    {
+      "index": 71,
+      "speaker": "UKM",
+      "text": "More cover.",
+      "timestamp": null
+    },
+    {
+      "index": 72,
+      "speaker": "J",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 73,
+      "speaker": "UKM",
+      "text": "There's all sorts of shit going on over there, you're better off to get away with it over there than you would he-, here, mate.",
+      "timestamp": null
+    },
+    {
+      "index": 74,
+      "speaker": "J",
+      "text": "Yeah, probably.",
+      "timestamp": null
+    },
+    {
+      "index": 75,
+      "speaker": "UKM",
+      "text": "Small pond here, eh, big pond over there.",
+      "timestamp": null
+    },
+    {
+      "index": 76,
+      "speaker": "J",
+      "text": "Yeah, yeah, fuckin', yeah, blame it on someone else or something.",
+      "timestamp": null
+    },
+    {
+      "index": 77,
+      "speaker": "UKM",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 78,
+      "speaker": "J",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 79,
+      "speaker": "UKM",
+      "text": "And, ah, you'll never guess who we think that nark is, mate.",
+      "timestamp": null
+    },
+    {
+      "index": 80,
+      "speaker": "J",
+      "text": "No, who?",
+      "timestamp": null
+    },
+    {
+      "index": 81,
+      "speaker": "UKM",
+      "text": "Mike.",
+      "timestamp": null
+    },
+    {
+      "index": 82,
+      "speaker": "J",
+      "text": "Eh?",
+      "timestamp": null
+    },
+    {
+      "index": 83,
+      "speaker": "UKM",
+      "text": "It's fuckin' Mike, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 84,
+      "speaker": "J",
+      "text": "Fuck, no, oh …",
+      "timestamp": null
+    },
+    {
+      "index": 85,
+      "speaker": "UKM",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 86,
+      "speaker": "J",
+      "text": "… for fuck sakes.",
+      "timestamp": null
+    },
+    {
+      "index": 87,
+      "speaker": "UKM",
+      "text": "Gets better, doesn't it?",
+      "timestamp": null
+    },
+    {
+      "index": 88,
+      "speaker": "J",
+      "text": "He's a good bloke.",
+      "timestamp": null
+    },
+    {
+      "index": 89,
+      "speaker": "UKM",
+      "text": "Eh?  Well …",
+      "timestamp": null
+    },
+    {
+      "index": 90,
+      "speaker": "J",
+      "text": "Fuck.",
+      "timestamp": null
+    },
+    {
+      "index": 91,
+      "speaker": "UKM",
+      "text": "He's obviously not that good, mate.  Maybe that's why he is a good bloke, he's got too close to you.",
+      "timestamp": null
+    },
+    {
+      "index": 92,
+      "speaker": "J",
+      "text": "Fuck, I thought he was a good fella.  Fuckin' hell.",
+      "timestamp": null
+    },
+    {
+      "index": 93,
+      "speaker": "UKM",
+      "text": "No, no, mate.  Just mind your P's and Q's around him, eh?",
+      "timestamp": null
+    },
+    {
+      "index": 94,
+      "speaker": "J",
+      "text": "Fuck.",
+      "timestamp": null
+    },
+    {
+      "index": 95,
+      "speaker": "UKM",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 96,
+      "speaker": "J",
+      "text": "Ah, jeez, I can't believe it.",
+      "timestamp": null
+    },
+    {
+      "index": 97,
+      "speaker": "UKM",
+      "text": "Yeah.  So, yeah, we want it done in Aussie, mate, don't want any heat here.",
+      "timestamp": null
+    },
+    {
+      "index": 98,
+      "speaker": "J",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 99,
+      "speaker": "UKM",
+      "text": "Ah, we can't afford the heat here.",
+      "timestamp": null
+    },
+    {
+      "index": 100,
+      "speaker": "J",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 101,
+      "speaker": "UKM",
+      "text": "And, ah, don't tell Andy, 'cos you know how …",
+      "timestamp": null
+    },
+    {
+      "index": 102,
+      "speaker": "J",
+      "text": "No?",
+      "timestamp": null
+    },
+    {
+      "index": 103,
+      "speaker": "UKM",
+      "text": "… him and Mike, you know how him and Mike are, he'll fuckin' tip him off.",
+      "timestamp": null
+    },
+    {
+      "index": 104,
+      "speaker": "J",
+      "text": "Yeah, oh, yeah, all right.  Yeah, no, I get it.",
+      "timestamp": null
+    },
+    {
+      "index": 105,
+      "speaker": "UKM",
+      "text": "All right, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 106,
+      "speaker": "J",
+      "text": "Okay.  Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 107,
+      "speaker": "UKM",
+      "text": "I don't trust him, I don't trust him, either of them …",
+      "timestamp": null
+    },
+    {
+      "index": 108,
+      "speaker": "J",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 109,
+      "speaker": "UKM",
+      "text": "… fuckin' cunt still owes me money.  Anyway, um …",
+      "timestamp": null
+    },
+    {
+      "index": 110,
+      "speaker": "J",
+      "text": "Thick, thick as thieves, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 111,
+      "speaker": "UKM",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 112,
+      "speaker": "J",
+      "text": "Fuckin' hell.",
+      "timestamp": null
+    },
+    {
+      "index": 113,
+      "speaker": "UKM",
+      "text": "You just be careful, mate, you know, I worry about you sometimes, so just, you be careful when you're dealing with that prick, Mike.",
+      "timestamp": null
+    },
+    {
+      "index": 114,
+      "speaker": "J",
+      "text": "Right.  Well, thank-, thanks, bro, and thanks for the heads up, eh.",
+      "timestamp": null
+    },
+    {
+      "index": 115,
+      "speaker": "UKM",
+      "text": "Right.  Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 116,
+      "speaker": "J",
+      "text": "Cool.",
+      "timestamp": null
+    },
+    {
+      "index": 117,
+      "speaker": "UKM",
+      "text": "Catch you later, bye.",
+      "timestamp": null
+    },
+    {
+      "index": 118,
+      "speaker": "J",
+      "text": "See you.  Bye.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:04:38"
+  ],
+  "stats": {
+    "total_turns": 119,
+    "unique_speakers": 3,
+    "speaker_initials": [
+      "A",
+      "J",
+      "UKM"
+    ],
+    "inline_timestamps": 2
+  }
+}

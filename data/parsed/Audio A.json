@@ -1,0 +1,526 @@
+{
+  "file_id": "Audio A",
+  "speakers": {
+    "R": "Rhodes",
+    "A": "Andy"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "A",
+      "text": "Rhodes, my man, how are you?",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "R",
+      "text": "Hey, brother.  Going all right?",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "A",
+      "text": "Yeah, sweet.  You get that, ah, that chainsaw from mine?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "R",
+      "text": "Did, bro, yeah, fuck, yeah, all good, man.  Um, fuck, I don't want to give it back, it's a, it's fuckin' - it's brilliant, man.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "A",
+      "text": "Yeah, she's a fuckin' beaut, eh?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "R",
+      "text": "(Laughs)",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "A",
+      "text": "Yeah, she'll, she'll do the job.",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "R",
+      "text": "No wonder you keep it in the lounge, ow.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "A",
+      "text": "Oh, fuck, that's right, I mean, fuck, you, you know, you got me all fuckin' nervous about that van being out there today …",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "R",
+      "text": "Oh.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "A",
+      "text": "… I'm fuckin', I'm glad I put it in there, at least no one …",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "R",
+      "text": "Yeah, yeah, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "A",
+      "text": "… no one's going to be able to fuckin' get in there too easily compared to the shed.",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "R",
+      "text": "Fuck, it, it was still there when I left, man.  I, ah, I didn't see anyone around, it it was definitely still there, so, ah …",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "A",
+      "text": "Fuck.",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "R",
+      "text": "… but, yeah, that was, that was a hour or so ago, man.  But, um, hey, ah, hey, fuck, did you see that thing on, um, page 3 of the, ah, The Post, mate, The Dominion?",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "A",
+      "text": "Yeah, yeah, yeah, yeah, I did …",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "R",
+      "text": "Fuckin' Abbott, man.",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "A",
+      "text": "… I caught it.  I know.  Fuck, it's untidy.  It's …",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "R",
+      "text": "Fuck.",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "A",
+      "text": "Fuck.",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "R",
+      "text": "He got gra-, he got fuckin' locked up in, ah, where was it, up in Melbourne or …",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "A",
+      "text": "In - yeah, yeah, yeah, fuck, it was in Melbourne, yeah, with, with fuckin' two keys.",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "R",
+      "text": "Fuck, fuck.",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "A",
+      "text": "Yeah, he's fucked, yeah.  He'll be fucked, he's …",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "R",
+      "text": "Oh.",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "A",
+      "text": "… he's going down for a while for that.",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "R",
+      "text": "Fuck, yeah, mate.  I mean, fuckin' hell, two keys of coke, man, that's going to fuckin' hurt, but, ah …",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "A",
+      "text": "Yeah, dumb cunt.",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "R",
+      "text": "… fuck, the little ones, he's going to be fucked off.  He's lost a lot, he lost a lot of fuckin' money out of that, man.",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "A",
+      "text": "Fuck, he fuckin' is.  I fuckin' had a call from him this morning after I spoke to you.",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "R",
+      "text": "Oh, yeah, yeah, yeah, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "A",
+      "text": "Yeah, yeah, that didn't go down too well.",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "R",
+      "text": "Oh.",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "A",
+      "text": "Fuckin', he is fuckin' pissed.  He is not fuckin' happy.",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "R",
+      "text": "At you or fuckin' in general?",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "A",
+      "text": "Fuck, take your pick, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "R",
+      "text": "(Laughs)",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "A",
+      "text": "Yeah, at me, at fuckin' what happened over there, just fuckin' …",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "R",
+      "text": "Oh, fuck.",
+      "timestamp": null
+    },
+    {
+      "index": 40,
+      "speaker": "A",
+      "text": "… everyone, everyone and everything.  Oh, fuckin', he was, yeah, he's fuckin' starting to fuckin' send me some threats, eh.",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "R",
+      "text": "Oh, fuck, fuck, fuck.",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "A",
+      "text": "Nah, she'll be right.",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "R",
+      "text": "Hey, ah, on, on that note, man …",
+      "timestamp": null
+    },
+    {
+      "index": 44,
+      "speaker": "A",
+      "text": "I'll sort him.",
+      "timestamp": null
+    },
+    {
+      "index": 45,
+      "speaker": "R",
+      "text": "… I don't want to fuckin' - hey, um, Deke the Greek, eh, um, I, I fuckin' heard that, you know how I said I'd try and find out who was fuckin' ask-, asking after you in, ah, Left Field last night …",
+      "timestamp": null
+    },
+    {
+      "index": 46,
+      "speaker": "A",
+      "text": "Yeah, yeah, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 47,
+      "speaker": "R",
+      "text": "… fuckin', it was Deke the Greek, man.",
+      "timestamp": null
+    },
+    {
+      "index": 48,
+      "speaker": "A",
+      "text": "Fuckin' Deke.",
+      "timestamp": null
+    },
+    {
+      "index": 49,
+      "speaker": "R",
+      "text": "Deke the Greek.  Oh, is it Geek?  I don't fuckin' know him, is it Geek or Greek?  Fucked if I know.",
+      "timestamp": null
+    },
+    {
+      "index": 50,
+      "speaker": "A",
+      "text": "Fuck, it's, yeah, it's fuckin' Deke, yeah, Deke the Geek …",
+      "timestamp": null
+    },
+    {
+      "index": 51,
+      "speaker": "R",
+      "text": "Oh.",
+      "timestamp": null
+    },
+    {
+      "index": 52,
+      "speaker": "A",
+      "text": "… he's a fuckin' - yeah, oh, fuck.",
+      "timestamp": null
+    },
+    {
+      "index": 53,
+      "speaker": "R",
+      "text": "Yeah, yeah, fuck, it's him.",
+      "timestamp": null
+    },
+    {
+      "index": 54,
+      "speaker": "A",
+      "text": "Not him too.",
+      "timestamp": null
+    },
+    {
+      "index": 55,
+      "speaker": "R",
+      "text": "Yeah, yeah, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 56,
+      "speaker": "A",
+      "text": "Fuck me, Rhodes, when it …",
+      "timestamp": null
+    },
+    {
+      "index": 57,
+      "speaker": "R",
+      "text": "Ah, fuck, are you good?",
+      "timestamp": null
+    },
+    {
+      "index": 58,
+      "speaker": "A",
+      "text": "… fuckin' rains, it pours, man.",
+      "timestamp": null
+    },
+    {
+      "index": 59,
+      "speaker": "R",
+      "text": "Oh, are you going to be able to sort it, though?",
+      "timestamp": null
+    },
+    {
+      "index": 60,
+      "speaker": "A",
+      "text": "Oh, fuck, look, if everything goes to plan at the moment, what I've got with, ah, what I've got going on down here, we should be fuckin', we should be laughing …",
+      "timestamp": null
+    },
+    {
+      "index": 61,
+      "speaker": "R",
+      "text": "All good, man, all good.",
+      "timestamp": null
+    },
+    {
+      "index": 62,
+      "speaker": "A",
+      "text": "… we should be sweet, but, ah …",
+      "timestamp": null
+    },
+    {
+      "index": 63,
+      "speaker": "R",
+      "text": "Oh.",
+      "timestamp": null
+    },
+    {
+      "index": 64,
+      "speaker": "A",
+      "text": "… fuck, yeah, I just got to square, square some things away down here and, ah …",
+      "timestamp": null
+    },
+    {
+      "index": 65,
+      "speaker": "R",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 66,
+      "speaker": "A",
+      "text": "… fuckin' get that candy shop open sooner rather than later, eh, fuckin' …",
+      "timestamp": null
+    },
+    {
+      "index": 67,
+      "speaker": "R",
+      "text": "Nice, brother.",
+      "timestamp": null
+    },
+    {
+      "index": 68,
+      "speaker": "A",
+      "text": "… get, get these fuckin' cunts off my back.",
+      "timestamp": null
+    },
+    {
+      "index": 69,
+      "speaker": "R",
+      "text": "Oh, fuck, yeah, yeah, yeah.  Look, I'll ask no more, man, but, ah, fuck, you need to be careful, bro.",
+      "timestamp": null
+    },
+    {
+      "index": 70,
+      "speaker": "A",
+      "text": "Oh, fuckin', thanks, mate, I'll fuckin', I'll do my best.  If you hear anything else or you fuckin' see anything else, fuckin', can you give me a holla?",
+      "timestamp": null
+    },
+    {
+      "index": 71,
+      "speaker": "R",
+      "text": "Will do, absolutely, yeah, fuckin' oath, man.",
+      "timestamp": null
+    },
+    {
+      "index": 72,
+      "speaker": "A",
+      "text": "Mean.  Mean.",
+      "timestamp": null
+    },
+    {
+      "index": 73,
+      "speaker": "R",
+      "text": "Yeah, don't mess with these fuckers.",
+      "timestamp": null
+    },
+    {
+      "index": 74,
+      "speaker": "A",
+      "text": "Oh, fuck, I don't plan to …",
+      "timestamp": null
+    },
+    {
+      "index": 75,
+      "speaker": "R",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 76,
+      "speaker": "A",
+      "text": "… as long as they don't mess with me, but, fuck, if they do, I'll fuckin', I'll be looking for something to take care of myself, don't you worry about that, bro.",
+      "timestamp": null
+    },
+    {
+      "index": 77,
+      "speaker": "R",
+      "text": "All good, bro, all good.",
+      "timestamp": null
+    },
+    {
+      "index": 78,
+      "speaker": "A",
+      "text": "Mean.  All right.",
+      "timestamp": null
+    },
+    {
+      "index": 79,
+      "speaker": "R",
+      "text": "All right.",
+      "timestamp": null
+    },
+    {
+      "index": 80,
+      "speaker": "A",
+      "text": "Thanks, Rhodes.",
+      "timestamp": null
+    },
+    {
+      "index": 81,
+      "speaker": "R",
+      "text": "Okay, see you, bro.",
+      "timestamp": null
+    },
+    {
+      "index": 82,
+      "speaker": "A",
+      "text": "See you, chur.",
+      "timestamp": null
+    },
+    {
+      "index": 83,
+      "speaker": "R",
+      "text": "Bye.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:03:58"
+  ],
+  "stats": {
+    "total_turns": 84,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "A",
+      "R"
+    ],
+    "inline_timestamps": 2
+  }
+}

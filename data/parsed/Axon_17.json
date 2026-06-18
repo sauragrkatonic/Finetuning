@@ -1,0 +1,233 @@
+{
+  "file_id": "Axon_17",
+  "speakers": {
+    "TA": "Constable Tony AFOA",
+    "AD": "Ashley Sarah DUNCAN"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "TA",
+      "text": "Ah, the date is 4th of March, ah, 2026, um, the time is now 1747.  Um, my name is Constable Tony AFOA.  Can you please introduce yourself?",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "AD",
+      "text": "Ah, my name's Ashley Sarah DUNCAN.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "TA",
+      "text": "Okay.  Um, can you confirm, earlier you agree it was okay to record this on video and I need to check that you are still okay with that?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "AD",
+      "text": "I agree.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "TA",
+      "text": "You are aware that Jordan will be able to view the video?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "AD",
+      "text": "I agree.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "TA",
+      "text": "You are aware that this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "AD",
+      "text": "Yes, I agree.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "TA",
+      "text": "You agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "AD",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "TA",
+      "text": "What we record today could be used a-, as evidence in Court so it is important that you tell the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "AD",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "TA",
+      "text": "Okay.  Tell me what happened today.",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "AD",
+      "text": "Just about a hour ago, um, I got home from grocery shopping.  As I walk in through the door I saw Jordan sitting in the kitchen.  Ah, we are going through some stuff lately, um, so it was being tense around the house.  I walked past Jordan and, ah, put the groceries on the bench and began unpacking.  Jordan walked up behind me and started going through the shopping bags.  He shouted at me, \"Where's my beer, you were supposed to get beer, you are bloody, ah, useless, you can't even get the shopping right\".  Jordan carried on yelling at me he didn't know why he, he was with me and stuff like that.  I said to Jordan, \"There wasn't enough money for the beer\", he yelled, \"There's always money for beer\". Jordan picked up a bag of shopping and started throwing stuff at me; he threw a can of beans that hit me above the he-, the eye.  Just then my flatmate, Cam, came in and, ah, stood between Jordan and I.  Cam yelled at Jordan to get out, but Jordan yelled at Cam to mind her own business, then turned and walked out, slamming the door behind me - oh, sorry, s-, slamming the door behind him; I haven't seen, seen him since.  Mostly, we just argue because he's not looking for a job and just drinking all day.  Today was different, Jordan just exploded.  This whole thing has really shaken me up.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "TA",
+      "text": "Can you describe Jordan to me?",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "AD",
+      "text": "Ah, sh-, Jordan, he's, um - actually, his full name's Jordan Samuel BROWNING.  Ah, he lives here at, ah, 10 Dimock Road.",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "TA",
+      "text": "I see.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "AD",
+      "text": "And, ah, I can't exactly remember his birthday, I think it's 24th July 1992.  Um, he's a unemployed labourer, and he's, ah, male Pākehā.  He is about five eleven and, ah, s-, solid building, and he wear, ah, old jeans, I think, and, ah, a black hoodie.  He was wearing a black \"Iron Maiden\" tee shirt, ah, maybe blue jeans or black jeans and, ah, s-, white sandshoes.",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "TA",
+      "text": "Can you tell me your relationship with Jordan?",
+      "timestamp": "00:05:06"
+    },
+    {
+      "index": 19,
+      "speaker": "AD",
+      "text": "Jordan and I have been a relat-, relationship for about two years, and have been living together for a year.  Ah, actually, I love him.",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "TA",
+      "text": "Ah, do you have any injury from the incident?",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "AD",
+      "text": "Ah, I have a graze a-, above my eye, on my face, you can see here (indicates).  Ah, it's sore where the c-, d-, the can hit me, um, but I don't think I need to see a doctor at s-, this stage.",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "TA",
+      "text": "Okay.  Was there any damage in the house?",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "AD",
+      "text": "Ah, I don't th-, I can't remember, but I don't think so, there's no damage, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "TA",
+      "text": "Okay.  Tell me if there any witness at that time.",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "AD",
+      "text": "Um, I think Cam, the friend I told you, um, was only, ah, all the - only the - they are the people at this address, and Cam has a two-years-old son that was asleep in his room.",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "TA",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "AD",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "TA",
+      "text": "Um, can you tell me about any previous, um, family harm incident that Jordan has had with the Police?",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "AD",
+      "text": "Yeah, we, we haven't called Police before about any arguments we have had because, um, they've always been over little things so I've never bothered.",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "TA",
+      "text": "Okay.  How has this made you feel?",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "AD",
+      "text": "Just terrible, just terrible, I never - I c-, I can't focus, the day just made me so sad, I don't want to mention about it again.  Ah, shit.",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "TA",
+      "text": "When we started talking you promised to tell the truth as this statement may be used in Court.  It is an offence to make a statement that is known by you to be false or intended by you to mislead.  I need you to confirm that everything you told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "AD",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "TA",
+      "text": "State end o-, end time from your - from my watch, 1754 s- ...",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:06",
+    "00:07:49"
+  ],
+  "stats": {
+    "total_turns": 35,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "AD",
+      "TA"
+    ],
+    "inline_timestamps": 3
+  }
+}

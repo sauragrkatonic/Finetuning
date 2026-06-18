@@ -1,0 +1,425 @@
+{
+  "file_id": "Axon_24",
+  "speakers": {
+    "RL": "Constable Rufus LEE",
+    "BS": "Brooke Jane SHIELDS"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "RL",
+      "text": "Time is 1515pm on the 4th of March 2026.  Ah, my name's Constable Rufus LEE, and I'm speaking with?",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "BS",
+      "text": "Brooke Jane SHIELDS.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "RL",
+      "text": "Sweet.  Um, so just to confirm it's just gonna be us in this room, um, can you confirm that there's no one else in the room with us, it's just us?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "RL",
+      "text": "Sweet.  Um, so earlier, um, before we started recording, you agreed that it's - earlier you agreed it was okay to record this on video and I need to check that you're still okay with that?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "RL",
+      "text": "You're aware that suspect name will be able to view this video?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "RL",
+      "text": "And you are aware this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "RL",
+      "text": "And you agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "RL",
+      "text": "Thank you.  So what we record today could be used as evidence in Court so it is important that you tell the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "RL",
+      "text": "Perfect.  So tell me what happened today.",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "BS",
+      "text": "About an hour ago or so I was at home watching TV, was laughing loudly when Matt came home.  He was in a grumpy mood and threw his jacket and keys on the table by my door.  He said, \"It's all right for some sitting round here all day while I'm working\".  Told him that I just sat down and that all the housework was done.  He walked into the kitchen, and I heard him open the fridge door.  Matt called out, \"Where's all the bloody food?  You've eaten all that too\", and he threw a bottle of milk that hit the wall and spilled all over the floor.  He, ah, he was yelling and swearing at me, saying I was useless and lazy.  We, ah, argued about the mess that he made; Matt was really angry. He picked up my TV and, and threw it on the floor smashing the screen.  He sneered, \"You can't sit around all day watching TV now, can you?\"  I screamed at him, \"I'm still paying that off, you bastard\".  The noise woke up my baby in the bedroom and she started crying.  Went up to the bedroom to calm her down.  When I came out a few minutes later, Matt had gone.  Really pissed off with Matt, just comes around here and thinks he owns the place.  Now he's smashed up my TV and I haven't got the money to replace it.  Someone must've called the Police.",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "RL",
+      "text": "Thank you.  So please describe to me your relationship with Matt.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "BS",
+      "text": "Matt and I have been in a relationship for two years.  We don't live together but he's always around here.",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "RL",
+      "text": "Why did he come round today if he doesn't live here?",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "BS",
+      "text": "I don't know.",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "RL",
+      "text": "And how long has he not lived at your address?",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "BS",
+      "text": "I don't know, he lives at another place, so ...",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "RL",
+      "text": "Do you know his address?",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "BS",
+      "text": "10 Holloway Road, Porirua.",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "RL",
+      "text": "Can you c-, spell out \"Holloway\" for me?",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "BS",
+      "text": "H.O.L.L.O.W.A.Y.",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "RL",
+      "text": "Hol-, Holloway Drive?",
+      "timestamp": "00:05:00"
+    },
+    {
+      "index": 27,
+      "speaker": "BS",
+      "text": "Road.",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "RL",
+      "text": "Road.  Porirua?",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "RL",
+      "text": "Um, do you have any idea who your witnesses could've been?",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "BS",
+      "text": "I have no idea who called the Police.",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "RL",
+      "text": "Tell me about any previous, um, times that these family violence-themed stuff can come up.",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "BS",
+      "text": "Well, Police have been to a couple of arguments.  Once, they'd put one of those, ah, safety order things on Matt, but that was ages ago.",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "RL",
+      "text": "Do you remember - can you think back for me, um, and try and remember, was that a PO or a PSO?",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "BS",
+      "text": "Ah, I think it was just a safety order thing, I don't - whatever they are.",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "RL",
+      "text": "Okay.  Tell me the timeframe when that was placed on.",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "BS",
+      "text": "I don't know, it was ages ago.",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "RL",
+      "text": "Thank you.  Describe any injuries that you've sustained today.",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "BS",
+      "text": "Don't have any injuries.",
+      "timestamp": null
+    },
+    {
+      "index": 40,
+      "speaker": "RL",
+      "text": "Um, any damage caused to the house?  I know the ...",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "BS",
+      "text": "Yeah, well, my TV doesn't work now.  Cost me $699 last year; still paying it off.",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "RL",
+      "text": "What about any other sh-, costs?",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "BS",
+      "text": "No, that was it.",
+      "timestamp": null
+    },
+    {
+      "index": 44,
+      "speaker": "RL",
+      "text": "And can you give me a description of Matt, please, his, starting with his physical appearance, like, his ...",
+      "timestamp": null
+    },
+    {
+      "index": 45,
+      "speaker": "BS",
+      "text": "Um, oh, s-, pretty short, five eleven.  I'd say he's pretty solid, um, solid build, yeah, male, Pākehā.",
+      "timestamp": null
+    },
+    {
+      "index": 46,
+      "speaker": "RL",
+      "text": "Describe his hair type for me.",
+      "timestamp": null
+    },
+    {
+      "index": 47,
+      "speaker": "BS",
+      "text": "His hair?  I don't know his hair.",
+      "timestamp": null
+    },
+    {
+      "index": 48,
+      "speaker": "RL",
+      "text": "Um, and you describe his, describe his clothes for me?",
+      "timestamp": null
+    },
+    {
+      "index": 49,
+      "speaker": "BS",
+      "text": "What, that he's wearing now?  I don't know, i- ...",
+      "timestamp": null
+    },
+    {
+      "index": 50,
+      "speaker": "RL",
+      "text": "At the time, describe ...",
+      "timestamp": null
+    },
+    {
+      "index": 51,
+      "speaker": "BS",
+      "text": "At the time?",
+      "timestamp": null
+    },
+    {
+      "index": 52,
+      "speaker": "RL",
+      "text": "... his clothes when you saw him come inside.",
+      "timestamp": null
+    },
+    {
+      "index": 53,
+      "speaker": "BS",
+      "text": "Oh, he was wearing, ah, old blue jeans and a black hoodie.  Actually, when I remember, ah, ah, remember a, ah, a black \"Iron Maiden\" tee shirt, blue jeans and white sandshoes.",
+      "timestamp": null
+    },
+    {
+      "index": 54,
+      "speaker": "RL",
+      "text": "So just to clarify, he had on old blue jeans …",
+      "timestamp": null
+    },
+    {
+      "index": 55,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 56,
+      "speaker": "RL",
+      "text": "… black hoodie …",
+      "timestamp": null
+    },
+    {
+      "index": 57,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 58,
+      "speaker": "RL",
+      "text": "… ah, black \"Iron Maiden\" tee shirt underneath …",
+      "timestamp": null
+    },
+    {
+      "index": 59,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 60,
+      "speaker": "RL",
+      "text": "… and white sandshoes?",
+      "timestamp": null
+    },
+    {
+      "index": 61,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 62,
+      "speaker": "RL",
+      "text": "Thank you.  Um, that ...  How did this make you feel?",
+      "timestamp": null
+    },
+    {
+      "index": 63,
+      "speaker": "BS",
+      "text": "I mean, it wasn't good, you know, smashing my TV on the ground with my baby asleep in the other bedroom, it's not just - not good.",
+      "timestamp": null
+    },
+    {
+      "index": 64,
+      "speaker": "RL",
+      "text": "Okay, thank you.  Um, we'll just close off.  When we started talking you promised to tell the truth, um, at this statement, as this statement may be - sorry, I'll just start that again.  When we started talking you promised to tell the truth as this statement may be used in Court.  It is an offence to make a statement that is known by you to be false or intended by you to mislead.  I need you to confirm that everything you told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 65,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 66,
+      "speaker": "RL",
+      "text": "The time is 1526.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:00",
+    "00:10:29"
+  ],
+  "stats": {
+    "total_turns": 67,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "BS",
+      "RL"
+    ],
+    "inline_timestamps": 3
+  }
+}

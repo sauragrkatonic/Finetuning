@@ -1,0 +1,347 @@
+{
+  "file_id": "Axon_35",
+  "speakers": {
+    "GD": "Constable Graham DURAND",
+    "BH": "Bailey Maia HOLLIS"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "GD",
+      "text": "So the date is the 3rd of March 2026, the time on my watch is 7:01pm.  I'm Constable Graham DURAND, please introduce yourself with your full name.",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "BH",
+      "text": "Ah, Bailey Maia HOLLIS.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "GD",
+      "text": "Thank you, Bailey.   Ah, Bailey, before we go ahead, could you confirm if there's anyone else in the room apart from us?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "BH",
+      "text": "Just us two, no one else.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "GD",
+      "text": "Thank you.  So, Bailey, earlier you agreed it was okay to record this on video, I need to check that you are still okay with that?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "GD",
+      "text": "Thank you.  Bailey, you are aware that suspect, Flynn, will be able to view this video?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "GD",
+      "text": "You are aware that this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "GD",
+      "text": "You agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "GD",
+      "text": "I'm just gonna get you - obtain a promise, Bailey.  What we record today could be used as evidence in Court so it is impor-, so it is important that you tell the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "BH",
+      "text": "I do.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "GD",
+      "text": "Okay.  So just concentrate and focus, take your time and tell me what happened today.",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "BH",
+      "text": "Okay.  So I got home from work at about 8:00am this morning.  I parked up in the driveway, I got out and as I was opening my letterbox to check the mail, my ex-partner walked up behind me.  I got a fright, 'cos I hadn't seen Flynn when I pulled up.  He has been, ah, wanting to move back in with me ever since we broke up a few weeks ago.  We talked outside by the letterbox, he was being all nice this morning saying, \"We should give it another go\".  I could smell alcohol on him, he was clearly pissed.  I told him that I had wasted enough of my life on him and that there was just no way I was gonna get back with him.  This made Flynn really fuckin' angry.  He pushed me backwards using two hands and I stumbled and fell backward, ah, into the driveway.  He shouted, \"You think that you're too good for me\". As I was lying in the driveway, he sat on my chest and slapped my face twice.  I was really scared.  I heard a voice yell, \"Cut it out, I've called the cops, you better get out of here\", and, ah, Flynn looked over his shoulder, stood up and yelled, \"Fuck you, mind your own fuckin' business\".  Ah, Flynn looked at me in the eyes then and said, \"We're not finished until I say we are finished\", he then jogged off out to the road.  When he stood up, I grabbed",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "BH",
+      "text": "his scarf in both hands, and I still have that.  Ah, then I saw my neighbour, Parker, come up the driveway and help me.  Parker said the Police were coming and, ah, Parker had to go home 'cos the family dog was barking inside the house, though.  Ah, not long after that you fellas showed up and, yeah, this whole thing has just really shaken me up, and I'm wondering if it could just be safer to go back to him.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "GD",
+      "text": "Mm, thank you for that, Bailey.  You know, ah, I'm just gonna ask you a few more questions just to dig deep into what has happened.",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "BH",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "GD",
+      "text": "What happened between you and your ex-partner that you have broken up?",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "BH",
+      "text": "Um, I just, like, lost feelings for him.  He's, like, yeah, we hadn't, we don't have no soul, we have no connection or anything like that and he's just always aggressive and controlling, he's just, he's just horrible.  Yeah, that's why we broke up.",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "GD",
+      "text": "Yeah, thank you for that.  So where did this incident take place?",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "BH",
+      "text": "Ah, just, like, 18 Chapel Street.",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "GD",
+      "text": "Oh.",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "BH",
+      "text": "Yeah, my address.",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "GD",
+      "text": "When did it start and how long did it go for?",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "BH",
+      "text": "Ah, started, oh, like, 9:00am give or take, probably lasted for, what, five minutes max.  Yeah, it wasn't long.",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "GD",
+      "text": "Who was there at - present at that time?",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "BH",
+      "text": "Um, it was just myself, Flynn and, um, my neigh-, oh, which, actually, yeah, my neighbour wasn't even there, it was just myself and Flynn.",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "GD",
+      "text": "Thank you for that, Bailey.  So …",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "GD",
+      "text": "… why do you think the situation escalated at that moment?",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "BH",
+      "text": "Um, I don't know, he's just - oh, I don't know why he got so angry, I didn't even do anything, he just fuckin' slapped me for, like, literally no reason, because I said I didn't want to get back together with him, it's ridiculous.",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "GD",
+      "text": "Were you hurt, and are you feeling any pain right now?",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "BH",
+      "text": "Oh, my face is tender; I don't have any injuries, ah, nah, it's not hurting right now.",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "GD",
+      "text": "Describe your relationship with Flynn, please.",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "BH",
+      "text": "Ah, F-, oh, Flynn and I were in a relationship for about two years.  We moved in together about a year ago; we broke up two weeks ago.  I kicked him out 'cos his temper had been getting worse, and he's been increasingly controlling, like, ringing me while I'm out, being rude to my friends and family, stuff like that.  He's been texting me every day and wanting to take him back.",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "GD",
+      "text": "Yeah.  Were there any children involved or witness this episode?",
+      "timestamp": "00:05:17"
+    },
+    {
+      "index": 38,
+      "speaker": "BH",
+      "text": "Nah, no children.",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "GD",
+      "text": "Who was your neighbour and what was his full name?",
+      "timestamp": null
+    },
+    {
+      "index": 40,
+      "speaker": "BH",
+      "text": "Ah, the neighbour who witnessed it, sorry, um, was Parker, ah, Parker PEACOCK was his name.",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "GD",
+      "text": "Thank you for telling me all this …",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "BH",
+      "text": "That's okay.",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "GD",
+      "text": "… Bailey.  So after telling me all this, how has this made you feel?",
+      "timestamp": null
+    },
+    {
+      "index": 44,
+      "speaker": "BH",
+      "text": "Just like shit, eh.  Like, yeah, I'm just scared to, like, leave the house now, I'm always - think Flynn's gonna, like, come back and slap me and stuff.  It's just a horrible feeling, like, you always got to watch over your back to see if he's there or anything, and it's just, like, living in a constant state of fear which is just, like, I don't know if you understand, it's just fuckin', it's just horrible.  And, yeah, I'm scared that he might assault me or he might even do any-, he might do worse than that 'cos he's just been escalating, and, yeah, it's just y-, yeah, it's just horrible, it makes you feel like shit.",
+      "timestamp": null
+    },
+    {
+      "index": 45,
+      "speaker": "GD",
+      "text": "I'm sorry that this happened to you, Bailey.  Tell me if there is any family you could go and stay with for tonight, just to feel safe?",
+      "timestamp": null
+    },
+    {
+      "index": 46,
+      "speaker": "BH",
+      "text": "Ah, s-, ah, there's not.  I'll just stay at home, I'll be all right.",
+      "timestamp": null
+    },
+    {
+      "index": 47,
+      "speaker": "GD",
+      "text": "Okay.  So we're just coming to the closure of this interview …",
+      "timestamp": null
+    },
+    {
+      "index": 48,
+      "speaker": "BH",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 49,
+      "speaker": "GD",
+      "text": "… Bailey.  When we started talking you promised to tell the truth as this statement may be used in Court.",
+      "timestamp": null
+    },
+    {
+      "index": 50,
+      "speaker": "BH",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 51,
+      "speaker": "GD",
+      "text": "It is an offence to make a statement that is known by you to be false or intended by you to mislead.  I need you to confirm that everything you told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 52,
+      "speaker": "BH",
+      "text": "It is.",
+      "timestamp": null
+    },
+    {
+      "index": 53,
+      "speaker": "GD",
+      "text": "So we're gonna end this interview, the wa-, the time on my watch is 7:08pm, 3rd of March 2026.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:17",
+    "00:07:26"
+  ],
+  "stats": {
+    "total_turns": 54,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "BH",
+      "GD"
+    ],
+    "inline_timestamps": 3
+  }
+}

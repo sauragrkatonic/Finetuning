@@ -1,0 +1,401 @@
+{
+  "file_id": "Axon_19",
+  "speakers": {
+    "JB": "Constable BOWL",
+    "BH": "Bailey Maia HOLLIS"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "JB",
+      "text": "Um, it is 4:34pm on Wednesday, 4th of March 2026.  I'm Constable BOWL.  Um, can I have your full name, please?",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "BH",
+      "text": "Ah, Bailey Maia HOLLIS.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "JB",
+      "text": "Yeah.  Um, so can you please confirm there is no one else in this room right now?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "BH",
+      "text": "No, there's no one else in this room.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "JB",
+      "text": "Yeah.  Um, so just to capture the audio, um, both, try to speak a bit louder than usual.",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "BH",
+      "text": "Sure.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "JB",
+      "text": "Ah, earlier you agreed, ah, it was okay to record this on video and I need to check that you're still okay with that?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "BH",
+      "text": "Yeah, I'm okay with that.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "JB",
+      "text": "You are aware that Flynn will be able to view this video?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "JB",
+      "text": "You're aware that this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "JB",
+      "text": "You agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "JB",
+      "text": "What we record today could be used as evidence in Court so it is important that you tell the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "BH",
+      "text": "I promise.",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "JB",
+      "text": "Um, tell me what happened today.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "BH",
+      "text": "Okay.  So, um, I got home from work at about eight o'clock this morning, and my friend, Harper, arrived shortly after that.  Harper was in the laundry helping me with my washing and I was in the front hallway putting my bag away.  The front door was wide open and my ex, Flynn, suddenly appeared and walked inside.  I got a fright because I didn't expect him at all.  Um, he said that he wanted to move back in and, and that if - it wasn't right that I had just left him, you know, stuff like that.  He was so pissed, I could smell alcohol on him.  I told him that I had wasted enough of my life on him and that there, there was no way that I was taking him back.  This made Flynn really angry and he pushed me into the wall behind the front door.  I couldn't move and was very scared.  He grabbed my upper arms over here (indicates), both hands, and started to shake me; that is when my shirt got ripped.  Then he shouted, \"Fuck you\", and threw me onto the floor. That's when Harper came out into the hallway and shouted, \"What the hell are you doing?\"  Um, Flynn turned and ran out the front door.  Um, Harper said the Police were coming and",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "BH",
+      "text": "helped me up.  Harper had to leave to go to an appointment but, but, ah, she's happy to speak to you later.  This whole thing has really shaken me up; I'm wondering if I would be safer just to go back to him.",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "JB",
+      "text": "Yeah.  Um, so tell me more about your relationship.",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "BH",
+      "text": "Oh, well, um, you know, we were, we were in a relationship for about two years, and we, um, we moved in together about a year ago; we broke up two weeks ago.  I kicked him out because his temper has been getting worse and he's been increasingly controlling.  Um, he's been texting me every day, wanting me to take him back.",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "JB",
+      "text": "How many messages does he send you per day?",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "BH",
+      "text": "Oh, heaps, don't know, about 100.",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "JB",
+      "text": "Mm.  Um, so what does Flynn do for a living?",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "BH",
+      "text": "He's a, um, plasterer.",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "JB",
+      "text": "Yeah.  Um, tell me more about how he pushed you.",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "BH",
+      "text": "Oh, you know, he d-, it was both hands and he just went push, and then he just shook me like that (demonstrates).",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "JB",
+      "text": "Yeah.  Um, describe his appearance.",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "BH",
+      "text": "Oh, he's, um, he's about - he's Caucasian, um, he's six foot one in height, um, he's solid build, short black hair.  He's wearing old blue jeans, um, a black tee shirt with \"Gold, Gold Gyms\" ...",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "JB",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "BH",
+      "text": "... on the front in gold letters, and, um, he was wearing black sunglasses.",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "JB",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "JB",
+      "text": "Um, where did she - where did he go when he fled?",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "BH",
+      "text": "Oh, I don't know, he just fled out the door, I didn't see where he's gone.",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "JB",
+      "text": "Yeah.  Um, what's Flynn's full name?",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "BH",
+      "text": "Um, it's Flynn MORGAN, Flynn Summer MORGAN.",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "JB",
+      "text": "Yeah.  I know you've said it before but we just need to, um, ask you again: what's your relationship with him?",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "BH",
+      "text": "Well, we were in - he was - he's my ex-partner.",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "JB",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 40,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "JB",
+      "text": "Yeah.  Um, did you suffer any injuries?",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "BH",
+      "text": "Um, just the - not really, but just bruising, bruising to my - yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "JB",
+      "text": "Um, is there any damage to any of your property?",
+      "timestamp": null
+    },
+    {
+      "index": 44,
+      "speaker": "BH",
+      "text": "Um, he ripped my shirt.",
+      "timestamp": null
+    },
+    {
+      "index": 45,
+      "speaker": "JB",
+      "text": "Mm, okay.",
+      "timestamp": null
+    },
+    {
+      "index": 46,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 47,
+      "speaker": "JB",
+      "text": "Anyone saw or hear at the event?",
+      "timestamp": "00:05:01"
+    },
+    {
+      "index": 48,
+      "speaker": "BH",
+      "text": "Yeah, it was my friend, um, Morgan - um, sorry, it was my friend, um, Harper.",
+      "timestamp": null
+    },
+    {
+      "index": 49,
+      "speaker": "JB",
+      "text": "And what's Harper's full name?",
+      "timestamp": null
+    },
+    {
+      "index": 50,
+      "speaker": "BH",
+      "text": "Um, it is Harper JOSEPH.",
+      "timestamp": null
+    },
+    {
+      "index": 51,
+      "speaker": "JB",
+      "text": "Okay.  Um, are there children reside at this address?",
+      "timestamp": null
+    },
+    {
+      "index": 52,
+      "speaker": "BH",
+      "text": "No, there's no children.",
+      "timestamp": null
+    },
+    {
+      "index": 53,
+      "speaker": "JB",
+      "text": "Are there existing orders between you two?",
+      "timestamp": null
+    },
+    {
+      "index": 54,
+      "speaker": "BH",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "index": 55,
+      "speaker": "JB",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 56,
+      "speaker": "BH",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "index": 57,
+      "speaker": "JB",
+      "text": "Um, how does this make you feel?",
+      "timestamp": null
+    },
+    {
+      "index": 58,
+      "speaker": "BH",
+      "text": "Yeah, I'm a bit shaken up about this, um, yeah, I'm a bit in shock.",
+      "timestamp": null
+    },
+    {
+      "index": 59,
+      "speaker": "JB",
+      "text": "Um, when we started talking you promised to tell me, ah, the truth as this statement may be used in Court.  It is an offence to make a statement that is known by you to be false or intended by you to mislead.  I need you to confirm that everything you told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 60,
+      "speaker": "BH",
+      "text": "It's the truth.",
+      "timestamp": null
+    },
+    {
+      "index": 61,
+      "speaker": "JB",
+      "text": "End time, 4:40, um, pm.  Thank you.",
+      "timestamp": null
+    },
+    {
+      "index": 62,
+      "speaker": "BH",
+      "text": "Okay, thanks.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:01",
+    "00:06:22"
+  ],
+  "stats": {
+    "total_turns": 63,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "BH",
+      "JB"
+    ],
+    "inline_timestamps": 3
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "file_id": "Axon_32",
+  "speakers": {
+    "TD": "Constable DWEPPES",
+    "BH": "Bailey Maia HOLLIS"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "TD",
+      "text": "Okay, Bailey, thanks for coming in to see me again today.  Um, so as we discussed for the purpose of this, we're just gonna do a video victim s-, ah, victim statement.  So the time today is 8:45am, and it's Wednesday, the 4th of March 2026.  My name is Constable DWEPPES, and my QID is TDQGN3.  Just for the purpose of the video, could you state your full name?",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "BH",
+      "text": "My name is Bailey Maia HOLLIS.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "TD",
+      "text": "Thanks, Bailey.  C-, just confirm for me that there's nobody else in the room, just you or I?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "BH",
+      "text": "It's just us.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "TD",
+      "text": "Thank you very much.  Um, so I'm just gonna talk through the process that we talked about earlier on.  So earlier today you agreed it was okay to record this on video and I need to check with you that you're still okay with that?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "BH",
+      "text": "Yeah, that's okay.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "TD",
+      "text": "Are you aware Flynn will be able to view this video?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "TD",
+      "text": "Okay.  Are you aware that this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "TD",
+      "text": "And you agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "TD",
+      "text": "Brilliant.  Okay, I need to obtain a promise from you now.",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "BH",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "TD",
+      "text": "What we record today could be used as evis-, n-, evidence in Court so it's important that you tell the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "BH",
+      "text": "I promise.",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "TD",
+      "text": "Thank you very much.  Okay, tell me what happened today.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "BH",
+      "text": "I got home from work at about eight o'clock this morning; my friend, Harper, arrived shortly after that.  Harper was in the laundry helping me with my washing, and I was in the front hallway putting my bag away.  The front door was wide open and my ex, Flynn, suddenly appeared and walked inside; I got a fright because I didn't expect him at all.  He said that he wanted to move back in and it wasn't right that I had just left him, you know, su-, stuff like that.  Oh, he was pissed, I could smell alcohol on him.  I told him that I had wasted enough of my life on him and there was no way that I was taking him back.  This made Flynn really angry and he pushed me into the wall behind the front door; I couldn't move and I was very scared.",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "BH",
+      "text": "He grabbed my upper arms with both hands and tried to shake me, that's when my shirt got ripped.  Then he shouted, \"Fuck you\", and threw me on the floor.  This is when Harper came out into the hallway and shouted, \"What the hell are you doing?\"  Flynn turned and ran out the front doorway.  Harper said the Police were coming and h-, um, helped me stand up.  Harper had to leave to go to an appointment but, um, Harper's happy to speak to you later.  This whole thing has, ah, s-, obviously, really shaken me up, I, I wonder if it would just be sh-, just safer just to go back, um, back together with Flynn.",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "TD",
+      "text": "Thank you for that.  Um, explain the push to me in a little bit more detail.",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "BH",
+      "text": "So, um, when he pushed me against the wall he used his open palms on my shoulders.  Ah, he grabbed both of my arms just above my elbows, ah, after that, and he shook me violently multiple times.  Um, he then, still gripping me, and he sort of swung me around and  onto the floor.  Um, yeah, that was kind of, that was it really.",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "TD",
+      "text": "What injuries did you receive?",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "BH",
+      "text": "My hip's really sore, um, when I landed on the floor, but apart from that I'm, I'm okay, like, I've, I don't need to go to the hospital or anything.",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "TD",
+      "text": "Have you seen your GP?",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "BH",
+      "text": "No, I'm, I'll be okay.",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "TD",
+      "text": "Can you describe to me where the incident took place within your ...",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "TD",
+      "text": "... within your property?",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "BH",
+      "text": "Sure.  So it was, it was sort of i-, by the front door, and there's a wall and he, he pushed me into it, but there was no, um, there was no damage to the wall or anything, like, the, you know, it's, it's all right.",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "TD",
+      "text": "And you described your shirt being ripped, tell me about that.",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "BH",
+      "text": "So, um, yeah, so, like, one of the buttons came off and I, I can't use it, I'll have to replace it.",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "TD",
+      "text": "Okay, mmhm.  You talked about, um, a witness, tell me a wee bit about your witness.",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "BH",
+      "text": "So, um, Harper's my friend, Harper JOSEPH.  Ah, yeah, he was the only person there at the time, like, there was no - we, we don't have any other flatmates or kids or anything like that, it was just, just me, Harper and, um ...",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "TD",
+      "text": "Mmhm.",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "BH",
+      "text": "... and Flynn.",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "TD",
+      "text": "So there were no children present in the flat at the time, and no children in the area that could see it from the front door?",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "BH",
+      "text": "No, no ...",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "TD",
+      "text": "Yeah, thank you.",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "BH",
+      "text": "... definitely not, it was inside.",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "TD",
+      "text": "Okay, yeah.  You talked about his drinking, um, tell me about that.",
+      "timestamp": null
+    },
+    {
+      "index": 40,
+      "speaker": "BH",
+      "text": "So, I suppose to give context, like, Flynn and I, we've been together for two years, and, um, we moved in together about a year ago, and we just broke up two weeks ago.  I, I kicked him out because his temper's been getting really bad and he's just been controlling me, like, ringing me when I'm out, being rude to my friends and family, texting me every day, and, yeah, he's just, he's - I'm just quite scared of him at the moment.  Like, his drinking's really bad, and, like, yeah, just nervous.",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "TD",
+      "text": "Has that been progressing, the drinking?",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "BH",
+      "text": "Yeah, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "TD",
+      "text": "Okay, all right, thank you.  Um, can you just confirm the full name of, of Flynn for me?",
+      "timestamp": "00:05:02"
+    },
+    {
+      "index": 44,
+      "speaker": "BH",
+      "text": "Yeah.  So Flynn's, Flynn's name is Flynn Tracey MORGAN.",
+      "timestamp": null
+    },
+    {
+      "index": 45,
+      "speaker": "TD",
+      "text": "Thank you.  Do you know - are you aware if there's any orders in place, like a police safety order or a protection order in place?",
+      "timestamp": null
+    },
+    {
+      "index": 46,
+      "speaker": "BH",
+      "text": "No, no, we haven't had anything like that.",
+      "timestamp": null
+    },
+    {
+      "index": 47,
+      "speaker": "TD",
+      "text": "Okay, thank you for that.  Um, so when we started talking you promised to tell the truth a-, as, as this statement may be used in Course i-, in Court, sorry.  It is an offence to make a statement that is known by you to be false or intended to mislead.  I need you to confirm that everything you told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 48,
+      "speaker": "BH",
+      "text": "It is, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 49,
+      "speaker": "TD",
+      "text": "Okay.  This interview is ended at 8:50am on the, Wednesday, the 4th of March 2026.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:02",
+    "00:06:00"
+  ],
+  "stats": {
+    "total_turns": 50,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "BH",
+      "TD"
+    ],
+    "inline_timestamps": 3
+  }
+}

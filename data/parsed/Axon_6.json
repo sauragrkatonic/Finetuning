@@ -1,0 +1,263 @@
+{
+  "file_id": "Axon_6",
+  "speakers": {
+    "F": "Constable FIDA",
+    "BH": "Bailey Maia HOLLIS"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "F",
+      "text": "Hey there, buddy, how are you doing?",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "BH",
+      "text": "Hey.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "F",
+      "text": "Cool.  All right.  Today is, ah, Wednesday, 4th of March 2026, and the time is 8:08pm.  Ah, my name is, ah, Constable FIDA, all right.  Ah, can you introduce yourself?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "BH",
+      "text": "Yes, I'm Bailey Maia HOLLIS.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "F",
+      "text": "Can you confirm that it's, ah, just me and you in this room?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "BH",
+      "text": "Ah, yes.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "F",
+      "text": "Earlier you agreed it was okay to record this on video and I need to check that you are still okay with that?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "F",
+      "text": "You are aware that Flynn MORGAN will be able to view this video?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "F",
+      "text": "You are aware that this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "F",
+      "text": "You agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "F",
+      "text": "What we record today could be used as evidence in Court so it is important that you tell the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "F",
+      "text": "Tell me what happened today.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "BH",
+      "text": "I got home from work at about 8:00am this morning.  My friend, Harper, arrived shortly after that.  Harper was in the laundry with, in the laundry with me, ah, busy with the washing.  I was in the front hallway putting my bags away.  The front door was wide open and my ex, Flynn MORGAN, suddenly appeared and walked inside.  I got a fright because I didn't expect him.  He said that he wanted me to move back in and it wasn't right that I just left him, you know, stuff like that.  He was pissed; I could smell the alcohol on him.  I told him that I had wasted enough of my life on him and that there is no way that I was taking him back.  This made Flynn really angry and he pushed me into the wall behind the door.  I couldn't move and was very scared. He grabbed my upper arm with both hands and started shaking me.  That is when my shirt got ripped.  He then shouted, \"Fuck you\", and threw me on the floor.  That is when Harper came out of the hallway and shouted, \"What the hell are you doing, Flynn?\"  Flynn turned around and walked out the doorway.  Harper said the Police were coming and helped me",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "BM",
+      "text": "up.  Harper had to leave to go to a appointment but is happy to speak with you later.  The whole thing really shook me up, and I'm just wondering if I should get back to him so he doesn't hurt me.",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "F",
+      "text": "Um, tell me who Flynn MORGAN is.",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "BH",
+      "text": "Ah, Flynn MORGAN is the person I've been in a relationship with for the past two years; we broke up two weeks ago.",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "F",
+      "text": "W-, were there any witnesses around?",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "BH",
+      "text": "Ah, just Harper.",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "F",
+      "text": "What injuries did you receive from this, ah, incident?",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "BH",
+      "text": "My hip is sore, ah, from where I landed on the floor, but, otherwise, I feel okay.",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "F",
+      "text": "Describe the scene for me.",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "BH",
+      "text": "Ah, it was just, ah, the entry to my house, ah, the hallway, um, Flynn just moved past the door.  Ah, he pushed me with both his hands, open palms, and he grabs my arms just above my elbows and shook me several times, and then just pushed me down to the floor.",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "F",
+      "text": "Ha-, have you any, ah, ch-, children?",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "BH",
+      "text": "No, we don't have any children.",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "F",
+      "text": "Was there any children there at the time, or ...",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "BH",
+      "text": "No, there's no children living here.",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "F",
+      "text": "Can you confirm existence, or any conditions, or any orders, ah, of, like Court orders between youse two ...",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "BH",
+      "text": "Ah ...",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "F",
+      "text": "... you and your ex-partner?",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "BH",
+      "text": "No.  The Police have been here a few times but there's no current Court orders between us.",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "F",
+      "text": "How has this made you feel?",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "BH",
+      "text": "Ah, very scared and upset because I don't feel safe.",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "F",
+      "text": "When we started talking you promised to tell the truth as this statement may be used in Court.  It is an offence to make a statement that is known by you to be false or intended by you to mislead.  I need you to confirm that everything you told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "F",
+      "text": "Ah, the end time is 8:14pm.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:25"
+  ],
+  "stats": {
+    "total_turns": 40,
+    "unique_speakers": 3,
+    "speaker_initials": [
+      "BH",
+      "BM",
+      "F"
+    ],
+    "inline_timestamps": 2
+  }
+}

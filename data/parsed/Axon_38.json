@@ -1,0 +1,365 @@
+{
+  "file_id": "Axon_38",
+  "speakers": {
+    "AC": "Constable Anu CLAWDEN",
+    "MH": "Maia Bailey HOLLIS"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "AC",
+      "text": "Good afternoon.",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "MH",
+      "text": "Good afternoon.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "AC",
+      "text": "Okay.  Today is the 3rd of March 2026 and it is currently 1:56pm, and my name is Constable Anu CLAWDEN.  And can you please state your full name?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "MH",
+      "text": "Ah, Maia Bailey HOLLIS.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "AC",
+      "text": "Okay.  Okay, earlier you agreed - okay, I just want to confirm that there's no one else in this room?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "MH",
+      "text": "That's correct, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "AC",
+      "text": "Earlier you agreed that it was okay to record this on video and I need to check that you are still okay with that?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "MH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "AC",
+      "text": "And you are aware that Flynn will be able to view this video?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "MH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "AC",
+      "text": "And you are aware that this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "MH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "AC",
+      "text": "And you agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "MH",
+      "text": "I do.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "AC",
+      "text": "Okay.  What we record today could be used as evidence in Court so it's important that you tell the truth.  Ah, do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "MH",
+      "text": "I do.",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "AC",
+      "text": "Okay.  Okay, so tell me what happened today.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "MH",
+      "text": "So I got home from work about 8:00am this morning; my friend, Harper, arrived shortly after that.  Harper was in the laundry helping me with my washing and I was in the front of the hallway putting my bike away.  Um, the front door was wide open and my ex, um, Flynn, so then he appeared and walk inside.  Um, I got a fright because I didn't expect him at all.  He said that he wanted to move back in and I wasn't - and then, and I said, \"No, that's not right\", um, because I've just left him and things like that, and, ah, so he got quite angry about that.  And, um, I just could smell the alcohol, ah, directly, you know, it was on him.  Um, um, I told him that, um, I've wasted enough time in my life for him and, um, there was no way I was gonna go back with him. Um, so that made him really angry, um, and that's when he started to, yelling and pushed me on the wall, ah, just behind the front door, and, um, I actually couldn't, couldn't move at all, and, um, I got really scared at that point.  Ah, he grabbed my arm and both my hand,",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "MH",
+      "text": "um, and started to shake me, um, and that's when I got, got ripped - my shirt got ripped, sorry.  Um, then, um, he shouted, \"Fuck you\", at me.  Ah, he threw me on the floor, and that's when Harper, my friend, came out of the, over into the hallway and shouted, \"What are ...\" you know, shouted at him, ah, \"What the hell are you doing?\" um, and then that's when Flynn turned around and, um, ran out, ah, through the front door. Harper said that, um, Police was coming, and, ah, but, um, and he helped me up.  Um, and Harper had an appointment so he had to leave, ah, but he's more than happy to speak to you guys if you want to.  Um, and, yeah, the whole thing really shake me up, and, um, yeah, um, I don't know, maybe, you know, I was wondering if it would be safer for me just to go back with him, to be honest.",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "AC",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "MH",
+      "text": "Yeah, that's about it.",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "AC",
+      "text": "Thank you.  Um, can you just confirm Flynn's full name for me, please?",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "MH",
+      "text": "So Flynn Cyril MORGAN.",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "AC",
+      "text": "Okay.  And describe to me what he was wearing today.",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "MH",
+      "text": "Um, so he was wearing, um, some, um, a tee shirt, a black tee shirt with, um, a \"Gold\", um, \"Gym\", um, writed on gold letter on his tee shirt, um, jeans and a belt, black shoes and some sunnies.",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "AC",
+      "text": "Okay.  And what was your relationship like with Flynn?",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "MH",
+      "text": "Um, so we, w-, we've been toge-, well, we were together for two years.  Ah, we moved in together a year ago, but two weeks ago we broke up, oh, I broke up with him.",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "AC",
+      "text": "Yeah.  And what injuries did you receive from the incident?",
+      "timestamp": "00:05:01"
+    },
+    {
+      "index": 28,
+      "speaker": "MH",
+      "text": "Oh, just falling back, ah, you know, kind of bit sore on my hips, um, but nothing, nothing more than that.",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "AC",
+      "text": "Okay.  Was there any other damages at the property ...",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "MH",
+      "text": "Um ...",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "AC",
+      "text": "... the scene?",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "MH",
+      "text": "No, just, just my shirt that w-, got ripped, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "AC",
+      "text": "Okay.  And who witnessed this event?",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "MH",
+      "text": "Ah, it was just him, you know, me and I - me and him.",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "AC",
+      "text": "Yeah.  Did anyone - like, who ...",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "MH",
+      "text": "Um ...",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "AC",
+      "text": "... witnessed it?",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "MH",
+      "text": "Well, Harper JOSEPH was here.",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "AC",
+      "text": "Oh, Harper.",
+      "timestamp": null
+    },
+    {
+      "index": 40,
+      "speaker": "MH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "AC",
+      "text": "C-, can you just confirm her full name?",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "MH",
+      "text": "Um, Harper JOSEPH, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "AC",
+      "text": "Yeah, thank you.  Um, was there any children involved?",
+      "timestamp": null
+    },
+    {
+      "index": 44,
+      "speaker": "MH",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "index": 45,
+      "speaker": "AC",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "index": 46,
+      "speaker": "MH",
+      "text": "No, we don't, we don't have any children together.",
+      "timestamp": null
+    },
+    {
+      "index": 47,
+      "speaker": "AC",
+      "text": "And how has this made you feel?",
+      "timestamp": null
+    },
+    {
+      "index": 48,
+      "speaker": "MH",
+      "text": "Ah, re-, like, li-, like I said earlier, really, yeah, I'm really shake up.",
+      "timestamp": null
+    },
+    {
+      "index": 49,
+      "speaker": "AC",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 50,
+      "speaker": "MH",
+      "text": "I'm just, yeah, really scared, um, him drinking more and more as well, and he's bickering more and more, seems to be increasing, more and more violence, and then, yeah, so a bit scared.",
+      "timestamp": null
+    },
+    {
+      "index": 51,
+      "speaker": "AC",
+      "text": "Okay, thank you.  Um, when we started talking you promised that, you t-, promised to tell the truth as this statement may be used in Court.  It is an offence to make a statement that is known by you to be false or intended by you to mislead.  I need to confirm that everything you told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 52,
+      "speaker": "MH",
+      "text": "It is.",
+      "timestamp": null
+    },
+    {
+      "index": 53,
+      "speaker": "AC",
+      "text": "Okay.  Um, today is the - oh, I just want to confirm that your full name is, um, Bailey Maia HOLLIS?",
+      "timestamp": null
+    },
+    {
+      "index": 54,
+      "speaker": "MH",
+      "text": "Yes, it is, mm.",
+      "timestamp": null
+    },
+    {
+      "index": 55,
+      "speaker": "AC",
+      "text": "Yeah.  Okay, we'll end it at 2:02pm, and, yes, thank you so much for your time.",
+      "timestamp": null
+    },
+    {
+      "index": 56,
+      "speaker": "MH",
+      "text": "Thank you very much.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:01",
+    "00:07:22"
+  ],
+  "stats": {
+    "total_turns": 57,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "AC",
+      "MH"
+    ],
+    "inline_timestamps": 3
+  }
+}

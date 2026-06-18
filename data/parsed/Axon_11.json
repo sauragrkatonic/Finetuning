@@ -1,0 +1,509 @@
+{
+  "file_id": "Axon_11",
+  "speakers": {
+    "YM": "Constable Yerevan MORGAN",
+    "AD": "Ashley Sarah DUNCAN"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "YM",
+      "text": "Right, I'm, um, Constable Yerevan MORGAN, I'm conducting an interview.  Um, today's date is the 5th of March 2026, time now is 3:38pm on my watch, and I'm sitting here with the victim.  Can you please state your name full name, please?",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "AD",
+      "text": "Um, Ashley Sarah DUNCAN.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "YM",
+      "text": "Thank you very much.  And could you also confirm that we're, um, conducting this interview, ah, in an otherwise empty room, there's no one else present?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "AD",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "YM",
+      "text": "Thank you.  Ah, earlier you agreed it was okay to record this on video and I need to check that you're still okay with that?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "AD",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "YM",
+      "text": "You are aware that, um, Jordan Samuel BROWNING, ah, will be able to view the video?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "AD",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "YM",
+      "text": "Yes.  Um, you are aware that this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "AD",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "YM",
+      "text": "You agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "AD",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "YM",
+      "text": "Yes.  Um, what we record today could be used as evidence in Court so it's important that you will tell the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "AD",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "YM",
+      "text": "Yes, thank you.  Right, tell me what happened today.",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "AD",
+      "text": "Okay.  So about an hour ago I got home from grocery shopping.  Um, as I walked through the door, I saw Jordan sitting in the kitchen.  We're going through some stuff lately, so it has been tense around the house.  I walked past Jordan and put the groceries on the bench and began unpacking.  Jordan walked up behind me and started going through the shopping bags.  He shouted at me, \"Where's my beer?  You were supposed to get beer.  You're bloody useless, you can't even get grocery shopping right\".  Jordan carried on yelling at me yelling at me he didn't know why he was with me and stuff like that. I said to Jordan, \"There wasn't enough money for beer\", he yelled, \"There's always money for beer\".  Jordan picked up a bag of shopping and started throwing stuff at me; he threw a can of beans and he hit me right above the eye.  Um, luckily, just then my flatmate, Cam, came in and stood between Jordan and I.  Cam yelled at Jordan to get out, Jordan yelled at Cam to mind her own business, then turned and walked out, slamming the door behind him.  I haven't seen him since.  Mostly, we just argue because he's not looking for a job and he just drinks all day.  Today was different; Jordan, he just exploded.  The whole thing has really shaken me up.",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "YM",
+      "text": "Okay, thank you very much for, for sharing that.  Um, if I could just clarify, um, Cam, you're talking about Cam ...",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "AD",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "YM",
+      "text": "... who is that?",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "AD",
+      "text": "Um, she lives here as well, um, so she's our flatmate, um, and she has a two-year-old son.  Um, he was asleep in the other room.",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "YM",
+      "text": "He was asleep, so he was present in the house?",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "AD",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "YM",
+      "text": "Okay.  And have you got Cam's full name?",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "AD",
+      "text": "Um, Cam SMITH.",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "YM",
+      "text": "Cam SMITH, thanks.  Um, do you - i-, if you look at the relationship with, um, with, um, Jordan, ah, could you describe your relationship with him?",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "AD",
+      "text": "Um, we've been l-, living together for about a year, but we've been together for a couple of years, um, yeah.  Um, we haven't called the Police before about any arguments we've had 'cos they've always been over little things, so I've never bothered.  We have just had issues since Jordan lost his job due to his alcohol use.  He hasn't even been looking for another job, just been lazy.  He's just been drinking alcohol.  Um, his job was his life and he doesn't have too many friends, so I don't know.",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "YM",
+      "text": "Okay.  D-, do you know if, ah, Jordan was intoxicated at the, at the moment, at the time …",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "AD",
+      "text": "I don't know.",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "YM",
+      "text": "... of the event?  No, you don't know.",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "AD",
+      "text": "(Inaudible).",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "YM",
+      "text": "Um, did you sustain any injuries?",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "AD",
+      "text": "Um, I have a graze above my eye, and my face is so sore where he hit me.  I don't think I need to see a doctor, though.",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "YM",
+      "text": "Okay.  Um, in this incident, was anything damaged?",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "AD",
+      "text": "No, just a mess of groceries.",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "YM",
+      "text": "Just a mess in general.",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "AD",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "YM",
+      "text": "Um, this item, or maybe several items, what was it that he threw on you ...",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "AD",
+      "text": "Um ...",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "YM",
+      "text": "... or at you?",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "AD",
+      "text": "Tins of food, um, some apples, it's ...",
+      "timestamp": null
+    },
+    {
+      "index": 40,
+      "speaker": "YM",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "AD",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "YM",
+      "text": "Yeah.  Um, this, ah, Cam SMITH, did she witness everything, or ...",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "AD",
+      "text": "Um ...",
+      "timestamp": null
+    },
+    {
+      "index": 44,
+      "speaker": "YM",
+      "text": "... were there any other witnesses?",
+      "timestamp": null
+    },
+    {
+      "index": 45,
+      "speaker": "AD",
+      "text": "I'm not sure.  I - there was no other witnesses, and I'm not sure exactly when Cam came in, it was sort of …",
+      "timestamp": null
+    },
+    {
+      "index": 46,
+      "speaker": "YM",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 47,
+      "speaker": "AD",
+      "text": "... just as I got hit on the head.",
+      "timestamp": null
+    },
+    {
+      "index": 48,
+      "speaker": "YM",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 49,
+      "speaker": "AD",
+      "text": "I don't know whether she was here before that, or whether she walked in at the time, or - but she witnessed me being hit.",
+      "timestamp": null
+    },
+    {
+      "index": 50,
+      "speaker": "YM",
+      "text": "Okay.  And, um, Cam's, ah, daughter was it ...",
+      "timestamp": "00:05:15"
+    },
+    {
+      "index": 51,
+      "speaker": "AD",
+      "text": "Um ...",
+      "timestamp": null
+    },
+    {
+      "index": 52,
+      "speaker": "YM",
+      "text": "... or child ...",
+      "timestamp": null
+    },
+    {
+      "index": 53,
+      "speaker": "AD",
+      "text": "Um, son.",
+      "timestamp": null
+    },
+    {
+      "index": 54,
+      "speaker": "YM",
+      "text": "Son.",
+      "timestamp": null
+    },
+    {
+      "index": 55,
+      "speaker": "AD",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 56,
+      "speaker": "YM",
+      "text": "Um, did he witness the event you, you think?",
+      "timestamp": null
+    },
+    {
+      "index": 57,
+      "speaker": "AD",
+      "text": "N-, no, he was asleep ...",
+      "timestamp": null
+    },
+    {
+      "index": 58,
+      "speaker": "YM",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 59,
+      "speaker": "AD",
+      "text": "... in his room.",
+      "timestamp": null
+    },
+    {
+      "index": 60,
+      "speaker": "YM",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 61,
+      "speaker": "AD",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 62,
+      "speaker": "YM",
+      "text": "Um, do you know if, ah, there are any current existing, ah, safety orders or protection orders, um ...",
+      "timestamp": null
+    },
+    {
+      "index": 63,
+      "speaker": "AD",
+      "text": "N- ...",
+      "timestamp": null
+    },
+    {
+      "index": 64,
+      "speaker": "YM",
+      "text": "... in the household or ...",
+      "timestamp": null
+    },
+    {
+      "index": 65,
+      "speaker": "AD",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "index": 66,
+      "speaker": "YM",
+      "text": "... against Jordan?",
+      "timestamp": null
+    },
+    {
+      "index": 67,
+      "speaker": "AD",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "index": 68,
+      "speaker": "YM",
+      "text": "No, nothing like that.  Um, would you have a description of, ah, Jordan?",
+      "timestamp": null
+    },
+    {
+      "index": 69,
+      "speaker": "AD",
+      "text": "Um, um, he's about five eleven, quite solid build.  Um, when he left he was wearing his old, blue jeans and a black hoodie, um, um, blue jeans, and he probably put his white - he's got white sandshoes.  I noticed they're gone from the door, so I'm assuming he wore them as well.",
+      "timestamp": null
+    },
+    {
+      "index": 70,
+      "speaker": "YM",
+      "text": "Okay, yeah.  Um, how has this made you feel?",
+      "timestamp": null
+    },
+    {
+      "index": 71,
+      "speaker": "AD",
+      "text": "Shit.",
+      "timestamp": null
+    },
+    {
+      "index": 72,
+      "speaker": "YM",
+      "text": "Shit, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 73,
+      "speaker": "AD",
+      "text": "Just really mad.  I don't, I don't know what to do ...",
+      "timestamp": null
+    },
+    {
+      "index": 74,
+      "speaker": "YM",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 75,
+      "speaker": "AD",
+      "text": "... um, yeah, I don't, yeah, I just don't feel good about it at all.",
+      "timestamp": null
+    },
+    {
+      "index": 76,
+      "speaker": "YM",
+      "text": "No.  Is there anything else you want to add or that you've come to think about?",
+      "timestamp": null
+    },
+    {
+      "index": 77,
+      "speaker": "AD",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "index": 78,
+      "speaker": "YM",
+      "text": "No, okay, that's, that's good.  Um, when we started talking you promised to tell the truth as this statement may be used in Court.  Ah, it is an offence to make a statement that is known by you to be false or intended by you to mislead.  I need you to confirm that everything you told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 79,
+      "speaker": "AD",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 80,
+      "speaker": "YM",
+      "text": "Yes.  Right, um, we're ending this interview, and time on my watch is now 3:44pm.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:15",
+    "00:07:18"
+  ],
+  "stats": {
+    "total_turns": 81,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "AD",
+      "YM"
+    ],
+    "inline_timestamps": 3
+  }
+}

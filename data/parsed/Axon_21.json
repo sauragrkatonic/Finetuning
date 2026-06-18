@@ -1,0 +1,396 @@
+{
+  "file_id": "Axon_21",
+  "speakers": {
+    "C": "Constable COXON",
+    "AD": "Ashley Sarah DUNCAN"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "C",
+      "text": "It is 3:34, on Wednesday, the 4th of March 2026.  I am Constable COXON.  Would you be able to state your full name for me?",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "AD",
+      "text": "Ashley Sarah DUNCAN.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "C",
+      "text": "And we are here today to discuss the events that occurred earlier today with your partner, Jordan Samuel BROWNIE.  Um, I started the recording of the video, and can you just confirm for me that there is no one else present in the room with us?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "AD",
+      "text": "Mm, there's no one else present in the room with us, no.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "C",
+      "text": "Thank you.  Um, I'm just gonna run through a few consent questions with you.  Ah, earlier you agreed it was okay to record this on video and I just need to check that you are still okay with that?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "AD",
+      "text": "Yes, I'm still okay with that.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "C",
+      "text": "You are aware that Jordan will be able to view this video?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "AD",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "C",
+      "text": "You are aware that this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "AD",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "C",
+      "text": "And you agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "AD",
+      "text": "Ah, I do.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "C",
+      "text": "Um, what we record today could be used as evidence in Court so it is important that you tell the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "AD",
+      "text": "I, I do.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "C",
+      "text": "Mm, okay, let's just take a deep breath, be calm and tell me what happened today.",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "AD",
+      "text": "It was about an hour ago, I'd just gotten home from grocery shopping.  Ah, as I walked through the door, I saw Jordan sitting in the kitchen like he usually does.  Ah, we're going through some stuff lately, um, and it's been a bit tense around the house.  I walked past Jordan and I put the groceries on the bench and I began unpacking.  Jordan walked up behind me and he, he started going through the shopping bags.  He, um, he shouted at me, he, he said, \"Where's my beer?  You were supposed to get the beer.  You're bloody useless\", he said, \"You can't even do the shopping right\".  Jordan carried on yelling at me, he didn't know why he was with me and, and stuff like that.  I, I said to Jordan that, \"There wasn't enough money for the beer\", you know.  He yelled at me and said, \"There's always money for beer\". Ah, Jordan picked up a bag of shopping and started throwing it at me.  He, um, he threw a can of beans at me and it hit me above my eye.  Just then my flatmate, Cam, came in and stood between Jordan and I.  Cam yelled at Jordan to, \"Get out\", Jordan, Jordan",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "AD",
+      "text": "yelled at Cam to, \"Mind your own business\", then turned out and walked out, slamming the door behind him. I haven't seen him since.  Mostly we just argue, it's never anything more than that.  We argue because he's not looking for a job and he just naps all day.  Today was, it was different.  Jordan just exploded, but the whole thing has really shaken me up.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "C",
+      "text": "I really appreciate you telling me all of this, Ashley.  When he threw the can at you, you said that you had a cut on your eye.  Um, explain that to me.",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "AD",
+      "text": "Ah, yeah, I, I, I don't - I, I have a graze above my eye and my face is sore where he hit me, ah, I do-, I don't think I need to go see a doctor, though.",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "C",
+      "text": "Mm.  Um, explain to me the relationship between you and Jordan.",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "AD",
+      "text": "Jordan, um, and I have been together for, in a relationship for about two years now, and have been living together for a year.",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "C",
+      "text": "Um, Cam, what is his relationship with Jordan?",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "AD",
+      "text": "C-, ah, Cam just lives there, just i-, my flatmate, he was the only other person at the address at the time as well.  Cam has a two-year-old son that was sleeping in his room.  But, yeah, they d-, they don't really interact much besides that.",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "C",
+      "text": "And was Cam's son, did he see any of the events today?",
+      "timestamp": "00:05:19"
+    },
+    {
+      "index": 24,
+      "speaker": "AD",
+      "text": "No, not that I noticed, I think he might have been asleep in his room or in his room.",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "C",
+      "text": "And I'm just gonna take you back to the start when you came in from grocery shopping.  Can you explain that for me, just how he was?",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "AD",
+      "text": "He, he came in, he was like he always is, just lurking around and not really doing much, um, but something was different that day, I, I don't know what it was but he was, I don't know, he was a bit more - it almost f-, felt like he was, he wasn't all there.",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "C",
+      "text": "Is he always drinking?",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "AD",
+      "text": "Ah, y-, yeah, I mean, he's, he's always just - ah, I don't want to say that he's always drinking, but he doesn't have a job, and we've been having a lot of issues because of it.  He, he lost his labouring job due to drinking and alcohol, and he hasn't been looking for a job since then, so he's just been sitting at home, being lazy and drinking beer.",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "C",
+      "text": "And besides the injuries to yourself, is there any damage to your property?",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "AD",
+      "text": "Ah, I, I don't think there was any damage, no, there was no damage.  Yeah, just, just that he's, just that he's been drinking and the he just throws stuff around, but it's just mostly the drinking, you know, he's, he's been dr-, drinking a lot more lately, I'd say, 'cos the job was his way of life and he doesn't really have any friends that I know of.",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "C",
+      "text": "No other friends besides you and Cam?",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "AD",
+      "text": "He's not really friends with Cam, we're, well, they're flatmates, but he doesn't have his own friends …",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "C",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "AD",
+      "text": "… (inaudible) or if, if anyone, not anyone else that I know of.",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "C",
+      "text": "Where is he likely to go?",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "AD",
+      "text": "I don't know where Jordan has gone.  He doesn't really have any other family in Wellington.",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "C",
+      "text": "Um, so this event occurred between you and your partner, Jordan.  Um, you suffered injuries to your face, the graze and the bruising as well, on your face as well.  Um, and you're positive there's no other damage to your property?",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "AD",
+      "text": "Yeah, no other damage.",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "C",
+      "text": "Mmhm.",
+      "timestamp": null
+    },
+    {
+      "index": 40,
+      "speaker": "AD",
+      "text": "Um, just, yeah, that's, yeah, no other damage.",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "C",
+      "text": "And there, was there any other witnesses besides Cam?",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "AD",
+      "text": "Just Cam, he's the only per-, other person at the address, just got his son, but he was asleep in his room.",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "C",
+      "text": "And do you know if any neighbours heard or saw?",
+      "timestamp": null
+    },
+    {
+      "index": 44,
+      "speaker": "AD",
+      "text": "Don't, don't think there were any other neighbours would have seen.",
+      "timestamp": null
+    },
+    {
+      "index": 45,
+      "speaker": "C",
+      "text": "Ah, who called the Police?",
+      "timestamp": null
+    },
+    {
+      "index": 46,
+      "speaker": "AD",
+      "text": "Um, it was about, think it was, might have been Cam, don't remember, my head's a bit dizzy from the can …",
+      "timestamp": null
+    },
+    {
+      "index": 47,
+      "speaker": "C",
+      "text": "That's okay.",
+      "timestamp": null
+    },
+    {
+      "index": 48,
+      "speaker": "AD",
+      "text": "… it's just, ah, I don't, I don't know, I don't, I don't remember.",
+      "timestamp": null
+    },
+    {
+      "index": 49,
+      "speaker": "C",
+      "text": "And has there been any, like, p-, like, protection orders or police safety orders issued between you and Jordan?",
+      "timestamp": null
+    },
+    {
+      "index": 50,
+      "speaker": "AD",
+      "text": "No, we've, ah, we've never called the Police before about any other arguments that we've had, because they've always been over little things, you know, we've never had a big argument, b-, but I suppose this was a small thing but, um, I've never called the Police so we, we ha-, you know, we've never bothered to call them, so I think (inaudible).",
+      "timestamp": null
+    },
+    {
+      "index": 51,
+      "speaker": "C",
+      "text": "Describe Jordan for me.",
+      "timestamp": null
+    },
+    {
+      "index": 52,
+      "speaker": "AD",
+      "text": "Jordan, he is, he lives with me, he's - his job, he's unemployed, um, he's about five eleven, he likes to say six foot, but it's five eleven.  Um, and he's pretty solid built, ah, and he was wearing old blue jeans and a black hoodie.  I think he was wearing a black Iron Maiden tee shirt with his blue jeans and white sandshoes.  He's, ah, he's - I love him.",
+      "timestamp": null
+    },
+    {
+      "index": 53,
+      "speaker": "C",
+      "text": "How did this event between you and Jordan make you feel today?",
+      "timestamp": "00:10:37"
+    },
+    {
+      "index": 54,
+      "speaker": "AD",
+      "text": "Um, it sucks, you know.  Um, I don't want to admit it, you know, I love him, he, he's my everything, um, and, you know, we've had, we've had a lot of arguments before, though, a lot of small stuff, b-, but I never thought that he'd, he'd actually, he'd do anything to hurt me and, um, and, you know, that breaks my heart.  I don't want - you know, I, if I can't trust Cam t-, w-, ah, Jordan, I don't know who else I can trust.  My head hurts …",
+      "timestamp": null
+    },
+    {
+      "index": 55,
+      "speaker": "C",
+      "text": "Your head.",
+      "timestamp": null
+    },
+    {
+      "index": 56,
+      "speaker": "AD",
+      "text": "… my face hurts, and the only person I thought wouldn't hurt me did, did this to me so, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 57,
+      "speaker": "C",
+      "text": "I'm really sorry that this happened to you, and I really appreciate you coming and doing this with me.  Is there anything else that you want to tell me today?",
+      "timestamp": null
+    },
+    {
+      "index": 58,
+      "speaker": "AD",
+      "text": "Um, I think that was about it, thank you.",
+      "timestamp": null
+    },
+    {
+      "index": 59,
+      "speaker": "C",
+      "text": "Um, when we started talking today you promised to tell the truth as this statement may be used in Court.  It is an offence to make a statement that is known by you to be false and intended by you to mislead.  I need you to confirm that everything you told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 60,
+      "speaker": "AD",
+      "text": "Everything I told you is the truth.",
+      "timestamp": null
+    },
+    {
+      "index": 61,
+      "speaker": "C",
+      "text": "Thank you.  It is 3:46.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:19",
+    "00:10:37",
+    "00:12:36"
+  ],
+  "stats": {
+    "total_turns": 62,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "AD",
+      "C"
+    ],
+    "inline_timestamps": 4
+  }
+}

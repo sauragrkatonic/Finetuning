@@ -1,0 +1,371 @@
+{
+  "file_id": "Axon_15",
+  "speakers": {
+    "LI": "Constable Lulumane ITAU",
+    "BH": "Bailey HOLLIS"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "LI",
+      "text": "The date is the 4th, um, oh, Wednesday, the 4th of March 2026, and the time right now is 6:06pm.  My name is Constable Lulumane ITAU, and you are?",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "BH",
+      "text": "Bailey HOLLIS.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "LI",
+      "text": "And you confirm that there is no one else present?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "BH",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "LI",
+      "text": "Earlier you agreed that it was okay to record this on video and I need to check that this is still okay?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "LI",
+      "text": "You're aware that Flynn will be able to view this video?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "LI",
+      "text": "You're aware that this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "LI",
+      "text": "You agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "BH",
+      "text": "Mmhm.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "LI",
+      "text": "Yeah.  And what we record today could be used as evidence in Court so it is important that you tell the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "LI",
+      "text": "Tell me what happened today.",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "BH",
+      "text": "So I got home from work about 8:00am this morning; my friend, Harper, arrived shortly after that.  Harper was in the laundry helping me do my washing.  I was sitting - oh, I was in the front hallway putting my bag away.  The front door was wide open and my ex, Flynn, suddenly appeared and walked inside.  I got a fright because I didn't expect him at all.  He said that he wanted to move back in and that it wasn't right I'd just left him, you know, stuff like that.  He was pissed and I could smell the alcohol on him.  I told him I, I had wasted enough of my life on him, there was no way I was taking him back.  This made Flynn very angry, and he pushed me into the wall behind the front door. I couldn't move and was very scared.  He grabbed my upper arms with both hands and started to shake me; that is when my shirt got ripped.  He shouted, \"F you\", and he threw me on the floor.  That is when Harper came out into the hallway and shouted, \"What the hell are you doing?\"  Flynn turned and ran out the front door.  Harper said the Police were coming and helped me up.  Harper had to leave to go to a appointment, and is happy to speak to you later.  This whole thing has had me really shaken up and I'm wondering if it, it is just safer to go back to him.",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "LI",
+      "text": "Okay, thanks for that.  Um, tell me Flynn's full details.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "BH",
+      "text": "Flynn MORGAN is his name, ah, he's a male Caucasian.  His birthday is the 17th of April 1997.  He's about six one tall, solid build, has short black hair, um, and today he was wearing blue old jeans, a black tee shirt with \"Gold's Gym\" on the front in gold letters, and he also had black sunglasses.",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "LI",
+      "text": "Yeah.  What is Flynn's phone number?",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "BH",
+      "text": "Ah, I don't know ...",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "LI",
+      "text": "That's okay.",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "BH",
+      "text": "... can't remember.",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "LI",
+      "text": "Cool.  What is his email?",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "BH",
+      "text": "Sorry, can't remember.",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "LI",
+      "text": "Yeah.  And, um, tell me if he has a work address.",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "BH",
+      "text": "Can't remember, but he's a plasterer.",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "LI",
+      "text": "Okay, so he's a plasterer?",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "BH",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "LI",
+      "text": "Thank you for that.  Um, explain your relationship.",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "BH",
+      "text": "So me and Flynn have been in - were in a relationship for about two years.  We moved in together about a year ago, we broke up two weeks ago.  I kicked him out because his temper has been getting worse and he has been increasingly controlling, ringing me while I'm out, being rude to my friends and family.  He has been texting me all day wanting me to take him back.",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "LI",
+      "text": "Tell me about any injuries received.",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "BH",
+      "text": "My hip is so sore where I landed on the floor, but, otherwise,+ okay.",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "LI",
+      "text": "Um, tell me th-, his actions, tell me about his actions.",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "BH",
+      "text": "When he pushed me against the wall he used his open palms on my shoulder.  He grabbed both of my arms just above my elbows ...",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "LI",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "BH",
+      "text": "... and he shook me v-, shook me violently several times.  Using the same grip on my arms, he swung me around and onto the floor.",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "LI",
+      "text": "Mmhm.  Tell me about the location.",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "BH",
+      "text": "This happened just at the back of my front door.",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "LI",
+      "text": "Okay, thanks for that.  And you mentioned Harper, ah, was there a-, oh, tell me if there was any witnesses around.",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "BH",
+      "text": "Yeah, so Harper's my friend and she was there at the time it happened ...",
+      "timestamp": null
+    },
+    {
+      "index": 40,
+      "speaker": "LI",
+      "text": "Mmhm.",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "BH",
+      "text": "... and I'm glad she was there.",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "LI",
+      "text": "Mmhm.",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "BH",
+      "text": "Um, and there was also, um, my neighbour, ah - oh, sorry, sorry, it's just, need to take a moment, um ...",
+      "timestamp": null
+    },
+    {
+      "index": 44,
+      "speaker": "LI",
+      "text": "That's okay.",
+      "timestamp": null
+    },
+    {
+      "index": 45,
+      "speaker": "BH",
+      "text": "... just trying to think back to today.  Yeah, so Harper, she's my friend and she witnessed this all.",
+      "timestamp": null
+    },
+    {
+      "index": 46,
+      "speaker": "LI",
+      "text": "Okay.  Tell me Harper's details.",
+      "timestamp": "00:05:13"
+    },
+    {
+      "index": 47,
+      "speaker": "BH",
+      "text": "Oh, sorry, I can't remember, I can't think at the moment.",
+      "timestamp": null
+    },
+    {
+      "index": 48,
+      "speaker": "LI",
+      "text": "That's all right.  Um, tell me if there were any children exposed to this incident.",
+      "timestamp": null
+    },
+    {
+      "index": 49,
+      "speaker": "BH",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "index": 50,
+      "speaker": "LI",
+      "text": "Tell me about any orders in place.",
+      "timestamp": null
+    },
+    {
+      "index": 51,
+      "speaker": "BH",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "index": 52,
+      "speaker": "LI",
+      "text": "Okay.  Um, how has this made you feel?",
+      "timestamp": null
+    },
+    {
+      "index": 53,
+      "speaker": "BH",
+      "text": "Honestly, I'm just really shaken up, um, I'm scared, I'm fearful; I just don't want him to come back.",
+      "timestamp": null
+    },
+    {
+      "index": 54,
+      "speaker": "LI",
+      "text": "Mm, okay.  When we started talking you promised to tell the truth as this statement may be used in Court.  It is offence, it i-, it is an offence to make a statement that is known by you to be false or intended by you to mislead.  I need you to confirm that everything you told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 55,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 56,
+      "speaker": "LI",
+      "text": "The end time is 6:12pm, Wednesday, the 4th of March 2026.  Thank you for your time.",
+      "timestamp": null
+    },
+    {
+      "index": 57,
+      "speaker": "BH",
+      "text": "Thank you.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:13",
+    "00:06:48"
+  ],
+  "stats": {
+    "total_turns": 58,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "BH",
+      "LI"
+    ],
+    "inline_timestamps": 3
+  }
+}

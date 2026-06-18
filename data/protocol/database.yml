@@ -1,0 +1,12 @@
+Protocols:
+  PoliceInterviews:
+    SpeakerDiarization:
+      FineTune:
+        train:
+          uri:        C:/Users/saura/Desktop/finetune/data/protocol/train.lst
+          annotation: C:/Users/saura/Desktop/finetune/data/protocol/train.rttm
+          annotated:  C:/Users/saura/Desktop/finetune/data/protocol/train.uem
+        development:
+          uri:        C:/Users/saura/Desktop/finetune/data/protocol/val.lst
+          annotation: C:/Users/saura/Desktop/finetune/data/protocol/val.rttm
+          annotated:  C:/Users/saura/Desktop/finetune/data/protocol/val.uem

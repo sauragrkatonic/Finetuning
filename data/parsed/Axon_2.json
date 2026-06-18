@@ -1,0 +1,581 @@
+{
+  "file_id": "Axon_2",
+  "speakers": {
+    "KT": "Kelia TUILA",
+    "BS": "Brooke Jane SHIELDS"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "KT",
+      "text": "Action.  All right, so today is the, Friday, the 6th of March 2026, and our time is 3:27pm.  Could you please - my name is Kelia TUILA.  Could you please state your name?",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "BS",
+      "text": "Um, my name is Brooke Jane SHIELDS.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "KT",
+      "text": "Yeah.  So there's no one else in the room with us, can you please confirm there's no one else in the room with us.",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "BS",
+      "text": "I do.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "KT",
+      "text": "Earlier you agreed it was okay to record this on video and I need to check that you are still okay with that?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "BS",
+      "text": "Oh, yes.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "KT",
+      "text": "You are aware that Matt will be able to view the video?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "BS",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "KT",
+      "text": "You are aware that this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "BS",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "KT",
+      "text": "You agree to this video being used as evidence in Court as well?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "BS",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "KT",
+      "text": "What we record today could be used as evidence in Court so it is important that you tell the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "BS",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "KT",
+      "text": "Thank you.  So just when you're ready, in your own time, could you tell me what happened today?",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "BS",
+      "text": "Um, yeah.  So about an hour or so ago I was at home watching TV.  I was laughing loudly when Matt came home.  He was in my grumpy - oh, he was in a grumpy mood and threw a, his jacket, he - his jacket and keys on the table by the door.  He said, \"It's all right for some sitting around here all day while I'm out working\", and I told him that I had just sat down and that all the housework was done.  Um, he walked into the kitchen and I heard him open the fridge door.",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "KT",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "BS",
+      "text": "Um, Matt called out, \"Where's all the bloody food?  You have eaten all that too\".  He threw a bottle of milk that hit the wall and spilled all over the floor.",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "KT",
+      "text": "It's okay, you can just take your time.",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "BS",
+      "text": "He was yelling and throwing it at me, saying I was useless and lazy.  We, we argued about the mess that he had made.  Um, Matt was really angry; he picked up my TV and threw it",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "BS",
+      "text": "on the floor smashing the se-, the screen.  He sneered, \"You can't sit around all day watching TV now, can you?\"  I screamed at him, \"I was still paying that off, you bastard\", and the noise woke my baby in the bedroom and she started crying.  I went into the bedroom to calm her down.  When I came out a few minutes later Matt had gone, and I'm really pissed off with him.  Um, he just comes around here and thinks he owns the place and now he's smashed my, ah, smashed up my TV and I haven't got the money to replace it.  Someone must have called the Police.",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "KT",
+      "text": "Hey, I really appreciate you sharing that with me.  Would you mind if I just get my notebook our for some notes?",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "BS",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "KT",
+      "text": "Yeah?  Is that okay?",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "BS",
+      "text": "That's fine.",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "KT",
+      "text": "All right, thank you.  Mm.  So I just want to confirm, who is Matt to you?",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "BS",
+      "text": "Um, Matt and I have been a relationship for two years now.",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "KT",
+      "text": "Yeah.  Youse, youse are still together?",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "BS",
+      "text": "Um, yes, but he's always around here; we don't live together.",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "KT",
+      "text": "Oh, youse don't, don't share this address, yeah.  So this is your house ...",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "BS",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "KT",
+      "text": "... that he came into, and he lives at a separate address?",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "BS",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "KT",
+      "text": "Awesome.  Would you mind if I could get some more details about Matt, like what is his full name, or just first and last name?",
+      "timestamp": "00:05:06"
+    },
+    {
+      "index": 34,
+      "speaker": "BS",
+      "text": "Oh, his full name is Matthew Sean SMITH.",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "KT",
+      "text": "Matthew Sean SMITH.  Would you happen to know his address?",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "BS",
+      "text": "Um, he lives at, um, 10 Holloway Road, Porirua.",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "KT",
+      "text": "Do you know his date of birth?",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "BS",
+      "text": "Um, 06/07/1994.",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "KT",
+      "text": "Awesome.  And then do you know his occupation?",
+      "timestamp": null
+    },
+    {
+      "index": 40,
+      "speaker": "BS",
+      "text": "Um, he works at, ah, labour for Higgins Construction.",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "KT",
+      "text": "Sorry, how do you spell that?",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "BS",
+      "text": "M-, w-, what are you talking about?",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "KT",
+      "text": "Sorry?",
+      "timestamp": null
+    },
+    {
+      "index": 44,
+      "speaker": "BS",
+      "text": "What are you talking ...",
+      "timestamp": null
+    },
+    {
+      "index": 45,
+      "speaker": "KT",
+      "text": "Hoki-, Hokin Construction.",
+      "timestamp": null
+    },
+    {
+      "index": 46,
+      "speaker": "BS",
+      "text": "H.I.G.G.I.N.S.",
+      "timestamp": null
+    },
+    {
+      "index": 47,
+      "speaker": "KT",
+      "text": "Thank you.  And would you happen to know his height?",
+      "timestamp": null
+    },
+    {
+      "index": 48,
+      "speaker": "BS",
+      "text": "Oh, he's about five eleven, solid build.",
+      "timestamp": null
+    },
+    {
+      "index": 49,
+      "speaker": "KT",
+      "text": "And what was he wearing today when you - when he did this at your house?",
+      "timestamp": null
+    },
+    {
+      "index": 50,
+      "speaker": "BS",
+      "text": "Um, he was wearing blue jeans and a black hoodie; he was wearing a black \"Iron Maiden\" tee shirt.",
+      "timestamp": null
+    },
+    {
+      "index": 51,
+      "speaker": "KT",
+      "text": "\"Iron Maiden\" tee shirt.",
+      "timestamp": null
+    },
+    {
+      "index": 52,
+      "speaker": "BS",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 53,
+      "speaker": "KT",
+      "text": "I really appreciate you remembering all these details.  Do you also know his mobile?",
+      "timestamp": null
+    },
+    {
+      "index": 54,
+      "speaker": "BS",
+      "text": "Oh, his mobile is 022 ...",
+      "timestamp": null
+    },
+    {
+      "index": 55,
+      "speaker": "KT",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 56,
+      "speaker": "BS",
+      "text": "... 616 ...",
+      "timestamp": null
+    },
+    {
+      "index": 57,
+      "speaker": "KT",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 58,
+      "speaker": "BS",
+      "text": "... 3214.",
+      "timestamp": null
+    },
+    {
+      "index": 59,
+      "speaker": "KT",
+      "text": "Okay, thank you so much for that.  So I'll go into talking about the damages that happened at your house.  Could you explain what was broken?",
+      "timestamp": null
+    },
+    {
+      "index": 60,
+      "speaker": "BS",
+      "text": "Um, it was just my TV doesn't work anymore.",
+      "timestamp": null
+    },
+    {
+      "index": 61,
+      "speaker": "KT",
+      "text": "Your TV doesn't work anymore.",
+      "timestamp": null
+    },
+    {
+      "index": 62,
+      "speaker": "BS",
+      "text": "Yes, and it cost me $699 last year and I'm still paying it off.",
+      "timestamp": null
+    },
+    {
+      "index": 63,
+      "speaker": "KT",
+      "text": "Sorry, 689?",
+      "timestamp": null
+    },
+    {
+      "index": 64,
+      "speaker": "BS",
+      "text": "Ninety-nine.",
+      "timestamp": null
+    },
+    {
+      "index": 65,
+      "speaker": "KT",
+      "text": "Ninety-nine.  Anything else been broken today?",
+      "timestamp": null
+    },
+    {
+      "index": 66,
+      "speaker": "BS",
+      "text": "No.  (Inaudible).",
+      "timestamp": null
+    },
+    {
+      "index": 67,
+      "speaker": "KT",
+      "text": "So the TV.  And he didn't damage anything else in the other rooms?",
+      "timestamp": null
+    },
+    {
+      "index": 68,
+      "speaker": "BS",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "index": 69,
+      "speaker": "KT",
+      "text": "All right.  And you mentioned your daughter, so what is her name and how old is she?",
+      "timestamp": null
+    },
+    {
+      "index": 70,
+      "speaker": "BS",
+      "text": "Um, my daughter is, she's, um, 18 months old and her name is Cheryl.",
+      "timestamp": null
+    },
+    {
+      "index": 71,
+      "speaker": "KT",
+      "text": "Her name's Cheryl.  Was she in the room a- ...",
+      "timestamp": null
+    },
+    {
+      "index": 72,
+      "speaker": "BS",
+      "text": "Um ...",
+      "timestamp": null
+    },
+    {
+      "index": 73,
+      "speaker": "KT",
+      "text": "... when this happened?",
+      "timestamp": null
+    },
+    {
+      "index": 74,
+      "speaker": "BS",
+      "text": "No she was sleeping in the, her bedroom, and ...",
+      "timestamp": null
+    },
+    {
+      "index": 75,
+      "speaker": "KT",
+      "text": "Okay, thank you for that.  So was there anyone else who could have witnessed this?",
+      "timestamp": null
+    },
+    {
+      "index": 76,
+      "speaker": "BS",
+      "text": "Um, not that I know of, but I don't know who called the Police.",
+      "timestamp": null
+    },
+    {
+      "index": 77,
+      "speaker": "KT",
+      "text": "Ah, so someone else has called us 'cos they witnessed that.  Um, all right, and you have no one else staying with you at your house?",
+      "timestamp": null
+    },
+    {
+      "index": 78,
+      "speaker": "BS",
+      "text": "No, just me and my daughter.",
+      "timestamp": null
+    },
+    {
+      "index": 79,
+      "speaker": "KT",
+      "text": "Okay, thank you for that.  Now, is there any current orders, protection orders/PSOs, against Matt?",
+      "timestamp": null
+    },
+    {
+      "index": 80,
+      "speaker": "BS",
+      "text": "Ah, no.",
+      "timestamp": null
+    },
+    {
+      "index": 81,
+      "speaker": "KT",
+      "text": "No?",
+      "timestamp": null
+    },
+    {
+      "index": 82,
+      "speaker": "BS",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "index": 83,
+      "speaker": "KT",
+      "text": "That's okay.  So how has this whole s-, thing that happened today made you feel?",
+      "timestamp": null
+    },
+    {
+      "index": 84,
+      "speaker": "BS",
+      "text": "Um, I'm so pissed at, with Matt.",
+      "timestamp": null
+    },
+    {
+      "index": 85,
+      "speaker": "KT",
+      "text": "You're pissed off?",
+      "timestamp": null
+    },
+    {
+      "index": 86,
+      "speaker": "BS",
+      "text": "Yeah, and I'm so emotional ...",
+      "timestamp": null
+    },
+    {
+      "index": 87,
+      "speaker": "KT",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 88,
+      "speaker": "BS",
+      "text": "... emotional damage.",
+      "timestamp": null
+    },
+    {
+      "index": 89,
+      "speaker": "KT",
+      "text": "Thank you, thank you for sharing with me.  I know it's not easy to be vulnerable with someone, so I really appreciate that from you, Jane, yeah.  So when we started talking you promised to tell the truth as this statement may be used in Court.  It is an offence to make a statement that is known by you to be false or intended by you to mislead.  I need you to confirm that everything you've just told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 90,
+      "speaker": "BS",
+      "text": "I do.",
+      "timestamp": null
+    },
+    {
+      "index": 91,
+      "speaker": "KT",
+      "text": "You do, thank you so much.  And the end time right now is 3:37pm.  Thank you.",
+      "timestamp": null
+    },
+    {
+      "index": 92,
+      "speaker": "BS",
+      "text": "Oh, cool.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:06",
+    "00:10:21"
+  ],
+  "stats": {
+    "total_turns": 93,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "BS",
+      "KT"
+    ],
+    "inline_timestamps": 3
+  }
+}

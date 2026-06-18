@@ -1,0 +1,47 @@
+Alignment report
+Files: 44  OK: 44  Failed: 0
+----------------------------------------------------------------------
+OK    Audio A                         segs= 94  gt= 84  dur=208s  map={'SPEAKER_00': 'A', 'SPEAKER_01': 'R'}
+OK    Audio B                         segs=133  gt=119  dur=247s  map={'SPEAKER_02': 'J', 'SPEAKER_01': 'A', 'SPEAKER_00': 'UKM'}
+OK    Audio C                         segs= 51  gt= 22  dur=269s  map={'SPEAKER_01': 'A', 'SPEAKER_00': 'J', 'SPEAKER_02': 'SPEAKER_02', 'SPEAKER_03': 'SPEAKER_03'}
+OK    Audio D                         segs=  5  gt= 14  dur=61s  map={'SPEAKER_00': 'A', 'SPEAKER_01': 'UKM'}
+OK    Axon_1                          segs= 91  gt= 43  dur=329s  map={'SPEAKER_00': 'SM', 'SPEAKER_01': 'BH'}
+OK    Axon_10                         segs= 62  gt= 51  dur=307s  map={'SPEAKER_01': 'S', 'SPEAKER_00': 'BS'}
+OK    Axon_11                         segs= 71  gt= 81  dur=431s  map={'SPEAKER_00': 'YM', 'SPEAKER_01': 'AD'}
+OK    Axon_12                         segs= 35  gt= 64  dur=282s  map={'SPEAKER_01': 'SF', 'SPEAKER_00': 'BS'}
+OK    Axon_13                         segs= 48  gt= 51  dur=396s  map={'SPEAKER_00': 'PG', 'SPEAKER_01': 'BH'}
+OK    Axon_14                         segs= 74  gt= 45  dur=434s  map={'SPEAKER_01': 'NB', 'SPEAKER_00': 'BH'}
+OK    Axon_15                         segs= 82  gt= 58  dur=398s  map={'SPEAKER_01': 'LI', 'SPEAKER_00': 'BH'}
+OK    Axon_16                         segs=126  gt= 35  dur=460s  map={'SPEAKER_00': 'FW', 'SPEAKER_01': 'BS'}
+OK    Axon_17                         segs=155  gt= 35  dur=461s  map={'SPEAKER_00': 'TA', 'SPEAKER_01': 'AD'}
+OK    Axon_18                         segs= 49  gt= 35  dur=417s  map={'SPEAKER_00': 'SM', 'SPEAKER_01': 'BH'}
+OK    Axon_19                         segs= 77  gt= 63  dur=378s  map={'SPEAKER_00': 'JB', 'SPEAKER_01': 'BH'}
+OK    Axon_2                          segs=218  gt= 93  dur=616s  map={'SPEAKER_01': 'KT', 'SPEAKER_00': 'BS'}
+OK    Axon_20                         segs=187  gt=104  dur=715s  map={'SPEAKER_00': 'JC', 'SPEAKER_01': 'BS'}
+OK    Axon_21                         segs=139  gt= 62  dur=753s  map={'SPEAKER_00': 'C', 'SPEAKER_01': 'AD'}
+OK    Axon_22                         segs=141  gt= 81  dur=902s  map={'SPEAKER_01': 'VV', 'SPEAKER_00': 'AD'}
+OK    Axon_23                         segs= 61  gt= 47  dur=315s  map={'SPEAKER_01': 'KH', 'SPEAKER_00': 'BS'}
+OK    Axon_24                         segs=129  gt= 67  dur=625s  map={'SPEAKER_01': 'RL', 'SPEAKER_00': 'BS'}
+OK    Axon_25                         segs= 77  gt= 69  dur=436s  map={'SPEAKER_01': 'MW', 'SPEAKER_00': 'AD'}
+OK    Axon_26                         segs=104  gt= 81  dur=532s  map={'SPEAKER_01': 'LN', 'SPEAKER_00': 'AD'}
+OK    Axon_27                         segs= 61  gt= 64  dur=512s  map={'SPEAKER_00': 'G', 'SPEAKER_01': 'BS'}
+OK    Axon_28                         segs=125  gt= 74  dur=494s  map={'SPEAKER_00': 'AM', 'SPEAKER_01': 'BH'}
+OK    Axon_29                         segs=115  gt= 58  dur=519s  map={'SPEAKER_01': 'MV', 'SPEAKER_00': 'BH'}
+OK    Axon_3                          segs= 81  gt= 41  dur=324s  map={'SPEAKER_00': 'CR', 'SPEAKER_01': 'AD'}
+OK    Axon_30                         segs= 77  gt= 41  dur=343s  map={'SPEAKER_01': 'J', 'SPEAKER_00': 'BH'}
+OK    Axon_31                         segs= 88  gt= 43  dur=281s  map={'SPEAKER_01': 'D', 'SPEAKER_00': 'BH'}
+OK    Axon_32                         segs= 75  gt= 50  dur=355s  map={'SPEAKER_01': 'TD', 'SPEAKER_00': 'BH'}
+OK    Axon_33                         segs= 67  gt= 37  dur=333s  map={'SPEAKER_01': 'JM', 'SPEAKER_00': 'BH'}
+OK    Axon_34                         segs= 84  gt= 63  dur=510s  map={'SPEAKER_01': 'TS', 'SPEAKER_00': 'BH'}
+OK    Axon_35                         segs= 66  gt= 54  dur=441s  map={'SPEAKER_00': 'GD', 'SPEAKER_01': 'BH'}
+OK    Axon_36                         segs= 70  gt= 73  dur=395s  map={'SPEAKER_00': 'A', 'SPEAKER_01': 'BH'}
+OK    Axon_37                         segs= 47  gt= 39  dur=298s  map={'SPEAKER_01': 'S', 'SPEAKER_00': 'BH'}
+OK    Axon_38                         segs= 80  gt= 57  dur=436s  map={'SPEAKER_00': 'AC', 'SPEAKER_01': 'MH'}
+OK    Axon_39                         segs= 90  gt= 41  dur=433s  map={'SPEAKER_00': 'SP', 'SPEAKER_01': 'BH'}
+OK    Axon_4                          segs= 49  gt= 42  dur=313s  map={'SPEAKER_00': 'YS', 'SPEAKER_01': 'BH'}
+OK    Axon_40                         segs= 90  gt= 60  dur=690s  map={'SPEAKER_01': 'HP', 'SPEAKER_00': 'BH'}
+OK    Axon_5                          segs= 46  gt= 53  dur=269s  map={'SPEAKER_01': 'EJ', 'SPEAKER_00': 'AD'}
+OK    Axon_6                          segs= 63  gt= 40  dur=318s  map={'SPEAKER_01': 'F', 'SPEAKER_00': 'BH'}
+OK    Axon_7                          segs= 90  gt= 54  dur=434s  map={'SPEAKER_00': 'KN', 'SPEAKER_01': 'BH'}
+OK    Axon_8                          segs=164  gt= 61  dur=497s  map={'SPEAKER_01': 'JM', 'SPEAKER_00': 'AD'}
+OK    Axon_9                          segs=128  gt= 48  dur=363s  map={'SPEAKER_00': 'R', 'SPEAKER_01': 'BS'}

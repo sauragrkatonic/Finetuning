@@ -1,0 +1,407 @@
+{
+  "file_id": "Axon_27",
+  "speakers": {
+    "G": "Officer GANARI",
+    "BS": "Brook Jane SHIELDS"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "G",
+      "text": "The time is 3:04pm, 4th of March, Wednesday, 2026.  This is Officer GANARI, um Constable GANARI, and, um, I'm here with Brooke in relation to a domestic incident that happened with her partner.  Ah, do you m-, might want to state your full name, Brooke?",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "BS",
+      "text": "Brook Jane SHIELDS.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "G",
+      "text": "Okay, no worries.  Um, before we get started, for the, um, purpose of, um, this interview, there is no one else in this room present besides me and, um, Brooke.  Do you mind confirming that there's no one else in the room, Brooke?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "BS",
+      "text": "There's no one else in the room.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "G",
+      "text": "Right, no worries.  Um, before we, we get to what happened, um, to you, um, there's a few things that I just need to go over.  Um, earlier before we started and I pressed the record button, um, you agreed that it was r-, okay to record this on video and I need to check that you are still okay with that?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "BS",
+      "text": "Yeah, I am.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "G",
+      "text": "Still okay, perfect.  Ah, you're aware that Matthew Sean SMITH will be able to view this video?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "BS",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "G",
+      "text": "You are aware that this video may be used in evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "BS",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "G",
+      "text": "You agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "BS",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "G",
+      "text": "No worries.  And what we record today could be used as evidence in Court so it is important that you tell me the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "BS",
+      "text": "Yes, I do.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "G",
+      "text": "Now, I'll hand it over to you.  Um, at any point you need water, let me know.  Um, tell me about what happened with you today.",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "BS",
+      "text": "Um, about an hour ago I was watching TV at home.  Um, I was laughing at the show that was on TV, and Matt came home.  He was in a really grumpy mood, he was just so angry, and he came in, he threw his jacket and his keys on the table, and then he just s-started coming in and started yelling at me.  He said, \"It's about right for some …\" like, \"It's all right for some sitting around all day while I'm working\".  He just came and sat down and was just so angry at me.  I told him that I literally just sat down and that I had done all the housework.  Um, um, he was just - like, I just could not calm him down.  He stormed off into the kitchen, and I could hear him opening the fridge door.  He called out to me, \"Where's all the bloody food?  Like, you've eaten all of that too\", and then he grabbed the milk and just, like, threw it against the wall, and there was just, just spilled food and, like,",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "BS",
+      "text": "he - just milk everywhere, and then he started blaming me for the mess, and we're just, like, arguing about that. He started yelling and swearing at me, and he was j-, he was just so angry and he just, like, would not calm down.  Um, he picked up the TV, um, and just threw it on the floor; he smashed it.  Um, like, he just s-, like, yelled at me, \"You can't sit around all day watching TV now, can you?\"  Um, I screamed at him that I was just paying that off, like, and, like, I had to replace that last year, and it's just been costing me so much money.  Um, I have a kid, and my baby was next door, and all the arguing just woke her up.  I went in to console her, and when I came back into the house he was gone, and I don't know where he went.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "G",
+      "text": "No worries, yeah, yeah.  Ah, thank you for, for sharing that.  Um, was there - was this the first time that anything like this has happened?",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "BS",
+      "text": "No.  Um, he - the Police have been in a couple of times about arguments.",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "G",
+      "text": "No worries.  And, and was there anyone else in the house besides your child?",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "BS",
+      "text": "Just my baby.",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "G",
+      "text": "Just your baby.  And, ah, s-, roughly how long ago did this happen?",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "BS",
+      "text": "About an hour ago.",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "G",
+      "text": "An hour ago, and you haven't seen him since?",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "BS",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "G",
+      "text": "Um, yeah, I mean, can you confirm the, the full name of Matthew and, and your relati-, your current relationship to him?",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "BS",
+      "text": "Um, his full name is Matthew Sean SMITH.  Um, we've been in a relationship for about two years but he doesn't live with me, but he's just there so often he basically does.",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "G",
+      "text": "Mm.  And, and did he break, did he b-, did he break the lock?  Was the lock physically damaged?",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "BS",
+      "text": "No, he has a key; he can come in.  It was just the, just the TV that he broke.",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "G",
+      "text": "And, ah, in terms of injuries, did you suffer any injuries?  Did, did anything happen to you?",
+      "timestamp": "00:05:12"
+    },
+    {
+      "index": 30,
+      "speaker": "BS",
+      "text": "No, I don't have any injuries.",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "G",
+      "text": "Um, and nothing was damaged?  So no - so the property, he didn't break anything?",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "BS",
+      "text": "Just the TV.",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "G",
+      "text": "Just the TV, but nothing else besides the TV?",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "BS",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "G",
+      "text": "Um, were there any witnesses?  Do you think any of your neighbours might've heard or anyone else in the house?",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "BS",
+      "text": "Um, there was no one else in the house besides my baby.  One of the neighbours could've heard seen 'cos, like, I didn't call it in.  I don't know who called you guys …",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "G",
+      "text": "Mm.  Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "BS",
+      "text": "… so potentially someone.",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "G",
+      "text": "Yeah, no worries.  And h-, how, how old is your child?",
+      "timestamp": null
+    },
+    {
+      "index": 40,
+      "speaker": "BS",
+      "text": "Um, my baby is 18 months old.",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "G",
+      "text": "Eighteen months, 18 months.  Um, and how was, how was she exposed to this incident?",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "BS",
+      "text": "Um, she was just in her room, she was asleep and, like, all the arguing just woke her up.",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "G",
+      "text": "Mm.  And then has she been woken up before this (inaudible)?  Was this the first time that she's woken up from Matthew's …",
+      "timestamp": null
+    },
+    {
+      "index": 44,
+      "speaker": "BS",
+      "text": "Ah, c-, I can't remember.",
+      "timestamp": null
+    },
+    {
+      "index": 45,
+      "speaker": "G",
+      "text": "Yeah, no worries.  Um, is there any, is there any previous, ah, s-, you know, is there any protection orders or anything that was issued against Matthew at any time?",
+      "timestamp": null
+    },
+    {
+      "index": 46,
+      "speaker": "BS",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "index": 47,
+      "speaker": "G",
+      "text": "No.  So this was the first time that, you know, you're giving a statement?  And Police have been there once before from what you mentioned.",
+      "timestamp": null
+    },
+    {
+      "index": 48,
+      "speaker": "BS",
+      "text": "Actually, I just remembered the Police had put a safety order in place.",
+      "timestamp": null
+    },
+    {
+      "index": 49,
+      "speaker": "G",
+      "text": "Police safety order, and then how …",
+      "timestamp": null
+    },
+    {
+      "index": 50,
+      "speaker": "BS",
+      "text": "In o-, in one of the previous incidents.",
+      "timestamp": null
+    },
+    {
+      "index": 51,
+      "speaker": "G",
+      "text": "Okay.  And, and how - do you know how long ago, roughly, that was, or you don't remember?",
+      "timestamp": null
+    },
+    {
+      "index": 52,
+      "speaker": "BS",
+      "text": "That was ages ago; it just slipped my mind.",
+      "timestamp": null
+    },
+    {
+      "index": 53,
+      "speaker": "G",
+      "text": "Mm, and do you know how long that was for?",
+      "timestamp": null
+    },
+    {
+      "index": 54,
+      "speaker": "BS",
+      "text": "So long ago that I couldn't really remember.",
+      "timestamp": null
+    },
+    {
+      "index": 55,
+      "speaker": "G",
+      "text": "Okay.  And, and he stuck to that safety order?  He stayed away wh-, while that police safety order was in place ...",
+      "timestamp": null
+    },
+    {
+      "index": 56,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 57,
+      "speaker": "G",
+      "text": "... and then after that it …",
+      "timestamp": null
+    },
+    {
+      "index": 58,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 59,
+      "speaker": "G",
+      "text": "Yeah.  And one final question for you, how do you feel?  How does this make you feel?",
+      "timestamp": null
+    },
+    {
+      "index": 60,
+      "speaker": "BS",
+      "text": "I'm just so pissed off that he came in and just broke my TV.  Like, I am struggling so much with money; I have j-, like, I've been trying to pay off the TV, and I just don't have any more money to replace it, and, yeah, I'm just pissed off that I have to pay for another one.",
+      "timestamp": null
+    },
+    {
+      "index": 61,
+      "speaker": "G",
+      "text": "Mm, no, absolutely, and, yeah, um, thank you for taking the time to, to give - share your voice and give this video statement.  Um, before we wrap th-, things up, just, just for Court purposes, um, when we started talking you promised to tell the truth as this statement may be used in Court.  It is an offence to make a statement that is known by you to be false or intended by you to mislead.  I need you to confirm that everything you told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 62,
+      "speaker": "BS",
+      "text": "It is.",
+      "timestamp": null
+    },
+    {
+      "index": 63,
+      "speaker": "G",
+      "text": "It's the truth.  Thank you for your time today, Brooke, and the time is 3:13pm, Wednesday, 4th of March two thousand - 2026.  I'm just gonna wrap the interview now.  Thank you for your time.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:12",
+    "00:08:35"
+  ],
+  "stats": {
+    "total_turns": 64,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "BS",
+      "G"
+    ],
+    "inline_timestamps": 3
+  }
+}

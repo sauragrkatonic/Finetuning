@@ -1,0 +1,293 @@
+{
+  "file_id": "Axon_14",
+  "speakers": {
+    "NB": "Constable Napjot Singh BIRIYANA",
+    "BH": "Bailey Maia HOLLIS"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "NB",
+      "text": "Okay.  So date is 5th of March 2026, and the time is 2:22pm, and my full name is Constable Napjot Singh BIRIYANA.  Could you please state your full name?",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "BH",
+      "text": "Yeah.  My full name is Bailey Maia HOLLIS.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "NB",
+      "text": "Ah, so I just want you to reconfirm the consent, and I'm just gonna ask you and you just need to respond to each question, okay?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "NB",
+      "text": "So earlier you agreed it was okay to record this on video and I need to check that you are still okay with that?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "NB",
+      "text": "You are aware that Flynn will be able to view the video?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "NB",
+      "text": "You are aware this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "NB",
+      "text": "You agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "NB",
+      "text": "All right.  So I n-, I just to obtain the promise now, so I just want you to say \"I promise\", or just say \"yes\", okay, or maybe \"no\" if you don't.",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "BH",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "NB",
+      "text": "So what we record today could be used as evidence in Court so it is important that you tell the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "NB",
+      "text": "Okay.  So tell me what happened today.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "BH",
+      "text": "Um, I got home from work - 'cos I do night shifts and, ah, I got home around eight-, 8:00, 8:00am in the morning, and, ah, my friend, Harper, she, ah, arrived short, ah, after, after that.  Um, Harper was helping me out with my laundry and I was just in the hallway putting my bag away, and the front door was, like, wide open and, um, suddenly, um, my ex-partner, ah, Flynn, um, he appeared and walked inside.  I got, um, got fright and, because I, I, I didn't expect him at all. So he said that he, he wanted to move back, and that that wasn't right, that I had just left him, you know, stuff, how hard it is, eh.  I told him that I wasted enough time for my life, ah, on him and that there was no, ah, way that I was taking, ah, like, him back.  This made, um, Flynn very angry and he pushed me, um, into the wall behind, behind the front door.  Um, I couldn't move and ver-, was very scared.  He, he grabbed my upper har-, upper arm",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "BH",
+      "text": "with both hand and stated, ah, started to shake me; that is when my shirt got ripped by him. Then he, ah, shouted, \"Fuck you\", and g-, threw, threw me on the floor like, like a ball.  And th-, this, this, this is, like, when, you know, ah, my friend, Harper, came, came out, ah, from the hallway and shouted, ah, shouted, ah, at, um, ah, Flynn, that, \"What you're doing?\" and Flynn, Flynn just turned and ran out of the front doorway, and Harper said, ah, the Police, ah, were coming, and I think she called the Police, and, um, Harper had, ah, leave to - ah, had to leave, ah, because she had some appointments.  Um, yeah, that, that was about it, and after that, ah, Police came, and, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "NB",
+      "text": "All right.  Ah, tell me the name of the offender and relationship to you.",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "BH",
+      "text": "So his name is, ah, Flynn, ah, Flynn MORGAN, and, ah, we were in a relationship, ah, for pretty much, about, like, two, two years, yeah, and, but we broke up, like, two weeks ago.",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "NB",
+      "text": "Okay.  Ah, tell me if you have suffered from any injuries during the family harm incident.",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "BH",
+      "text": "Yeah, my, my lip is sore where I landed on the floor, but, otherwise, I, I feel okay.",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "NB",
+      "text": "Okay.  And has, has anything been damaged or altered?",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "BH",
+      "text": "Um, no, there's nothing, no damage to the property, but shirt was ripped when, ah, he grabbed me, and ...",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "NB",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "BH",
+      "text": "... yeah, that is around, like, $70, I bought from the, from the Farmers.",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "NB",
+      "text": "Okay.  Ah, tell me if anyone saw or heard the event.",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "BH",
+      "text": "Um, yeah, my, my friend, Harper, um, she, she heard this, ah, happening, and she saw, ah, like, while, um, Flynn, ah, was, ah, like, you know, shaking me, um, grabbing my shoulders.",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "NB",
+      "text": "Okay.",
+      "timestamp": "00:05:14"
+    },
+    {
+      "index": 30,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "NB",
+      "text": "And were there any children who were present, or export-, exposed to this incident?",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "BH",
+      "text": "No, we don't have any children in the house, and we don't have any m-, ah, like, children together as well, no.",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "NB",
+      "text": "Okay.  And tell me if there was any existing, existence and conditions of any order, such as protection order or poli-, ah, police safety orders?",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "BH",
+      "text": "Um, no, there's nothing in the place right now.",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "NB",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "BH",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "NB",
+      "text": "And one last question, how has this made you feel?",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "BH",
+      "text": "Oh, at this time, like, he can be so controlling.  He, he seems to be getting worse, or, like, more drinking.",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "NB",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 40,
+      "speaker": "BH",
+      "text": "Um, as, as mentioned before, I think that, um, it would be better if I just went back to him, but my mum is so worried about me and doesn't me to, ah, do that.  She never liked him.  Um, I'm just, like, worried that he will keep coming round and it will just get worse, so, yeah, i-, it could become unsafe to live here.  Yeah, pretty hard.",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "NB",
+      "text": "Yeah.  Okay, s-, all right, I'm just gonna end through closure now.  So when we started talking you promised to tell the truth as this statement may be used in Court.  It is an offence to make a statement that is known by you to be false or intended by you to mislead.  I need you to confirm that everything you told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "NB",
+      "text": "Thank you.  All right, so we're gonna end this interview now, the time is 2:29pm.  Thank you.",
+      "timestamp": null
+    },
+    {
+      "index": 44,
+      "speaker": "BH",
+      "text": "Thank you.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:14",
+    "00:07:17"
+  ],
+  "stats": {
+    "total_turns": 45,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "BH",
+      "NB"
+    ],
+    "inline_timestamps": 3
+  }
+}

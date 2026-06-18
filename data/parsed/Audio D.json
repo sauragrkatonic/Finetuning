@@ -1,0 +1,106 @@
+{
+  "file_id": "Audio D",
+  "speakers": {
+    "A": "Andy",
+    "UKM": "Unknown Male"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "A",
+      "text": "Yeah, he's staying in town, so …",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "UKM",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "A",
+      "text": "… I said to him, I said to him, \"Oh, fuck, you (inaudible).",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "UKM",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "A",
+      "text": "I said we'll go and have a shower and sort our shit out and fuckin' head into town and meet him.",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "UKM",
+      "text": "Cool.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "A",
+      "text": "Yeah, that'll be good.  So I said, yeah, that palace that we checked out yesterday on our way to, to meet up with, um, fuckin', what's his name, Brian …",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "UKM",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "A",
+      "text": "… fuckin', we'll go there, eh?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "UKM",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "A",
+      "text": "And so, um, that'll be good.",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "UKM",
+      "text": "Cool.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "A",
+      "text": "Yeah, so, fuck, we'll kick back for a bit and then we'll be able to sort out shit out and fuckin' head out, eh?",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "UKM",
+      "text": "Mm, nah, sounds like a plan. (TV playing in background)",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:01:01"
+  ],
+  "stats": {
+    "total_turns": 14,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "A",
+      "UKM"
+    ],
+    "inline_timestamps": 2
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "file_id": "Axon_16",
+  "speakers": {
+    "FW": "Constable Fei WANG",
+    "BS": "Brooke Jane SHIELDS"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "FW",
+      "text": "Hi, time is 4th of March 2026, 6:03pm.  My name is Constable Fei WANG, from the Dunedin Central Station.  There's no one in the room.  Tell me your full name.",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "BS",
+      "text": "Ah, my name is Brooke Jane SHIELDS.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "FW",
+      "text": "Okay.  Earlier you agreed it was okay to record this on video and I need to check that you are still okay with that?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "BS",
+      "text": "Yes, I am okay.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "FW",
+      "text": "You are aware that Matt will be able to view the video?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "BS",
+      "text": "Yes, I agree.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "FW",
+      "text": "You are aware that this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "BS",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "FW",
+      "text": "You agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "BS",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "FW",
+      "text": "What we record today could be used as evidence in Court so it is important that you tell me the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "BS",
+      "text": "Yes, I promise.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "FW",
+      "text": "Tell me what's happened today.",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "BS",
+      "text": "Oh, about an hour or so ago I was at home watching TV.  I was laughing loudly when Matt came home.  He was in a grumpy mood and threw his jacket and keys on the, on the table by the door, and he said, \"It's all right for some sitting around all day while I'm out working\".  I told him (inaudible), that I just sat down and, and that all the housework's all, was done. He walk into the kitchen and I heard him open the fridge door.  Matt called out, \"Where all the bloody food?  You have eaten all that too\", and then he throw the bottles of milk that hit that hit the wall and spilt all over the floor.  He was yelling and swearing at me, saying that I was useless and lazy.  We argue about the mess that h-, he had made.  Matt was really angry, and picked up the TV and he threw it on the floor, smashing the cree-, the screen, and he sneered, \"You can't sit around all, all day watching TV, now, can you?\" So I scream at him, \"I'm still paying that off, you bastard\".  The noise woke my baby in the ro-, bedroom and she started crying, s-, so I went into the bedroom and then, to calm her down.  When I came out a few minutes later, um, Matt had, had gone.  Now, I'm really pissed off with Matt, he just ca-, he just comes around here and thinks he owns the place, and now he's smashing my T-, smashing up my TV.  I haven't got the money to replace it.  Well, someone must have call the Police.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "FW",
+      "text": "Who is Matt?  Describe Matt for me.",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "BS",
+      "text": "Matthew, he lives here at 10 Hollon-, Holloway Road, Porirua.  Um, he's a male Pak-, a Pākehā male, ah, about five eleven, solid built, wearing a, he was wearing a, um, old blue jeans and black hoodies.  So he was wearing a black Iron Maiden tee shirt, blue jean and white san-, sand shoes.",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "FW",
+      "text": "Tell me about your re-, relationship with Matt.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "BS",
+      "text": "Matt and I have been relationship for two years.  We don't live together, but he always around here.",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "FW",
+      "text": "Did Matt have any family harm behaviour before?",
+      "timestamp": "00:05:07"
+    },
+    {
+      "index": 19,
+      "speaker": "BS",
+      "text": "Um, yeah, Police have been to, ah, a couple of our argument, arguments.  Once they put one of those safety order things in on Matt, but that was ages ago.",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "FW",
+      "text": "Did you have any injuries?",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "BS",
+      "text": "No, I don't have any injuries.",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "FW",
+      "text": "Has anything been damaged?",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "BS",
+      "text": "Ah, my TV doesn't work, it cost me $699 last year, so I'm still paying it off.",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "FW",
+      "text": "Anyone else in your house when this happened?",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "BS",
+      "text": "Ah, I don't know who called the Police, there was no one around, just my - me.",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "FW",
+      "text": "Regards your, um, mention about your baby wake, wake up in the bedroom, and tell me about your baby.",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "BS",
+      "text": "Um, my baby's ei-, is 18 months old, ah, her name is Sheryl, and she was asleep in the, my bedroom.",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "FW",
+      "text": "Um, could you spell the name, please?",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "BS",
+      "text": "Ah, S.H.E.R.Y.L.",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "FW",
+      "text": "How has this made you feel?",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "BS",
+      "text": "Oh, I feel disgusted, eh, um, because now my TV's gone and I feel lost, got no money to fix it.  I need some help, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "FW",
+      "text": "When we started talking you promised to tell the truth as this statement may be used in Court.  It is an offence to make a statement that is known by you to be false or intended by you to mislead.  I need you to confirm that everything you told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "BS",
+      "text": "I confirm.",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "FW",
+      "text": "The time is 1810 on my watch.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:07",
+    "00:07:46"
+  ],
+  "stats": {
+    "total_turns": 35,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "BS",
+      "FW"
+    ],
+    "inline_timestamps": 3
+  }
+}

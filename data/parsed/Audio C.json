@@ -1,0 +1,154 @@
+{
+  "file_id": "Audio C",
+  "speakers": {
+    "A": "Andy",
+    "J": "John"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "A",
+      "text": "Shit.  Fuck, I wonder who this is.",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "J",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "A",
+      "text": "Hello?  Yeah, yeah, yeah, who's this?  Oh, hey, hey, John, how are you?  Yeah, yeah, yeah.  Yeah, yeah, so it's the chalets on, ah, on Tui Road in, in Porirua, do you know where that is?  Yeah, yeah, yeah.  Oh, yeah, ah, unit 4, unit 4.  Three o'clock, yeah, yeah, nah, that's all good.  Yeah, I'm, I'm actually - yeah, yeah, yeah, look, I'll, I'll, I'll, I'll, I'll, I'll make sure that I'm here.  Hey, um, the, the, the cards, what are, what are they like?  What - they're not damaged or anything are they?  Yeah, yeah, good.",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "A",
+      "text": "Do they, do they look any, like, like, they've been opened at all?  No, by Customs, have, have they opened them?  Yeah, okay.  Fuck, well, I, I ho-, I ho-, I hope no one's gone into them, eh, 'cos, ah, there's some pretty, pretty important stuff in there to me, ah, the artefacts are pretty - they've got some pretty, pretty, pretty strong personal value.  Yeah.  Okay, all right.  All right, thank, thank you, John.  Okay, bye. Oh, yeah, oh, yeah, fuckin' my artefacts are arriving this afternoon.  That was the guy from Allied, Allied Movers, he's bringing them in.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "J",
+      "text": "Oh.",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "A",
+      "text": "He's going to deliver them here.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "J",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "A",
+      "text": "So, yeah, fuck, that'll be good, that'll be good.  Three o'clock, eh, three o'clock.  Sweet, sweet, sweet, sweet.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "J",
+      "text": "Oh, cool.",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "A",
+      "text": "What's the time now?  Fuckin' nine o'clock.  Oh, fuck, oh, fuck, I, I need to get some fresh air, eh.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "J",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "A",
+      "text": "'Cos I'm fuckin' still get-, getting itchy, getting itchy.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "J",
+      "text": "Fuck, I'm falling asleep in this chair, fuck.  I think last night's catching up on me.",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "A",
+      "text": "You did not get enough sleep last night, my boy.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "J",
+      "text": "(Laughs)",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "A",
+      "text": "That's why you've got to fuckin' make sure to have something that fuckin' brings you down afterwards …",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "J",
+      "text": "Yeah, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "A",
+      "text": "… after the party.  Fuck, well, you just have a snooze, eh, I'll fuckin' go and …",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "J",
+      "text": "Yeah, yeah.  I'm going to just kick back here.",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "A",
+      "text": "… go out and do my thing. (TV playing in background)",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "A",
+      "text": "All right, see you a bit later, Johnny boy.",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "J",
+      "text": "All right, catch you, bro.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:04:30"
+  ],
+  "stats": {
+    "total_turns": 22,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "A",
+      "J"
+    ],
+    "inline_timestamps": 2
+  }
+}

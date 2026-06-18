@@ -1,0 +1,467 @@
+{
+  "file_id": "Axon_28",
+  "speakers": {
+    "AM": "Ellie MOTU",
+    "BH": "Bailey Maia HOLLIS"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "AM",
+      "text": "Kia ora, Bailey.",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "BH",
+      "text": "Kia ora.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "AM",
+      "text": "All right, so the time is 2:55pm on Wednesday, the 4th of March 2026.  I'm Constable Ani-Ellie MOTU from the Porirua Police.  Um, can you state your full name for me, please?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "BH",
+      "text": "Ah, Bailey Maia HOLLIS.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "AM",
+      "text": "Thank you.  And just for the camera, can you just confirm that there's no one else in the room with us today?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "BH",
+      "text": "No one else here.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "AM",
+      "text": "Cool, thank you.  Um, so I'm just gonna go over a few things before I ask you some questions, ah, and I just need you to verbally respond to each question.",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "BH",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "AM",
+      "text": "So earlier you agreed it was okay to record this on video and I need to check that you are still okay with that?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "AM",
+      "text": "Okay.  And you're aware that, ah, Flynn will be able to view this video?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "AM",
+      "text": "Are you aware that this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "AM",
+      "text": "And you agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "AM",
+      "text": "Okay.  Ah, what we record today could be used as evidence in Court so it is important that you tell the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "BH",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "AM",
+      "text": "Okay, cool.  So I just want you to think back to this morning, um, and tell me what happened today.",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "BH",
+      "text": "Yeah.  So I, ah, I got home from work at about 8:00am.  I parked in the driveway, got out, ah, and as I was opening my letterbox to check the mail my ex-partner walked up behind me.  Um, I got a fright 'cos I, I hadn't seen Flynn when I pulled up.  So he's been wanting to move back in with me ever since we broke up a few weeks ago.  We talked outside by the letterbox.  He was being all nice this morning, saying we should give it another go.  I could smell alcohol on him; he was clearly pissed.  I told him that I had wasted enough of",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "BH",
+      "text": "my life on him and that there was no way that I was gonna get back t-, back with him.  This made Flynn real angry.  He pushed me backwards using two hands and I stumbled and fell over on the driveway. He shouted, \"You think you're too good for me\".  As I was laying on the driveway he sat on my chest and slapped my face twice; I was r-, was really scared.  I heard a voice yell, \"Cut it out, I called the cops, you better get out of here\".  Um, Flynn looked over his shoulder and stood up, he yelled, \"Fuck you, mind your own business\".  Flynn looked me in the eye and said, \"We're not finished until I say we're finished\".  He then ja-, jogged off out to the road.  When he stood up I grabbed his scarf in both hands; I still have it.  Then I saw my neighbour, Parker, come up the driveway to help me up.  Parker said the Police were coming.  Parker had to go home 'cos the family dog was barking inside the house.  Not long after that, you cops turned up.  This whole thing has really shaken me up, I'm wondering if it would be safer if I just go back to him.",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "AM",
+      "text": "Mm.  Yeah, I'm really sorry about what happened this morning, Bailey, and I know that you shared it with me, um, earlier and you're going over it again, so thanks for that.  Um, what I'm gonna do now is I'm just gonna ask you a couple of questions about some of the things that you just mentioned.",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "BH",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "AM",
+      "text": "Ah, so your ex, Flynn, um, can you tell me a little bit more, or tell me a little bit more about your relationship with him.",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "BH",
+      "text": "Yeah.  So we've been together for a couple of years, um, but we just recently split up, ah, couple of weeks ago.",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "AM",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "BH",
+      "text": "So, yeah, we, ah, he - we've lived together for the last year and then now we've split up, so ...",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "AM",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "AM",
+      "text": "And have you seen him in the last two weeks, until today?",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "BH",
+      "text": "Not really, today's kind of been the first one, out of nowhere.",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "AM",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "BH",
+      "text": "Didn't really want to see him, so ...",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "AM",
+      "text": "And has anything physical happened between the two of you before?",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "BH",
+      "text": "No, not previously.",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "AM",
+      "text": "No.  And just thinking about Flynn, um, can you give me his details, please, just his full name, um, and a description of him?",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "BH",
+      "text": "Yeah, so his full name's ah, Flynn Anya MORGAN.  Um, he's about six, six foot one, um, I g-, guess solid build, short black hair.  And then earlier today he was wearing a, a, old blue jeans, ah, black tee shirt with, like, \"Gold's Gym\", in gold writing across the front, and then some, like, black sunglasses.",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "AM",
+      "text": "Mm.  And the other person that was present during all of this, who are they?",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "BH",
+      "text": "Yeah, Parker, um, he's my neighbour.",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "AM",
+      "text": "Mm.",
+      "timestamp": "00:05:05"
+    },
+    {
+      "index": 40,
+      "speaker": "BH",
+      "text": "So I d-, I don't know how much he saw, but, yeah, h-, his dog started barking, came out, and he's the one who called you guys, so ...",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "AM",
+      "text": "Yeah.  And in relation to what happened this morning, do you have any injuries?",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "BH",
+      "text": "Um, my neck's sore, um, but otherwise I feel okay.  M-, my face is a bit tender, but, yeah, I d-, I don't think I have anything, like, serious.",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "AM",
+      "text": "Yeah.  And going back to the incident itself, I just want you to have a think about, um, some of the actions, or the way that he grabbed you and hit you, um, and tell me about that.",
+      "timestamp": null
+    },
+    {
+      "index": 44,
+      "speaker": "BH",
+      "text": "Yeah.  So when he pushed me he used his two open palms to shove me on both my shoulders.  Fell on my back with my feet nearest the road, ah, and he, like, kneeled over my chest with his legs either side of my body.  Ah, he slapped me, slapped me twice on my left cheek with his open right hand ...",
+      "timestamp": null
+    },
+    {
+      "index": 45,
+      "speaker": "AM",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 46,
+      "speaker": "BH",
+      "text": "... um, yeah, and then kind of, like, sat on my, on my chest, so ...",
+      "timestamp": null
+    },
+    {
+      "index": 47,
+      "speaker": "AM",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 48,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 49,
+      "speaker": "AM",
+      "text": "And in terms of any police safety orders or protection orders, um, has Flynn had any of those in the past?",
+      "timestamp": null
+    },
+    {
+      "index": 50,
+      "speaker": "BH",
+      "text": "Um, I, I think he may have, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 51,
+      "speaker": "AM",
+      "text": "Mm.  Any current protection orders ...",
+      "timestamp": null
+    },
+    {
+      "index": 52,
+      "speaker": "BH",
+      "text": "Ah ...",
+      "timestamp": null
+    },
+    {
+      "index": 53,
+      "speaker": "AM",
+      "text": "... or police safety orders?",
+      "timestamp": null
+    },
+    {
+      "index": 54,
+      "speaker": "BH",
+      "text": "No, no.",
+      "timestamp": null
+    },
+    {
+      "index": 55,
+      "speaker": "AM",
+      "text": "No.  Um, and obviously there was, you know, some physical interaction between the two of you, but has anything else at your home or property been damaged?",
+      "timestamp": null
+    },
+    {
+      "index": 56,
+      "speaker": "BH",
+      "text": "No, no, no, nothing else.  He, he didn't go inside, so ...",
+      "timestamp": null
+    },
+    {
+      "index": 57,
+      "speaker": "AM",
+      "text": "Mm.  And were there any children present?",
+      "timestamp": null
+    },
+    {
+      "index": 58,
+      "speaker": "BH",
+      "text": "No, no, we have no kids.",
+      "timestamp": null
+    },
+    {
+      "index": 59,
+      "speaker": "AM",
+      "text": "You have no kids?",
+      "timestamp": null
+    },
+    {
+      "index": 60,
+      "speaker": "BH",
+      "text": "No, and there were none around.",
+      "timestamp": null
+    },
+    {
+      "index": 61,
+      "speaker": "AM",
+      "text": "And none around.  And just one more question before we wrap this up, um, how did this make you feel?",
+      "timestamp": null
+    },
+    {
+      "index": 62,
+      "speaker": "BH",
+      "text": "Ah, it's just really shaken me up.  I'm pretty upset, I don't feel very safe, ah ...",
+      "timestamp": null
+    },
+    {
+      "index": 63,
+      "speaker": "AM",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 64,
+      "speaker": "BH",
+      "text": "... you know, the fact that he was kind of t-, just, like, turned up unannounced just left me just feeling like he could just be round the corner.  So, yeah, I feel quite uneasy, upset ...",
+      "timestamp": null
+    },
+    {
+      "index": 65,
+      "speaker": "AM",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 66,
+      "speaker": "BH",
+      "text": "... scared.",
+      "timestamp": null
+    },
+    {
+      "index": 67,
+      "speaker": "AM",
+      "text": "Yeah, I'm really sorry about that.  Cool, so thank you for answering my questions, Bailey.  Um, I just have one more statement I need to give you before we wrap this up.",
+      "timestamp": null
+    },
+    {
+      "index": 68,
+      "speaker": "BH",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 69,
+      "speaker": "AM",
+      "text": "So when we started talking you promised to tell the truth as this statement may be used in Court.  It is an offence to make a statement that is known by you to be false or intended by you to mislead.  I need you to confirm that everything you told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 70,
+      "speaker": "BH",
+      "text": "Yes, it's the truth.",
+      "timestamp": null
+    },
+    {
+      "index": 71,
+      "speaker": "AM",
+      "text": "Cool, thank you.  Ah, so the end time is 3:03pm, um, and, yeah, that's the end of our interview.",
+      "timestamp": null
+    },
+    {
+      "index": 72,
+      "speaker": "BH",
+      "text": "Thank you.",
+      "timestamp": null
+    },
+    {
+      "index": 73,
+      "speaker": "AM",
+      "text": "Thank you.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:05",
+    "00:08:19"
+  ],
+  "stats": {
+    "total_turns": 74,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "AM",
+      "BH"
+    ],
+    "inline_timestamps": 3
+  }
+}

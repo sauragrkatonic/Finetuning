@@ -1,0 +1,460 @@
+{
+  "file_id": "Axon_36",
+  "speakers": {
+    "A": "Constable AKSHAY",
+    "BH": "Bailey Maya HOLLIS"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "A",
+      "text": "Hi.  It is now 5:16pm, Tuesday, and the date is 3rd of March 2026.  My name is Constable AKSHAY from Porirua Police Station.  State your full name, please.",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "BH",
+      "text": "Ah, my full name is, ah, Bailey Maya HOLLIS.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "A",
+      "text": "Okay, thank you.  Can you please tell, is there anybody, anyone in the room?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "BH",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "A",
+      "text": "Okay.  So then I need to grab your consent first.  So earlier you agreed that it was okay to record this on video and I need to check that you are still okay with that?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "A",
+      "text": "You are aware that MORGAN will be able to view this video?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "A",
+      "text": "You are aware that this video will, may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "A",
+      "text": "You agree to this video being used a-, as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "A",
+      "text": "So I need to obtain a promise from you.  What we record today could be used as evidence in Court so it is important that you tell the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "A",
+      "text": "Tell me what happened today.",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "BH",
+      "text": "Ah, like, I finished my work, it was around, like, 8:00am in the morning.  I do nightshift and I came back from work, and then, now I was at home with my, ah, with my friend, Harper, and in the laundry area.  So that's where, ah, ah, my ex-partner, you know, showed up and, ah, we - ah, we, we were doing, like, Court lately, and then he showed up.  He was, he was just asking me if I then just, ah, take him back in the, you know, in the house.  So we got separately, like, recently, and he was asking me if I can get back.  I told him that I wish for my whole life on you, that I want, ah, him coming back on me, \"And then you, like ...\" and coming and staying here again, \"So I don't want that drama again\". And, ah, so he started getting angry, and we started getting argue and he was yelling at me, and he was getting very angry.  And, ah, as soon as he got angry, and he just pushed me against the wall and he just hold, ah, like, both my hands like that and he rubbed them against the wall, and, like, of course, he's, like, ah, more stronger than me, and then he pushed me on the floor.  And, ah, so while that incident, he, he ripped, like, my shirt, and, ah, after that he just, ah, he just left and my, my, my friend, Harper, was there to look after me.",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "A",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "BH",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "A",
+      "text": "Sorry to hear.  Can you confirm MORGAN's full name, please?",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "BH",
+      "text": "Yeah, his, ah, full name is, ah, Flynn (inaudible) MORGAN.",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "A",
+      "text": "Okay.  Explain your relationship with him.",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "BH",
+      "text": "Yeah.  We were in relationship, like, for two years, and, ah, we recently got separated, ah, couple of weeks ago, and, ah, we are not living together; we were living together before, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "A",
+      "text": "Okay.  You mentioned that he hold you up from your arms and push it.",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "A",
+      "text": "Were there any injuries you received?",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "BH",
+      "text": "Yeah, I had, like, you know, bruises on my arm while he just, like, rubbing my arms on the wall, and, ah, I had a sore hip, and, ah, when he just threw me on the ground.",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "A",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "A",
+      "text": "Has anything damage or alter at the time of incident at the place?",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "BH",
+      "text": "No, nothing was damaged in the place, s-, place, place is all right.",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "A",
+      "text": "Okay.  You also mentioned about some drinking in - ah, how often he drinks?",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "BH",
+      "text": "Yeah, he was like - when he came, he smelt like he was drinking.  Then, ah, before, like, he used to drink s-, ah, you know, like, little bit, and now he's, like, pretty much on the",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "BH",
+      "text": "spirits; he drinks a lot now.  So it w-, i-, i-, it's like he, he drinks every day now, so he went - when he came, like, eight o'clock in the morning he smelt like he was drunk, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "A",
+      "text": "Was there any witnesses at the scene?",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "BH",
+      "text": "Yeah, there were just one, my friend, Harper, was there, and, ah, she just came there to help me, and, ah, she's, like, ah, ah, one of my good friends I have here.",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "A",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "A",
+      "text": "What is the name of your friend?",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "BH",
+      "text": "Yeah, name is like, Harper Willow, ah, JOSEPH, that's her full name.",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "A",
+      "text": "How long you are friend for?",
+      "timestamp": null
+    },
+    {
+      "index": 40,
+      "speaker": "BH",
+      "text": "Yeah, we've been friends, like, quite a while, it's like, it's been, like, few years we're friends. We met at work before and then n-, now we get along really well.",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "A",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "A",
+      "text": "Was there any children, ah ...",
+      "timestamp": null
+    },
+    {
+      "index": 44,
+      "speaker": "BH",
+      "text": "No, we ...",
+      "timestamp": null
+    },
+    {
+      "index": 45,
+      "speaker": "A",
+      "text": "... exposed to this incident?",
+      "timestamp": null
+    },
+    {
+      "index": 46,
+      "speaker": "BH",
+      "text": "… we, we, we have no children.",
+      "timestamp": null
+    },
+    {
+      "index": 47,
+      "speaker": "A",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 48,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 49,
+      "speaker": "A",
+      "text": "Do you know what he was wearing when he left?",
+      "timestamp": null
+    },
+    {
+      "index": 50,
+      "speaker": "BH",
+      "text": "Yeah, he had, ah, he was wearing, like, the blue jeans, old blue jeans, and, ah ...",
+      "timestamp": null
+    },
+    {
+      "index": 51,
+      "speaker": "A",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 52,
+      "speaker": "BH",
+      "text": "... wearing a black tee shirt, and he had, ah, ah, glasses on his head ...",
+      "timestamp": null
+    },
+    {
+      "index": 53,
+      "speaker": "A",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 54,
+      "speaker": "BH",
+      "text": "... and, ah, that's all kind of things he was wearing that time, and, yeah ...",
+      "timestamp": null
+    },
+    {
+      "index": 55,
+      "speaker": "A",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 56,
+      "speaker": "BH",
+      "text": "... sneakers, shoes, in the, shoes in there.",
+      "timestamp": null
+    },
+    {
+      "index": 57,
+      "speaker": "A",
+      "text": "Mm.  Is there any order in place?",
+      "timestamp": null
+    },
+    {
+      "index": 58,
+      "speaker": "BH",
+      "text": "Order, like?",
+      "timestamp": null
+    },
+    {
+      "index": 59,
+      "speaker": "A",
+      "text": "Ah, public, p-, ah, police safety order?",
+      "timestamp": null
+    },
+    {
+      "index": 60,
+      "speaker": "BH",
+      "text": "No, no, no, we, no, no, no, we, cos we just got separated a couple of weeks ago, this was the, like, first time he came like that, and ...",
+      "timestamp": null
+    },
+    {
+      "index": 61,
+      "speaker": "A",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 62,
+      "speaker": "BH",
+      "text": "... um, so there's nothing in the place ...",
+      "timestamp": null
+    },
+    {
+      "index": 63,
+      "speaker": "A",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 64,
+      "speaker": "BH",
+      "text": "... at this moment.",
+      "timestamp": null
+    },
+    {
+      "index": 65,
+      "speaker": "A",
+      "text": "How did this make you feel?",
+      "timestamp": null
+    },
+    {
+      "index": 66,
+      "speaker": "BH",
+      "text": "Yeah, it's like, it's quite a, shaken me up 'cos, ah, this is the first time I saw him like this and he was, like, very, very threatening to me, and then just made me scared.  I just don't feel safe staying there and it's like, very, very, not a good situation, and that is - like, (inaudible) nobody wants to be in there and, ah, I just don't feel safe, you know, like, when he's there, when around him; it was like very threatening situation for me.",
+      "timestamp": null
+    },
+    {
+      "index": 67,
+      "speaker": "A",
+      "text": "Okay, okay.",
+      "timestamp": null
+    },
+    {
+      "index": 68,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 69,
+      "speaker": "A",
+      "text": "Okay.  Ah, right now, okay, ah, we are going to end this interview.  So when we started talking you promised to tell the truth a-, the statement may be used in Court.  It is an offence to make a statement that is known by you to be false or intended by you to mislead.  I need you to confirm that everything you told me today is truth?",
+      "timestamp": null
+    },
+    {
+      "index": 70,
+      "speaker": "BH",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 71,
+      "speaker": "A",
+      "text": "Okay.  So now the time is 5:22pm, and the date is 3rd of March 2026, and the day is Tuesday.",
+      "timestamp": null
+    },
+    {
+      "index": 72,
+      "speaker": "BH",
+      "text": "Thank you.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:06:41"
+  ],
+  "stats": {
+    "total_turns": 73,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "A",
+      "BH"
+    ],
+    "inline_timestamps": 2
+  }
+}

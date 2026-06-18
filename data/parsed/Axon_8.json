@@ -1,0 +1,389 @@
+{
+  "file_id": "Axon_8",
+  "speakers": {
+    "JM": "Recruit Jordan MATTHEWS",
+    "AD": "Ashley Sarah DUNCAN"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "JM",
+      "text": "Ah, today's date is Thursday, the 5th of March 2026, the time is 4:12pm, ah, and my name is Recruit Jordan MATTHEWS.  Ah, could you please state your full name?",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "AD",
+      "text": "Ah, my name's Ashley Sarah DUNCAN.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "JM",
+      "text": "Awesome.  Ashley, can you please confirm that there is nobody else in the room with us?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "AD",
+      "text": "Ah, no, no one's in the room.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "JM",
+      "text": "Perfect.  Ah, earlier you agreed it was okay to record this on video and I need to check that you are still okay with this?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "AD",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "JM",
+      "text": "Ah, you are aware that Jordan will be able to view the video?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "AD",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "JM",
+      "text": "Ah, you are aware that this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "AD",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "JM",
+      "text": "You agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "AD",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "JM",
+      "text": "Awesome.  Ah, what we record today could be used as evidence in Court so it is important that you tell the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "AD",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "JM",
+      "text": "Awesome, thank you, Ashley.  Ah, so, Ashley, tell me what happened today.",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "AD",
+      "text": "Um, so about an hour ago I got home from the grocery shop.  Um, as I walked through the door, I saw Jordan sitting in the kitchen.  We, we have been going through some stuff lately, so it's been a bit tense around the house.  I walked past Jordan and put the groceries on the bench and began to unpack.  Jordan walked up behind me and sta-, and started going through the shopping bags; he started to shout at me and asked, \"Where's my beer?  We were supposed to get - you were supposed to get a beer.  You're bloody useless, you can't even get the shopping right\".  Jordan carried on yelling at me he didn't know why he was with me and stuff like that. I said to Jordan there wasn't enough money for beer, and then he yelled, \"There's always money for beer\".  Jordan picked up a bag of shopping and started throwing stuff at me; he threw a can of beans that hit me above my eye.  Just then, my flatmate, Cam, came in and stood between Jordan and I.  Cam yelled at Jordan to get out, Jordan yelled at Cam to mind her own business, then turned and walked out, slamming the door behind him.  I haven't seen him since.  Mostly we just argue because he's not looking for a job and just drinks all day.  Today was different; Jordan just exploded.  This whole thing was really shaken - has shaken me up.",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "JM",
+      "text": "So thank you for that, Ashley.  Ah, so you mentioned that, ah, Jordan was throwing things at you; what things did he throw?",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "AD",
+      "text": "Um, I don't remember everything that he threw at me, there was quite a bit of things.  Um, it was just the groceries that I bought that was in the bag, but I, I do remember a can of beans hitting me, um, just above my eye.",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "JM",
+      "text": "Okay.  Ah, when you mentioned your flatmate, Cam, coming in, ah, was she home for the whole incident?",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "AD",
+      "text": "Um, yeah, she was home for the whole incident, but she only just came out of her room when she heard the yelling.  Um, he got pretty loud, and we were kind of just going back and forth, um, and he got loud, and that's when she came out, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "JM",
+      "text": "Okay, cool, thank you - ah, sorry, not cool.  Thank you.  How long, ah, how long has Jordan not had a job for?",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "AD",
+      "text": "(Laughs)",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "JM",
+      "text": "You just take a moment, that's okay.",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "AD",
+      "text": "Um, sorry.",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "JM",
+      "text": "That's okay, that's all right.",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "AD",
+      "text": "Um, Jordan, ah, Jordan had - he had a job, but he - due to his alcohol use, it's been a couple of months now that he's just been at home, and he's not really trying to look for a job or anything, so it's just been a little bit hard, and, um, most of the time, often, it comes off that he has been just laz-, he's been lazy, um, but, yeah, it's just been a couple of months now.",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "JM",
+      "text": "Okay, thank you.  Ah, does Jordan drink a lot?",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "AD",
+      "text": "Um, he does drink a lot, um, sometimes more than he should, um, more so lately.  Um, but, yeah, he doe-, he does drink a lot often.",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "JM",
+      "text": "Okay, thank you.  And I just had one more question: ah, does Jordan often yell at Cam?",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "AD",
+      "text": "Um, no, not that I know of, no, he doesn't.",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "JM",
+      "text": "Okay, thank you, ah, awesome.  So can you confirm, ah, the full name of the male we've just been speaking about?",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "AD",
+      "text": "Um, Jor- ...",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "JM",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "AD",
+      "text": "... Jordan's full name is Jordan Samuel BROWI-, ah, BROWNING.",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "JM",
+      "text": "Awesome, thank you.  Ah, and what's your relationship?",
+      "timestamp": "00:05:04"
+    },
+    {
+      "index": 35,
+      "speaker": "AD",
+      "text": "Um, Jordan and I have been - (laughs) s- ...",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "JM",
+      "text": "Take a moment.",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "AD",
+      "text": "Sorry.",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "JM",
+      "text": "It's okay.",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "AD",
+      "text": "Um, Jordan a-, and I have been in a relationship for two years, um, but we've only been living together for one year.",
+      "timestamp": null
+    },
+    {
+      "index": 40,
+      "speaker": "JM",
+      "text": "Okay, thank you.  Ah, and just, um, you, you said that, that Jordan has left the house ...",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "AD",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "JM",
+      "text": "... ah, we would just like a description of, um, a description of Jordan just so that we can, ah, hopefully pick him up and have, have a conversation with him, ah, i-, if you were able to give that to me.",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "AD",
+      "text": "Yeah.  Um, Jordan is around five foot eleven; he's got a pretty solid build.  Um, when he left I just remember him wearing, um, like, old, blue jeans and a black hoodie, um, and he had white sandshoes on as well, um, and he's a Caucasian male.",
+      "timestamp": null
+    },
+    {
+      "index": 44,
+      "speaker": "JM",
+      "text": "Thank you for that.  Ah, we were speaking before about, ah, things being thrown at you, and you said something did hit you.  What were the injuries that came from that?",
+      "timestamp": null
+    },
+    {
+      "index": 45,
+      "speaker": "AD",
+      "text": "Um, I just have a graze above my eye, and my face is a little bit sore from when the can hit me, um, but not anything serious and I don't think I need to see the doctor ...",
+      "timestamp": null
+    },
+    {
+      "index": 46,
+      "speaker": "JM",
+      "text": "Okay ...",
+      "timestamp": null
+    },
+    {
+      "index": 47,
+      "speaker": "AD",
+      "text": "... for it.",
+      "timestamp": null
+    },
+    {
+      "index": 48,
+      "speaker": "JM",
+      "text": "... thank you.  Ah, has anything been damaged in this, ah, altercation, or ...",
+      "timestamp": null
+    },
+    {
+      "index": 49,
+      "speaker": "AD",
+      "text": "No, there was no damages.",
+      "timestamp": null
+    },
+    {
+      "index": 50,
+      "speaker": "JM",
+      "text": "No damages.  Um, and witnesses, you said that Cam was there; was there anybody else there as well as Cam?",
+      "timestamp": null
+    },
+    {
+      "index": 51,
+      "speaker": "AD",
+      "text": "Um, yeah, Cam was there, Cam witnessed the majority of it.  But Cam also has a two-year-old son who was, um, asleep in his room.",
+      "timestamp": null
+    },
+    {
+      "index": 52,
+      "speaker": "JM",
+      "text": "Okay.  And can you confirm, ah, Cam's son's name?",
+      "timestamp": null
+    },
+    {
+      "index": 53,
+      "speaker": "AD",
+      "text": "Um, I'm not too sure about her son's name.",
+      "timestamp": null
+    },
+    {
+      "index": 54,
+      "speaker": "JM",
+      "text": "Okay.  Ah, y-, and you've, you've said that, um, her son was asleep in the room; did he wake up at any point during this?",
+      "timestamp": null
+    },
+    {
+      "index": 55,
+      "speaker": "AD",
+      "text": "No, he didn't wake up, he was asleep the whole time.",
+      "timestamp": null
+    },
+    {
+      "index": 56,
+      "speaker": "JM",
+      "text": "Okay, awesome.  Um, how did this, ah, whole incident, um, make you feel?",
+      "timestamp": null
+    },
+    {
+      "index": 57,
+      "speaker": "AD",
+      "text": "Um, it was definitely not nice to see that, I mean, he did explode.  He's normally not really that angry, and he kind of just exploded today, and the whole thing has really shaken me up a bit, um, but, yeah, that's all.",
+      "timestamp": null
+    },
+    {
+      "index": 58,
+      "speaker": "JM",
+      "text": "Okay, thank you for sharing that.  Ah, when we started talking you promised to tell the truth as this statement may be used in Court.  It is an offence to make a statement that is known by you to be false or intended by you to mislead.  I need you to confirm that everything you have told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 59,
+      "speaker": "AD",
+      "text": "Yeah, everything I said was the truth.",
+      "timestamp": null
+    },
+    {
+      "index": 60,
+      "speaker": "JM",
+      "text": "Awesome, thank you so much, Ashley.  Ah, I'm gonna end the interview now.  Ah, the time on my watch is 4:20pm.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:04",
+    "00:08:20"
+  ],
+  "stats": {
+    "total_turns": 61,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "AD",
+      "JM"
+    ],
+    "inline_timestamps": 3
+  }
+}

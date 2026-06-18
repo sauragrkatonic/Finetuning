@@ -1,0 +1,648 @@
+{
+  "file_id": "Axon_20",
+  "speakers": {
+    "BS": "Brooke Jane SHIELDS",
+    "JC": "Matthew Sean SMITH"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "JC",
+      "text": "Hiya.",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "BS",
+      "text": "Hey.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "JC",
+      "text": "So the date is 4th of March 2026, time on my watch is 3:55.  My name is Constable Jack (inaudible) COX.  What is your full name?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "BS",
+      "text": "My name is Brooke Jane SHIELDS.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "JC",
+      "text": "And, Brooke, could you please just confirm that there is no one else in this room other than you and I?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "BS",
+      "text": "There's no one else.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "JC",
+      "text": "Earlier you agreed it was okay to record this on video, I need to check that you are still okay with that?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "JC",
+      "text": "You are aware that Matthew Sean SMITH will be able to view the video?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "BS",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "JC",
+      "text": "You are aware that this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "BS",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "JC",
+      "text": "You agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "BS",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "JC",
+      "text": "What we record today could be used as evidence in Court so it is important that you tell the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "BS",
+      "text": "Yeah, I promise to tell the truth.",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "JC",
+      "text": "Thank you, Brooke.  Tell me what happened earlier today.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "BS",
+      "text": "About an hour, ah, I was, or, like, ah, I was at home watching TV.  I was laughing loudly when Matt came home.  He was in a grumpy mood and threw his jacket and keys on the table by the door.  He said, \"It's all right for some sitting around here h-, all day while I'm out working\".  I told him that I had just sat down and that all the housework was done.  He walked into the kitchen and I heard him open the fridge door.  Matt called out, and, \"Where's all the bloody food?  You have eaten all that too\".  He threw a bottle of milk that hit the wall and spilled all over the floor.  He was yelling and swearing at me, saying I was useless and lazy. We argued about the mess that he had made.  Matt was really angry.  He picked up my TV and threw it on the floor, smashing the screen.  He, um, then said, \"You can't sit around all day watching TV now, can you?\"  I screamed at him, \"I'm still paying that, um, TV off, so I just set that up, so paying that off, you bastard\".  The noise woke our baby -",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "BS",
+      "text": "ah, my baby in the bedroom, and she started crying.  I went into the bedroom to calm her down.  When I came out a few minutes later, Matt had gone.  I'm really pissed off at Matt.  He just comes around here and thinks he own the place, and now he's smashed up my TV; I have-, um, haven't got the money to replace it.  Um, I don't know who called the Police, someone must have called the Police.",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "JC",
+      "text": "Thank you, Brooke.  Just gonna ask you a few follow-up questions.  Um, so what is your relationship with Matthew?",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "BS",
+      "text": "Matt and I have been in a relationship for two years.  We don't live together but he's always around here.",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "JC",
+      "text": "How often does he come round to your place, s- ...",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "BS",
+      "text": "He comes here pretty much all the time.",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "JC",
+      "text": "All the time?",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "BS",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "JC",
+      "text": "Tell me about your baby, please, Brooke.",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "BS",
+      "text": "My baby's 18 months old, her name is Cheryl, and, ah, she was asleep in my bedroom when this incident happened.",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "JC",
+      "text": "And has Matthew ever acted in this way before?",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "BS",
+      "text": "Ah, no, no, he never acted like this before, it's the first time he's been doing like this.",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "JC",
+      "text": "Did you ever expect that he was capable of acting this way?",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "BS",
+      "text": "Ah, no, I never expected.",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "JC",
+      "text": "No?",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "BS",
+      "text": "No.",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "JC",
+      "text": "And what is the state of your place now, is there - back at your, back at your house, ah ...",
+      "timestamp": "00:05:05"
+    },
+    {
+      "index": 34,
+      "speaker": "BS",
+      "text": "Well ...",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "JC",
+      "text": "Is the - ah, that TV ...",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "BS",
+      "text": "It's my ...",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "JC",
+      "text": "What is the state of your ...",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "BS",
+      "text": "M- ...",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "JC",
+      "text": "... TV?",
+      "timestamp": null
+    },
+    {
+      "index": 40,
+      "speaker": "BS",
+      "text": "My TV, ah, doesn't work now, and, ah, it cost me, ah, 699, um, dollars last year.  I'm still paying it off, um, and I don't know how I'm gonna fix that.",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "JC",
+      "text": "Was there any other damage done to the house, Brooke, after ...",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "BS",
+      "text": "Mm, no, no other damages, just the TV.",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "JC",
+      "text": "What did Matthew do after he threw the TV, after he broke the TV?",
+      "timestamp": null
+    },
+    {
+      "index": 44,
+      "speaker": "BS",
+      "text": "So, um, after he throw the TV, um, he's gone.  I don't know where's he gone, um, I didn't see him after that.",
+      "timestamp": null
+    },
+    {
+      "index": 45,
+      "speaker": "JC",
+      "text": "Do you know where Matthew might have gone following this incident?",
+      "timestamp": null
+    },
+    {
+      "index": 46,
+      "speaker": "BS",
+      "text": "Mm, not really sure, ah, maybe his mum's place, or maybe some of his friends' house, I'm not really where's he gone.",
+      "timestamp": null
+    },
+    {
+      "index": 47,
+      "speaker": "JC",
+      "text": "Do you know Matthew's mum or any of his friends?",
+      "timestamp": null
+    },
+    {
+      "index": 48,
+      "speaker": "BS",
+      "text": "No ...",
+      "timestamp": null
+    },
+    {
+      "index": 49,
+      "speaker": "JC",
+      "text": "No?",
+      "timestamp": null
+    },
+    {
+      "index": 50,
+      "speaker": "BS",
+      "text": "... not really, no.",
+      "timestamp": null
+    },
+    {
+      "index": 51,
+      "speaker": "JC",
+      "text": "Brooke, please describe Matthew for me, w- ...",
+      "timestamp": null
+    },
+    {
+      "index": 52,
+      "speaker": "BS",
+      "text": "Matthew ...",
+      "timestamp": null
+    },
+    {
+      "index": 53,
+      "speaker": "JC",
+      "text": "What was ...",
+      "timestamp": null
+    },
+    {
+      "index": 54,
+      "speaker": "BS",
+      "text": "... is, um, he's like, ah, he's a male Pākehā, um, and he's, um, he work as a labour for, um, a construction place, Porirua.  He lives 10, um, Holloway Road, Porirua.  Um, he's about five feet 11 inches tall, solid build, yeah, that's it.",
+      "timestamp": null
+    },
+    {
+      "index": 55,
+      "speaker": "JC",
+      "text": "What was, what was Matthew wearing at the time of this incident?",
+      "timestamp": null
+    },
+    {
+      "index": 56,
+      "speaker": "BS",
+      "text": "He was wearing o-, old blue jeans and a black hoodie, um, and he was wearing a black \"Iron Maiden\" tee shirt, um, with his blue jeans, and a white sand shoes.",
+      "timestamp": null
+    },
+    {
+      "index": 57,
+      "speaker": "JC",
+      "text": "And how long has Matthew been a labourer for?",
+      "timestamp": null
+    },
+    {
+      "index": 58,
+      "speaker": "BS",
+      "text": "I think he's been a labourer for a while; I'm not really sure.",
+      "timestamp": null
+    },
+    {
+      "index": 59,
+      "speaker": "JC",
+      "text": "Yeah.  Is this - and just to confirm, this is, this is Matthew's current job?",
+      "timestamp": null
+    },
+    {
+      "index": 60,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 61,
+      "speaker": "JC",
+      "text": "Yeah, d- …",
+      "timestamp": null
+    },
+    {
+      "index": 62,
+      "speaker": "BS",
+      "text": "Yeah, this his current job, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 63,
+      "speaker": "JC",
+      "text": "Could you just confirm the name of the offender and your relationship with him?",
+      "timestamp": null
+    },
+    {
+      "index": 64,
+      "speaker": "BS",
+      "text": "Matthew Sean SMITH, and we, um, are, um, together for two years, and he's my partner, and we've been relationship for two years now, but we don't live together, but he's always here.",
+      "timestamp": null
+    },
+    {
+      "index": 65,
+      "speaker": "JC",
+      "text": "Yeah.  And, Brooke, ah, following this incident, have you suffered any injuries?",
+      "timestamp": null
+    },
+    {
+      "index": 66,
+      "speaker": "BS",
+      "text": "Um, I don't have any injuries, just the, just the damage on my TV.  Oh, I remember one thing now, um, ah ...",
+      "timestamp": null
+    },
+    {
+      "index": 67,
+      "speaker": "JC",
+      "text": "Mmhm.",
+      "timestamp": null
+    },
+    {
+      "index": 68,
+      "speaker": "BS",
+      "text": "… Matthew did some arguments before, um, I think it's, like, ah, was ages ago, ah, I just recall that now.  That was, like, ages ago, and Police have been to, ah, um, just came, ah, and once they put a, one of that safety orders things on Matt that time.",
+      "timestamp": null
+    },
+    {
+      "index": 69,
+      "speaker": "JC",
+      "text": "So there has been, potentially, previous ...",
+      "timestamp": null
+    },
+    {
+      "index": 70,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 71,
+      "speaker": "JC",
+      "text": "... incidents with ...",
+      "timestamp": null
+    },
+    {
+      "index": 72,
+      "speaker": "BS",
+      "text": "It was ages ago.",
+      "timestamp": null
+    },
+    {
+      "index": 73,
+      "speaker": "JC",
+      "text": "... Matthew exploding, or acting in such a way?",
+      "timestamp": null
+    },
+    {
+      "index": 74,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 75,
+      "speaker": "JC",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 76,
+      "speaker": "BS",
+      "text": "That was, like, ages ago, I'd actually ...",
+      "timestamp": null
+    },
+    {
+      "index": 77,
+      "speaker": "JC",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 78,
+      "speaker": "BS",
+      "text": "... forgot about it, to mention that.  After that, he was all good, then this happen.",
+      "timestamp": null
+    },
+    {
+      "index": 79,
+      "speaker": "JC",
+      "text": "Thank you, I will note that down.  Did, um, anyone else witness this happen?",
+      "timestamp": null
+    },
+    {
+      "index": 80,
+      "speaker": "BS",
+      "text": "No, just, just my baby, but she's 18 months is all, she don't know what's happened, but I don't know who informed the Police, maybe the neighbours or - don't know.",
+      "timestamp": null
+    },
+    {
+      "index": 81,
+      "speaker": "JC",
+      "text": "Yeah.  And there's no outstanding, that you know of, any protection orders or PSOs currently against Matthew?",
+      "timestamp": null
+    },
+    {
+      "index": 82,
+      "speaker": "BS",
+      "text": "No, just that one, d-, c-, ah, la-, ages ago.",
+      "timestamp": null
+    },
+    {
+      "index": 83,
+      "speaker": "JC",
+      "text": "Yeah.  Would you like to issue a protection or s-, sorry, a PSO ...",
+      "timestamp": "00:10:04"
+    },
+    {
+      "index": 84,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 85,
+      "speaker": "JC",
+      "text": "... against Matthew?",
+      "timestamp": null
+    },
+    {
+      "index": 86,
+      "speaker": "BS",
+      "text": "Yeah, I might, eh, because there's ...",
+      "timestamp": null
+    },
+    {
+      "index": 87,
+      "speaker": "JC",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 88,
+      "speaker": "BS",
+      "text": "... chances to come back, just worried about my safety here.",
+      "timestamp": null
+    },
+    {
+      "index": 89,
+      "speaker": "JC",
+      "text": "Yeah, cool.  And are you okay?",
+      "timestamp": null
+    },
+    {
+      "index": 90,
+      "speaker": "BS",
+      "text": "Um, yeah, pretty sad about my TV because, you know, I paid that, ah, TV for, like, $700 last year ...",
+      "timestamp": null
+    },
+    {
+      "index": 91,
+      "speaker": "JC",
+      "text": "Mmhm.",
+      "timestamp": null
+    },
+    {
+      "index": 92,
+      "speaker": "BS",
+      "text": "... and it's not working, um, so ...",
+      "timestamp": null
+    },
+    {
+      "index": 93,
+      "speaker": "JC",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 94,
+      "speaker": "BS",
+      "text": "... that's only concerned, concern about.",
+      "timestamp": null
+    },
+    {
+      "index": 95,
+      "speaker": "JC",
+      "text": "Just my final question: obviously, the TV being broken, how has this, how has this made you feel, Brooke?",
+      "timestamp": null
+    },
+    {
+      "index": 96,
+      "speaker": "BS",
+      "text": "Ah, pretty sad, upset.  That was my only entertainment, you know ...",
+      "timestamp": null
+    },
+    {
+      "index": 97,
+      "speaker": "JC",
+      "text": "Mmhm.",
+      "timestamp": null
+    },
+    {
+      "index": 98,
+      "speaker": "BS",
+      "text": "... watching TV on my, my free time, but after this incident I can't watch TV, so it's just made me so sad, upset.",
+      "timestamp": null
+    },
+    {
+      "index": 99,
+      "speaker": "JC",
+      "text": "Mmhm.",
+      "timestamp": null
+    },
+    {
+      "index": 100,
+      "speaker": "BS",
+      "text": "Yeah, otherwise, I'm all right.",
+      "timestamp": null
+    },
+    {
+      "index": 101,
+      "speaker": "JC",
+      "text": "All right.  When we started talking you promised to tell the truth as this statement may be used in Court.  It is an offence to make a statement that is known by you to be false or intended by you to mislead.  I need you con-, need you to confirm that everything you told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 102,
+      "speaker": "BS",
+      "text": "Yeah, all true.",
+      "timestamp": null
+    },
+    {
+      "index": 103,
+      "speaker": "JC",
+      "text": "Thank you, Brooke.  We will end the, this interview here, it is, the time on my watch is four o'clock, and the date is 4th of March 2026.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:05",
+    "00:10:04",
+    "00:12:00"
+  ],
+  "stats": {
+    "total_turns": 104,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "BS",
+      "JC"
+    ],
+    "inline_timestamps": 4
+  }
+}

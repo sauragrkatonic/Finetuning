@@ -1,0 +1,328 @@
+{
+  "file_id": "Axon_10",
+  "speakers": {
+    "S": "Constable SALMON",
+    "BS": "Brooke Jane SHIELDS"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "S",
+      "text": "All right, so start time is 3:42, um, 5th of March 2026, and I'm Constable SALMON, um, and can I please get you to say your full name?",
+      "timestamp": "00:00:00"
+    },
+    {
+      "index": 1,
+      "speaker": "BS",
+      "text": "Brooke Jane SHIELDS.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "S",
+      "text": "Thank you, Brooke.  Can I get you quickly to acknowledge that no one else is in the room with us today, it's just ...",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "BS",
+      "text": "No, it's ...",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "S",
+      "text": "... me and you?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "BS",
+      "text": "... it's just me and you.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "S",
+      "text": "Yeah, awesome.  Um, earlier you agreed it was okay to record this on video and I just need to check that you're still okay with that?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "S",
+      "text": "Um, you're aware that Matt will be able to view the video?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "S",
+      "text": "Um, you're aware that this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "S",
+      "text": "And, um, you also agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "S",
+      "text": "Um, what we record today can be used as evidence in Court so it's important that you tell the truth.  Um, do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "S",
+      "text": "Awesome, yeah.  Just take your time, there's, um, no rush, just tell everything how you see it.",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "BS",
+      "text": "Yeah, okay.",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "S",
+      "text": "Um, so first of all, just tell me what happened.",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "BS",
+      "text": "About an hour or so ago, I was at home watching TV.  I was laughing loudly when Matt came home.  He was in a grumpy mood and threw his jacket and keys on the table by the door.  He said, \"It's all right for some sitting around here all day while I'm out working\".  I told him that I'd just sat down and all the housework was done.  He walked into the kitchen, and I heard him open the fridge door.  Matt called out, \"Where's all the bloody food?  You've eaten all that, too\".  He threw a bottle of milk that hit the wall and spilled all over the floor; he was yelling and swearing at me, saying I was useless and lazy.  We argued about the mess that he had made.  Matt was really angry. He picked up my TV and threw it on the floor, smashing the screen.  He sneered, \"You can't sit around all day watching TV now, can you?\"  I screamed at him, \"I'm still paying that off, you bastard\".  The noise woke up my baby in the bedroom, and she started crying.  I went into the bedroom to calm her down; when I came out a few minutes later, Matt had gone.  I'm really pissed off with Matt.  He just comes around here and thinks he owns the place, and now he's smashed up my TV, and I haven't got the money to replace it.  Someone must've called the Police.",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "S",
+      "text": "Thank you for that.  Um, could I get you just to confirm the name and your relationship to, um, to Matt?",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "BS",
+      "text": "Yeah.  Um, so Matthew Sean SMITH.  Um, Matt and I have been in a relationship for two years; we don't live together, but he's always at my place.",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "S",
+      "text": "Awesome.  Um, did you receive any, ah, injuries?",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "BS",
+      "text": "Um, no, I don't have any injuries.",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "S",
+      "text": "Okay.  Um, so tell me what was damaged.",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "BS",
+      "text": "Um, just the TV.  It cost me $700 last year, and I'm still paying it off.",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "S",
+      "text": "Um, were there any witnesses?",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "BS",
+      "text": "No, I don't think so.",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "S",
+      "text": "Don't think so, okay.  Um, were there any children ...",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "BS",
+      "text": "Ah ...",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "S",
+      "text": "... present at the time?",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "BS",
+      "text": "Yeah, my baby, Cheryl.  She was asleep in my bedroom.",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "S",
+      "text": "Um, and how old is Cheryl?",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "BS",
+      "text": "Ah, she is 18 months old.",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "S",
+      "text": "Eighteen months old.",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "S",
+      "text": "Um, has there ever been any other previous orders, or, um, you haven't made any calls to the Police before?",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "BS",
+      "text": "Um, the Police have been to a couple of our arguments, and once they put one of those safety order things on Matt, but that was ages ago.",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "S",
+      "text": "So a PSO?",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "BS",
+      "text": "Ah, if that's what you call it.",
+      "timestamp": null
+    },
+    {
+      "index": 40,
+      "speaker": "S",
+      "text": "Okay, cool, thank you.  Um, just tell me how this has made you feel.",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "BS",
+      "text": "Um, all right.  I just don't know where Matt's gone.",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "S",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 44,
+      "speaker": "S",
+      "text": "Are you worried about that?  Are you worried about Ma-, where Matt has gone?",
+      "timestamp": null
+    },
+    {
+      "index": 45,
+      "speaker": "BS",
+      "text": "Um, no, not really, no.",
+      "timestamp": null
+    },
+    {
+      "index": 46,
+      "speaker": "S",
+      "text": "Any reason to why not really?",
+      "timestamp": null
+    },
+    {
+      "index": 47,
+      "speaker": "BS",
+      "text": "No, I just don't really care.",
+      "timestamp": null
+    },
+    {
+      "index": 48,
+      "speaker": "S",
+      "text": "Okay.  Um, awesome, I'm just gonna close the interview now.  So when we started talking you, ah, promised to tell the truth, um, as this statement may be used in Court.  Um, it is actually an offence to make a statement that is known by you to be false or intended by you to mislead.  Um, I just need you to confirm that everything you've told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 49,
+      "speaker": "BS",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 50,
+      "speaker": "S",
+      "text": "Thank you.  Um, so end time is 3:46, um, the 5th of March 2026.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:00:00",
+    "00:05:13"
+  ],
+  "stats": {
+    "total_turns": 51,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "BS",
+      "S"
+    ],
+    "inline_timestamps": 2
+  }
+}

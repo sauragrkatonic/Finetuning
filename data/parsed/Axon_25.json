@@ -1,0 +1,435 @@
+{
+  "file_id": "Axon_25",
+  "speakers": {
+    "MW": "Constable Matt WOODCOCK",
+    "AD": "Ashley Sarah DUNCAN"
+  },
+  "turns": [
+    {
+      "index": 0,
+      "speaker": "MW",
+      "text": "It's Wednesday, the 4th of March at 3:13pm.  I'm Constable Matt WOODCOCK.  Can you please state your full name?",
+      "timestamp": null
+    },
+    {
+      "index": 1,
+      "speaker": "AD",
+      "text": "Ashley Sarah DUNCAN.",
+      "timestamp": null
+    },
+    {
+      "index": 2,
+      "speaker": "MW",
+      "text": "There's only the two of us in the room.  We need to reconfirm consent for the interview.  Earlier you agreed it was okay to record this on video and I need to check that you are still okay with that?",
+      "timestamp": null
+    },
+    {
+      "index": 3,
+      "speaker": "AD",
+      "text": "Yes, I am.",
+      "timestamp": null
+    },
+    {
+      "index": 4,
+      "speaker": "MW",
+      "text": "You are aware that the suspect will be able to view the video?",
+      "timestamp": null
+    },
+    {
+      "index": 5,
+      "speaker": "AD",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 6,
+      "speaker": "MW",
+      "text": "You are aware that this video may be used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 7,
+      "speaker": "AD",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 8,
+      "speaker": "MW",
+      "text": "You agree to this video being used as evidence in Court?",
+      "timestamp": null
+    },
+    {
+      "index": 9,
+      "speaker": "AD",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 10,
+      "speaker": "MW",
+      "text": "What we record today could be used as evidence in Court so it is important that you tell the truth.  Do you promise to tell the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 11,
+      "speaker": "AD",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 12,
+      "speaker": "MW",
+      "text": "Okay.  Um, so to get started, in your own words, can you please tell me what happened today?",
+      "timestamp": null
+    },
+    {
+      "index": 13,
+      "speaker": "AD",
+      "text": "So about an hour ago I got home from grocery shopping.  As I walked through the door, I saw Jordan sitting in the kitchen.  We're going through some stuff lately, so it's been a bit tense around the house.  I walked past Jordan and put the groceries on the bench and began unpacking.  Jordan walked up behind me and started going through the shopping bags.  He shouted at me, \"Where's my beer?  You were supposed to get beer.  You're bloody useless, you can't even get the shopping right\".  Jordan carried on yelling at me he didn't know why he was with me and stuff like that. I said to Jordan, \"There wasn't enough money for beer\", he yelled, \"There's always money for beer\".  Jordan picked up a bag of shopping and started throwing stuff at me; he threw a can of beans that hit me above the eye.  Just then my flatmate, Cam, came in and stood between Jordan and I.  Cam yelled at Jordan to get out.  Jordan yelled at Cam to mind her own business then turned and walked out, slamming the door behind him.  I haven't seen him since.  Mostly, we just argue because he's not looking for a job and just drinks all day.  Today was different, Jordan just exploded.  The whole thing has really shaken me up.",
+      "timestamp": null
+    },
+    {
+      "index": 14,
+      "speaker": "MW",
+      "text": "Okay, thank you for sharing that.  If you don't mind, I'll, I'll ask a few questions (inaudible).",
+      "timestamp": null
+    },
+    {
+      "index": 15,
+      "speaker": "AD",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 16,
+      "speaker": "MW",
+      "text": "Great, thanks.  Are you able to tell me, um, I guess, as much as you can, a little more about Jordan as a person ...",
+      "timestamp": null
+    },
+    {
+      "index": 17,
+      "speaker": "AD",
+      "text": "Yeah, so ...",
+      "timestamp": null
+    },
+    {
+      "index": 18,
+      "speaker": "MW",
+      "text": "... your relationship?",
+      "timestamp": null
+    },
+    {
+      "index": 19,
+      "speaker": "AD",
+      "text": "Yeah.  So we've - Jordan and I have been in a relationship for two years, we've been living together.   Um, his full name is Jordan Samuel BROWNING.",
+      "timestamp": null
+    },
+    {
+      "index": 20,
+      "speaker": "MW",
+      "text": "Mm.",
+      "timestamp": null
+    },
+    {
+      "index": 21,
+      "speaker": "AD",
+      "text": "He lives here, so 10 Tweed Road, Papakōwhai, Porirua.  Um, he's, he doesn't have a job, um, yeah, he just basically drinks all day.  He hasn't been looking for a job, he's just being lazy.  Um, yeah, is there anything else specifically ...",
+      "timestamp": null
+    },
+    {
+      "index": 22,
+      "speaker": "MW",
+      "text": "Um ...",
+      "timestamp": null
+    },
+    {
+      "index": 23,
+      "speaker": "AD",
+      "text": "... you'd like to know?",
+      "timestamp": null
+    },
+    {
+      "index": 24,
+      "speaker": "MW",
+      "text": "Does he often get angry?",
+      "timestamp": null
+    },
+    {
+      "index": 25,
+      "speaker": "AD",
+      "text": "Um, we haven't called Police before about any arguments because they've just been over little things, um, but - yeah, we do have arguments but they're nothing serious.",
+      "timestamp": null
+    },
+    {
+      "index": 26,
+      "speaker": "MW",
+      "text": "Um, you mentioned that he hasn't had a job, or doesn't have a job, um, has that been for a while that he's been ...",
+      "timestamp": null
+    },
+    {
+      "index": 27,
+      "speaker": "AD",
+      "text": "Um ...",
+      "timestamp": null
+    },
+    {
+      "index": 28,
+      "speaker": "MW",
+      "text": "... unemployed?",
+      "timestamp": null
+    },
+    {
+      "index": 29,
+      "speaker": "AD",
+      "text": "Yeah, so I'm not sure exactly how long it's been, it's been a while, um, yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 30,
+      "speaker": "MW",
+      "text": "So he threw something at you?",
+      "timestamp": null
+    },
+    {
+      "index": 31,
+      "speaker": "AD",
+      "text": "Yeah, he threw the can at my eye, above my eye.",
+      "timestamp": null
+    },
+    {
+      "index": 32,
+      "speaker": "MW",
+      "text": "Um, are you in pain from that?  Do you need treatment or ...",
+      "timestamp": null
+    },
+    {
+      "index": 33,
+      "speaker": "AD",
+      "text": "Um, I don't need to go to the doctor.  There's a graze above my eye and my face is sore where it hit me, but, yeah, I don't need a doctor.",
+      "timestamp": null
+    },
+    {
+      "index": 34,
+      "speaker": "MW",
+      "text": "Okay.  So putting yourself back in the scene, ah, are you able tell me more about that, um, how far away he was from you or - when he threw the can at you, or ...",
+      "timestamp": null
+    },
+    {
+      "index": 35,
+      "speaker": "AD",
+      "text": "He was a few metres away.  Um, yeah, we were moving around a bit when we were arguing, I'm not exactly sure ...",
+      "timestamp": null
+    },
+    {
+      "index": 36,
+      "speaker": "MW",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 37,
+      "speaker": "AD",
+      "text": "... what the distance was.",
+      "timestamp": null
+    },
+    {
+      "index": 38,
+      "speaker": "MW",
+      "text": "Thanks.  Um, you mentioned Cam, ah, are you able to maybe tell me more about his situation with you and Jordan?",
+      "timestamp": null
+    },
+    {
+      "index": 39,
+      "speaker": "AD",
+      "text": "So Cam is my flatmate, um ...",
+      "timestamp": null
+    },
+    {
+      "index": 40,
+      "speaker": "MW",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 41,
+      "speaker": "AD",
+      "text": "... she was home at the time.  She has a two-year-old son, um, and, yeah, she saw and separated us.",
+      "timestamp": null
+    },
+    {
+      "index": 42,
+      "speaker": "MW",
+      "text": "Okay, she saw, saw it all and separated …",
+      "timestamp": null
+    },
+    {
+      "index": 43,
+      "speaker": "AD",
+      "text": "I don't, I don't think she saw ...",
+      "timestamp": null
+    },
+    {
+      "index": 44,
+      "speaker": "MW",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 45,
+      "speaker": "AD",
+      "text": "... um, the can hit me in the eye; she might've, but it was at that point that she came and separated and told Jordan to get out.",
+      "timestamp": null
+    },
+    {
+      "index": 46,
+      "speaker": "MW",
+      "text": "Okay.  Ah, and Cam has a, a child (inaudible)?",
+      "timestamp": null
+    },
+    {
+      "index": 47,
+      "speaker": "AD",
+      "text": "Yeah, Cam has a two-year-old son.",
+      "timestamp": null
+    },
+    {
+      "index": 48,
+      "speaker": "MW",
+      "text": "Um, what's his name?",
+      "timestamp": null
+    },
+    {
+      "index": 49,
+      "speaker": "AD",
+      "text": "I'm not sure.",
+      "timestamp": null
+    },
+    {
+      "index": 50,
+      "speaker": "MW",
+      "text": "Okay.  He w-, he didn't see any of this, obviously?",
+      "timestamp": null
+    },
+    {
+      "index": 51,
+      "speaker": "AD",
+      "text": "No, he was asleep in his room.",
+      "timestamp": null
+    },
+    {
+      "index": 52,
+      "speaker": "MW",
+      "text": "Okay.  Um, you don't have any, ah, police safety orders or protection orders ...",
+      "timestamp": null
+    },
+    {
+      "index": 53,
+      "speaker": "AD",
+      "text": "No ...",
+      "timestamp": null
+    },
+    {
+      "index": 54,
+      "speaker": "MW",
+      "text": "... in place (inaudible)?",
+      "timestamp": null
+    },
+    {
+      "index": 55,
+      "speaker": "AD",
+      "text": "... like I mentioned ...",
+      "timestamp": null
+    },
+    {
+      "index": 56,
+      "speaker": "MW",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 57,
+      "speaker": "AD",
+      "text": "... we've had arguments, but they haven't been serious enough to call the Police.",
+      "timestamp": null
+    },
+    {
+      "index": 58,
+      "speaker": "MW",
+      "text": "Oh, yes.  Um, yeah, I don't have any further questions, um ...",
+      "timestamp": null
+    },
+    {
+      "index": 59,
+      "speaker": "AD",
+      "text": "Okay.",
+      "timestamp": null
+    },
+    {
+      "index": 60,
+      "speaker": "MW",
+      "text": "Thank you for answering the - oh, actually, I do have one more: do you still have the can?",
+      "timestamp": null
+    },
+    {
+      "index": 61,
+      "speaker": "AD",
+      "text": "I'm not sure, probably.",
+      "timestamp": null
+    },
+    {
+      "index": 62,
+      "speaker": "MW",
+      "text": "Okay, thank you.  All right.  One more question, I do have one more.  Be honest, do you still feel safe in this situation with Jordan?",
+      "timestamp": null
+    },
+    {
+      "index": 63,
+      "speaker": "AD",
+      "text": "He's, he's gone at the moment, I don't know where he went, so I'm, I'm happy to be home right now, but ...",
+      "timestamp": null
+    },
+    {
+      "index": 64,
+      "speaker": "MW",
+      "text": "Yeah.",
+      "timestamp": null
+    },
+    {
+      "index": 65,
+      "speaker": "AD",
+      "text": "... if he comes back the same way he has been recently, then no.",
+      "timestamp": null
+    },
+    {
+      "index": 66,
+      "speaker": "MW",
+      "text": "Okay.  Okay then, um, we'll close the interview there, yeah.  When we started talking you promised to tell the truth as this statement may be used in Court.  It is an offence to make a statement that is known by you to be false or intended by you to mislead.  I need you to confirm that everything you told me today is the truth?",
+      "timestamp": null
+    },
+    {
+      "index": 67,
+      "speaker": "AD",
+      "text": "Yes.",
+      "timestamp": null
+    },
+    {
+      "index": 68,
+      "speaker": "MW",
+      "text": "We'll end the interview at 20 minutes past 3:00pm.",
+      "timestamp": null
+    }
+  ],
+  "timestamps": [
+    "00:07:20"
+  ],
+  "stats": {
+    "total_turns": 69,
+    "unique_speakers": 2,
+    "speaker_initials": [
+      "AD",
+      "MW"
+    ],
+    "inline_timestamps": 1
+  }
+}
